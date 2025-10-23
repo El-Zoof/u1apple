@@ -1,0 +1,631 @@
+0B80-   CF          ???
+0B81-   DF          ???
+0B82-   24 5F       BIT   $5F
+0B84-   BB          ???
+0B85-   A0 A0       LDY   #$A0
+0B87-   A0 A0       LDY   #$A0
+0B89-   A0 A0       LDY   #$A0
+0B8B-   A0 A0       LDY   #$A0
+0B8D-   A0 A0       LDY   #$A0
+0B8F-   A0 42       LDY   #$42
+0B91-   24 54       BIT   $54
+0B93-   50 49       BVC   $0BDE
+0B95-   A0 A0       LDY   #$A0
+0B97-   A0 A0       LDY   #$A0
+0B99-   A0 A0       LDY   #$A0
+0B9B-   A0 A0       LDY   #$A0
+0B9D-   A0 A0       LDY   #$A0
+0B9F-   A0 80       LDY   #$80
+0BA1-   40          RTI
+0BA2-   FF          ???
+0BA3-   80 A0       BRA   $0B45
+0BA5-   A0 A0       LDY   #$A0
+0BA7-   A0 A0       LDY   #$A0
+0BA9-   A0 A0       LDY   #$A0
+0BAB-   A0 A0       LDY   #$A0
+0BAD-   A0 A0       LDY   #$A0
+0BAF-   A0 A0       LDY   #$A0
+0BB1-   A0 A0       LDY   #$A0
+0BB3-   A0 A0       LDY   #$A0
+0BB5-   A0 A0       LDY   #$A0
+0BB7-   A0 A0       LDY   #$A0
+0BB9-   A0 A0       LDY   #$A0
+0BBB-   A0 A0       LDY   #$A0
+0BBD-   A0 A0       LDY   #$A0
+0BBF-   A0 A0       LDY   #$A0
+0BC1-   A0 A0       LDY   #$A0
+0BC3-   A0 A0       LDY   #$A0
+0BC5-   A0 A0       LDY   #$A0
+0BC7-   A0 A0       LDY   #$A0
+0BC9-   A0 A0       LDY   #$A0
+0BCB-   A0 A0       LDY   #$A0
+0BCD-   A0 A0       LDY   #$A0
+0BCF-   A0 A0       LDY   #$A0
+0BD1-   A0 A0       LDY   #$A0
+0BD3-   A0 A0       LDY   #$A0
+0BD5-   A0 A0       LDY   #$A0
+0BD7-   A0 A0       LDY   #$A0
+0BD9-   A0 C3       LDY   #$C3
+0BDB-   CF          ???
+0BDC-   4C 3E 0D    JMP   $0D3E
+0BDF-   A2 0F       LDX   #$0F
+0BE1-   38          SEC
+0BE2-   BD A6 0B    LDA   $0BA6,X
+0BE5-   ED A4 0B    SBC   $0BA4
+0BE8-   8D CA 0B    STA   $0BCA
+0BEB-   BD 80 0B    LDA   $0B80,X
+0BEE-   ED A0 0B    SBC   $0BA0
+0BF1-   08          PHP
+0BF2-   A0 04       LDY   #$04
+0BF4-   4A          LSR
+0BF5-   6E CA 0B    ROR   $0BCA
+0BF8-   88          DEY
+0BF9-   D0 F9       BNE   $0BF4
+0BFB-   28          PLP
+0BFC-   B0 1E       BCS   $0C1C
+0BFE-   09 F0       ORA   #$F0
+0C00-   8D CC 0B    STA   $0BCC
+0C03-   18          CLC
+0C04-   BD A6 0B    LDA   $0BA6,X
+0C07-   6D CA 0B    ADC   $0BCA
+0C0A-   8D C6 0B    STA   $0BC6
+0C0D-   BD 80 0B    LDA   $0B80,X
+0C10-   6D CC 0B    ADC   $0BCC
+0C13-   8D C8 0B    STA   $0BC8
+0C16-   F0 71       BEQ   $0C89
+0C18-   90 6F       BCC   $0C89
+0C1A-   B0 18       BCS   $0C34
+0C1C-   8D CC 0B    STA   $0BCC
+0C1F-   18          CLC
+0C20-   BD A6 0B    LDA   $0BA6,X
+0C23-   6D CA 0B    ADC   $0BCA
+0C26-   8D C6 0B    STA   $0BC6
+0C29-   BD 80 0B    LDA   $0B80,X
+0C2C-   6D CC 0B    ADC   $0BCC
+0C2F-   8D C8 0B    STA   $0BC8
+0C32-   B0 55       BCS   $0C89
+0C34-   38          SEC
+0C35-   BD B6 0B    LDA   $0BB6,X
+0C38-   ED A5 0B    SBC   $0BA5
+0C3B-   8D CB 0B    STA   $0BCB
+0C3E-   BD 90 0B    LDA   $0B90,X
+0C41-   ED A1 0B    SBC   $0BA1
+0C44-   08          PHP
+0C45-   A0 04       LDY   #$04
+0C47-   4A          LSR
+0C48-   6E CB 0B    ROR   $0BCB
+0C4B-   88          DEY
+0C4C-   D0 F9       BNE   $0C47
+0C4E-   28          PLP
+0C4F-   B0 1E       BCS   $0C6F
+0C51-   09 F0       ORA   #$F0
+0C53-   8D CD 0B    STA   $0BCD
+0C56-   18          CLC
+0C57-   BD B6 0B    LDA   $0BB6,X
+0C5A-   6D CB 0B    ADC   $0BCB
+0C5D-   8D C7 0B    STA   $0BC7
+0C60-   BD 90 0B    LDA   $0B90,X
+0C63-   6D CD 0B    ADC   $0BCD
+0C66-   8D C9 0B    STA   $0BC9
+0C69-   F0 1E       BEQ   $0C89
+0C6B-   90 1C       BCC   $0C89
+0C6D-   B0 34       BCS   $0CA3
+0C6F-   8D CD 0B    STA   $0BCD
+0C72-   18          CLC
+0C73-   BD B6 0B    LDA   $0BB6,X
+0C76-   6D CB 0B    ADC   $0BCB
+0C79-   8D C7 0B    STA   $0BC7
+0C7C-   BD 90 0B    LDA   $0B90,X
+0C7F-   6D CD 0B    ADC   $0BCD
+0C82-   8D C9 0B    STA   $0BC9
+0C85-   C9 7F       CMP   #$7F
+0C87-   90 1A       BCC   $0CA3
+0C89-   BD A6 0B    LDA   $0BA6,X
+0C8C-   29 1F       AND   #$1F
+0C8E-   6D A0 0B    ADC   $0BA0
+0C91-   E9 10       SBC   #$10
+0C93-   8D C8 0B    STA   $0BC8
+0C96-   BD B6 0B    LDA   $0BB6,X
+0C99-   29 0F       AND   #$0F
+0C9B-   6D A1 0B    ADC   $0BA1
+0C9E-   E9 08       SBC   #$08
+0CA0-   8D C9 0B    STA   $0BC9
+0CA3-   E0 02       CPX   #$02
+0CA5-   90 03       BCC   $0CAA
+0CA7-   20 EE 0C    JSR   $0CEE
+0CAA-   AD C6 0B    LDA   $0BC6
+0CAD-   9D A6 0B    STA   $0BA6,X
+0CB0-   AD C8 0B    LDA   $0BC8
+0CB3-   9D 80 0B    STA   $0B80,X
+0CB6-   AD C7 0B    LDA   $0BC7
+0CB9-   9D B6 0B    STA   $0BB6,X
+0CBC-   AD C9 0B    LDA   $0BC9
+0CBF-   9D 90 0B    STA   $0B90,X
+0CC2-   E0 02       CPX   #$02
+0CC4-   90 03       BCC   $0CC9
+0CC6-   20 E2 0C    JSR   $0CE2
+0CC9-   AD A2 0B    LDA   $0BA2
+0CCC-   10 03       BPL   $0CD1
+0CCE-   AD 30 C0    LDA   $C030    rw:SPKR
+0CD1-   18          CLC
+0CD2-   AC A3 0B    LDY   $0BA3
+0CD5-   EA          NOP
+0CD6-   EA          NOP
+0CD7-   EA          NOP
+0CD8-   88          DEY
+0CD9-   D0 FA       BNE   $0CD5
+0CDB-   CA          DEX
+0CDC-   30 03       BMI   $0CE1
+0CDE-   4C E1 0B    JMP   $0BE1
+0CE1-   60          RTS
+0CE2-   20 FC 0C    JSR   $0CFC
+0CE5-   A0 00       LDY   #$00
+0CE7-   A5 08       LDA   $08
+0CE9-   11 06       ORA   ($06),Y
+0CEB-   91 06       STA   ($06),Y
+0CED-   60          RTS
+0CEE-   20 FC 0C    JSR   $0CFC
+0CF1-   A0 00       LDY   #$00
+0CF3-   A5 08       LDA   $08
+0CF5-   49 FF       EOR   #$FF
+0CF7-   31 06       AND   ($06),Y
+0CF9-   91 06       STA   ($06),Y
+0CFB-   60          RTS
+0CFC-   BD 80 0B    LDA   $0B80,X
+0CFF-   A8          TAY
+0D00-   B9 00 0E    LDA   $0E00,Y
+0D03-   85 06       STA   $06
+0D05-   B9 00 0F    LDA   $0F00,Y
+0D08-   85 08       STA   $08
+0D0A-   A5 09       LDA   $09
+0D0C-   85 07       STA   $07
+0D0E-   BD 90 0B    LDA   $0B90,X
+0D11-   29 7F       AND   #$7F
+0D13-   48          PHA
+0D14-   4A          LSR
+0D15-   4A          LSR
+0D16-   4A          LSR
+0D17-   4A          LSR
+0D18-   4A          LSR
+0D19-   4A          LSR
+0D1A-   F0 02       BEQ   $0D1E
+0D1C-   A9 28       LDA   #$28
+0D1E-   18          CLC
+0D1F-   65 06       ADC   $06
+0D21-   85 06       STA   $06
+0D23-   68          PLA
+0D24-   29 3F       AND   #$3F
+0D26-   48          PHA
+0D27-   4A          LSR
+0D28-   4A          LSR
+0D29-   4A          LSR
+0D2A-   06 06       ASL   $06
+0D2C-   4A          LSR
+0D2D-   66 06       ROR   $06
+0D2F-   18          CLC
+0D30-   65 07       ADC   $07
+0D32-   85 07       STA   $07
+0D34-   68          PLA
+0D35-   29 07       AND   #$07
+0D37-   0A          ASL
+0D38-   0A          ASL
+0D39-   65 07       ADC   $07
+0D3B-   85 07       STA   $07
+0D3D-   60          RTS
+0D3E-   20 0C E1    JSR   $E10C
+0D41-   A5 A1       LDA   $A1
+0D43-   8D CF 0B    STA   $0BCF
+0D46-   D0 03       BNE   $0D4B
+0D48-   4C DD 0D    JMP   $0DDD
+0D4B-   AD 00 C0    LDA   $C000    r:KBD  w:CLR80COL
+0D4E-   10 7A       BPL   $0DCA
+0D50-   2C 10 C0    BIT   $C010    r:KBDSTRB
+0D53-   29 7F       AND   #$7F
+0D55-   A8          TAY
+0D56-   C9 20       CMP   #$20
+0D58-   D0 0B       BNE   $0D65
+0D5A-   A9 40       LDA   #$40
+0D5C-   8D A1 0B    STA   $0BA1
+0D5F-   0A          ASL
+0D60-   8D A0 0B    STA   $0BA0
+0D63-   90 65       BCC   $0DCA
+0D65-   C9 0D       CMP   #$0D
+0D67-   D0 0D       BNE   $0D76
+0D69-   A9 28       LDA   #$28
+0D6B-   8D A1 0B    STA   $0BA1
+0D6E-   EA          NOP
+0D6F-   EA          NOP
+0D70-   EA          NOP
+0D71-   EA          NOP
+0D72-   EA          NOP
+0D73-   38          SEC
+0D74-   B0 54       BCS   $0DCA
+0D76-   C9 2F       CMP   #$2F
+0D78-   D0 0D       BNE   $0D87
+0D7A-   A9 58       LDA   #$58
+0D7C-   8D A1 0B    STA   $0BA1
+0D7F-   EA          NOP
+0D80-   EA          NOP
+0D81-   EA          NOP
+0D82-   EA          NOP
+0D83-   EA          NOP
+0D84-   38          SEC
+0D85-   B0 43       BCS   $0DCA
+0D87-   C9 08       CMP   #$08
+0D89-   D0 0D       BNE   $0D98
+0D8B-   A9 50       LDA   #$50
+0D8D-   8D A0 0B    STA   $0BA0
+0D90-   EA          NOP
+0D91-   EA          NOP
+0D92-   EA          NOP
+0D93-   EA          NOP
+0D94-   EA          NOP
+0D95-   38          SEC
+0D96-   B0 32       BCS   $0DCA
+0D98-   C9 15       CMP   #$15
+0D9A-   D0 0D       BNE   $0DA9
+0D9C-   A9 B0       LDA   #$B0
+0D9E-   8D A0 0B    STA   $0BA0
+0DA1-   EA          NOP
+0DA2-   EA          NOP
+0DA3-   EA          NOP
+0DA4-   EA          NOP
+0DA5-   EA          NOP
+0DA6-   38          SEC
+0DA7-   B0 21       BCS   $0DCA
+0DA9-   C9 31       CMP   #$31
+0DAB-   90 0D       BCC   $0DBA
+0DAD-   C9 3A       CMP   #$3A
+0DAF-   B0 09       BCS   $0DBA
+0DB1-   0A          ASL
+0DB2-   0A          ASL
+0DB3-   0A          ASL
+0DB4-   0A          ASL
+0DB5-   8D A3 0B    STA   $0BA3
+0DB8-   D0 10       BNE   $0DCA
+0DBA-   C9 46       CMP   #$46
+0DBC-   F0 19       BEQ   $0DD7
+0DBE-   C9 48       CMP   #$48
+0DC0-   F0 15       BEQ   $0DD7
+0DC2-   C9 49       CMP   #$49
+0DC4-   F0 11       BEQ   $0DD7
+0DC6-   C9 56       CMP   #$56
+0DC8-   F0 0D       BEQ   $0DD7
+0DCA-   CE CF 0B    DEC   $0BCF
+0DCD-   F0 06       BEQ   $0DD5
+0DCF-   20 DF 0B    JSR   $0BDF
+0DD2-   4C 4B 0D    JMP   $0D4B
+0DD5-   A0 00       LDY   #$00
+0DD7-   A9 00       LDA   #$00
+0DD9-   20 F2 E2    JSR   $E2F2
+0DDC-   60          RTS
+0DDD-   60          RTS
+0DDE-   A9 00       LDA   #$00
+0DE0-   20 F2 E2    JSR   $E2F2
+0DE3-   60          RTS
+0DE4-   60          RTS
+0DE5-   0D 8D 49    ORA   $498D
+0DE8-   0D F0 1E    ORA   $1EF0
+0DEB-   90 1C       BCC   $0E09
+0DED-   B0 34       BCS   $0E23
+0DEF-   8D 4D 0D    STA   $0D4D
+0DF2-   18          CLC
+0DF3-   BD 36 0D    LDA   $0D36,X
+0DF6-   6D 4B 0D    ADC   $0D4B
+0DF9-   8D 47 0D    STA   $0D47
+0DFC-   BD 10 0D    LDA   $0D10,X
+0DFF-   6D 00 00    ADC   $0000
+0E02-   00          BRK
+0E03-   00          BRK
+0E04-   00          BRK
+0E05-   00          BRK
+0E06-   00          BRK
+0E07-   01 01       ORA   ($01,X)
+0E09-   01 01       ORA   ($01,X)
+0E0B-   01 01       ORA   ($01,X)
+0E0D-   01 02       ORA   ($02,X)
+0E0F-   02          ???
+0E10-   02          ???
+0E11-   02          ???
+0E12-   02          ???
+0E13-   02          ???
+0E14-   02          ???
+0E15-   03          ???
+0E16-   03          ???
+0E17-   03          ???
+0E18-   03          ???
+0E19-   03          ???
+0E1A-   03          ???
+0E1B-   03          ???
+0E1C-   04 04       TSB   $04
+0E1E-   04 04       TSB   $04
+0E20-   04 04       TSB   $04
+0E22-   04 05       TSB   $05
+0E24-   05 05       ORA   $05
+0E26-   05 05       ORA   $05
+0E28-   05 05       ORA   $05
+0E2A-   06 06       ASL   $06
+0E2C-   06 06       ASL   $06
+0E2E-   06 06       ASL   $06
+0E30-   06 07       ASL   $07
+0E32-   07          ???
+0E33-   07          ???
+0E34-   07          ???
+0E35-   07          ???
+0E36-   07          ???
+0E37-   07          ???
+0E38-   08          PHP
+0E39-   08          PHP
+0E3A-   08          PHP
+0E3B-   08          PHP
+0E3C-   08          PHP
+0E3D-   08          PHP
+0E3E-   08          PHP
+0E3F-   09 09       ORA   #$09
+0E41-   09 09       ORA   #$09
+0E43-   09 09       ORA   #$09
+0E45-   09 0A       ORA   #$0A
+0E47-   0A          ASL
+0E48-   0A          ASL
+0E49-   0A          ASL
+0E4A-   0A          ASL
+0E4B-   0A          ASL
+0E4C-   0A          ASL
+0E4D-   0B          ???
+0E4E-   0B          ???
+0E4F-   0B          ???
+0E50-   0B          ???
+0E51-   0B          ???
+0E52-   0B          ???
+0E53-   0B          ???
+0E54-   0C 0C 0C    TSB   $0C0C
+0E57-   0C 0C 0C    TSB   $0C0C
+0E5A-   0C 0D 0D    TSB   $0D0D
+0E5D-   0D 0D 0D    ORA   $0D0D
+0E60-   0D 0D 0E    ORA   $0E0D
+0E63-   0E 0E 0E    ASL   $0E0E
+0E66-   0E 0E 0E    ASL   $0E0E
+0E69-   0F          ???
+0E6A-   0F          ???
+0E6B-   0F          ???
+0E6C-   0F          ???
+0E6D-   0F          ???
+0E6E-   0F          ???
+0E6F-   0F          ???
+0E70-   10 10       BPL   $0E82
+0E72-   10 10       BPL   $0E84
+0E74-   10 10       BPL   $0E86
+0E76-   10 11       BPL   $0E89
+0E78-   11 11       ORA   ($11),Y
+0E7A-   11 11       ORA   ($11),Y
+0E7C-   11 11       ORA   ($11),Y
+0E7E-   12 12       ORA   ($12)
+0E80-   12 12       ORA   ($12)
+0E82-   12 12       ORA   ($12)
+0E84-   12 13       ORA   ($13)
+0E86-   13          ???
+0E87-   13          ???
+0E88-   13          ???
+0E89-   13          ???
+0E8A-   13          ???
+0E8B-   13          ???
+0E8C-   14 14       TRB   $14
+0E8E-   14 14       TRB   $14
+0E90-   14 14       TRB   $14
+0E92-   14 15       TRB   $15
+0E94-   15 15       ORA   $15,X
+0E96-   15 15       ORA   $15,X
+0E98-   15 15       ORA   $15,X
+0E9A-   16 16       ASL   $16,X
+0E9C-   16 16       ASL   $16,X
+0E9E-   16 16       ASL   $16,X
+0EA0-   16 17       ASL   $17,X
+0EA2-   17          ???
+0EA3-   17          ???
+0EA4-   17          ???
+0EA5-   17          ???
+0EA6-   17          ???
+0EA7-   17          ???
+0EA8-   18          CLC
+0EA9-   18          CLC
+0EAA-   18          CLC
+0EAB-   18          CLC
+0EAC-   18          CLC
+0EAD-   18          CLC
+0EAE-   18          CLC
+0EAF-   19 19 19    ORA   $1919,Y
+0EB2-   19 19 19    ORA   $1919,Y
+0EB5-   19 1A 1A    ORA   $1A1A,Y
+0EB8-   1A          INC
+0EB9-   1A          INC
+0EBA-   1A          INC
+0EBB-   1A          INC
+0EBC-   1A          INC
+0EBD-   1B          ???
+0EBE-   1B          ???
+0EBF-   1B          ???
+0EC0-   1B          ???
+0EC1-   1B          ???
+0EC2-   1B          ???
+0EC3-   1B          ???
+0EC4-   1C 1C 1C    TRB   $1C1C
+0EC7-   1C 1C 1C    TRB   $1C1C
+0ECA-   1C 1D 1D    TRB   $1D1D
+0ECD-   1D 1D 1D    ORA   $1D1D,X
+0ED0-   1D 1D 1E    ORA   $1E1D,X
+0ED3-   1E 1E 1E    ASL   $1E1E,X
+0ED6-   1E 1E 1E    ASL   $1E1E,X
+0ED9-   1F          ???
+0EDA-   1F          ???
+0EDB-   1F          ???
+0EDC-   1F          ???
+0EDD-   1F          ???
+0EDE-   1F          ???
+0EDF-   1F          ???
+0EE0-   20 20 20    JSR   $2020
+0EE3-   20 20 20    JSR   $2020
+0EE6-   20 21 21    JSR   $2121
+0EE9-   21 21       AND   ($21,X)
+0EEB-   21 21       AND   ($21,X)
+0EED-   21 22       AND   ($22,X)
+0EEF-   22          ???
+0EF0-   22          ???
+0EF1-   22          ???
+0EF2-   22          ???
+0EF3-   22          ???
+0EF4-   22          ???
+0EF5-   23          ???
+0EF6-   23          ???
+0EF7-   23          ???
+0EF8-   23          ???
+0EF9-   23          ???
+0EFA-   23          ???
+0EFB-   23          ???
+0EFC-   24 24       BIT   $24
+0EFE-   24 24       BIT   $24
+0F00-   01 02       ORA   ($02,X)
+0F02-   04 08       TSB   $08
+0F04-   10 20       BPL   $0F26
+0F06-   40          RTI
+0F07-   01 02       ORA   ($02,X)
+0F09-   04 08       TSB   $08
+0F0B-   10 20       BPL   $0F2D
+0F0D-   40          RTI
+0F0E-   01 02       ORA   ($02,X)
+0F10-   04 08       TSB   $08
+0F12-   10 20       BPL   $0F34
+0F14-   40          RTI
+0F15-   01 02       ORA   ($02,X)
+0F17-   04 08       TSB   $08
+0F19-   10 20       BPL   $0F3B
+0F1B-   40          RTI
+0F1C-   01 02       ORA   ($02,X)
+0F1E-   04 08       TSB   $08
+0F20-   10 20       BPL   $0F42
+0F22-   40          RTI
+0F23-   01 02       ORA   ($02,X)
+0F25-   04 08       TSB   $08
+0F27-   10 20       BPL   $0F49
+0F29-   40          RTI
+0F2A-   01 02       ORA   ($02,X)
+0F2C-   04 08       TSB   $08
+0F2E-   10 20       BPL   $0F50
+0F30-   40          RTI
+0F31-   01 02       ORA   ($02,X)
+0F33-   04 08       TSB   $08
+0F35-   10 20       BPL   $0F57
+0F37-   40          RTI
+0F38-   01 02       ORA   ($02,X)
+0F3A-   04 08       TSB   $08
+0F3C-   10 20       BPL   $0F5E
+0F3E-   40          RTI
+0F3F-   01 02       ORA   ($02,X)
+0F41-   04 08       TSB   $08
+0F43-   10 20       BPL   $0F65
+0F45-   40          RTI
+0F46-   01 02       ORA   ($02,X)
+0F48-   04 08       TSB   $08
+0F4A-   10 20       BPL   $0F6C
+0F4C-   40          RTI
+0F4D-   01 02       ORA   ($02,X)
+0F4F-   04 08       TSB   $08
+0F51-   10 20       BPL   $0F73
+0F53-   40          RTI
+0F54-   01 02       ORA   ($02,X)
+0F56-   04 08       TSB   $08
+0F58-   10 20       BPL   $0F7A
+0F5A-   40          RTI
+0F5B-   01 02       ORA   ($02,X)
+0F5D-   04 08       TSB   $08
+0F5F-   10 20       BPL   $0F81
+0F61-   40          RTI
+0F62-   01 02       ORA   ($02,X)
+0F64-   04 08       TSB   $08
+0F66-   10 20       BPL   $0F88
+0F68-   40          RTI
+0F69-   01 02       ORA   ($02,X)
+0F6B-   04 08       TSB   $08
+0F6D-   10 20       BPL   $0F8F
+0F6F-   40          RTI
+0F70-   01 02       ORA   ($02,X)
+0F72-   04 08       TSB   $08
+0F74-   10 20       BPL   $0F96
+0F76-   40          RTI
+0F77-   01 02       ORA   ($02,X)
+0F79-   04 08       TSB   $08
+0F7B-   10 20       BPL   $0F9D
+0F7D-   40          RTI
+0F7E-   01 02       ORA   ($02,X)
+0F80-   04 08       TSB   $08
+0F82-   10 20       BPL   $0FA4
+0F84-   40          RTI
+0F85-   01 02       ORA   ($02,X)
+0F87-   04 08       TSB   $08
+0F89-   10 20       BPL   $0FAB
+0F8B-   40          RTI
+0F8C-   01 02       ORA   ($02,X)
+0F8E-   04 08       TSB   $08
+0F90-   10 20       BPL   $0FB2
+0F92-   40          RTI
+0F93-   01 02       ORA   ($02,X)
+0F95-   04 08       TSB   $08
+0F97-   10 20       BPL   $0FB9
+0F99-   40          RTI
+0F9A-   01 02       ORA   ($02,X)
+0F9C-   04 08       TSB   $08
+0F9E-   10 20       BPL   $0FC0
+0FA0-   40          RTI
+0FA1-   01 02       ORA   ($02,X)
+0FA3-   04 08       TSB   $08
+0FA5-   10 20       BPL   $0FC7
+0FA7-   40          RTI
+0FA8-   01 02       ORA   ($02,X)
+0FAA-   04 08       TSB   $08
+0FAC-   10 20       BPL   $0FCE
+0FAE-   40          RTI
+0FAF-   01 02       ORA   ($02,X)
+0FB1-   04 08       TSB   $08
+0FB3-   10 20       BPL   $0FD5
+0FB5-   40          RTI
+0FB6-   01 02       ORA   ($02,X)
+0FB8-   04 08       TSB   $08
+0FBA-   10 20       BPL   $0FDC
+0FBC-   40          RTI
+0FBD-   01 02       ORA   ($02,X)
+0FBF-   04 08       TSB   $08
+0FC1-   10 20       BPL   $0FE3
+0FC3-   40          RTI
+0FC4-   01 02       ORA   ($02,X)
+0FC6-   04 08       TSB   $08
+0FC8-   10 20       BPL   $0FEA
+0FCA-   40          RTI
+0FCB-   01 02       ORA   ($02,X)
+0FCD-   04 08       TSB   $08
+0FCF-   10 20       BPL   $0FF1
+0FD1-   40          RTI
+0FD2-   01 02       ORA   ($02,X)
+0FD4-   04 08       TSB   $08
+0FD6-   10 20       BPL   $0FF8
+0FD8-   40          RTI
+0FD9-   01 02       ORA   ($02,X)
+0FDB-   04 08       TSB   $08
+0FDD-   10 20       BPL   $0FFF
+0FDF-   40          RTI
+0FE0-   01 02       ORA   ($02,X)
+0FE2-   04 08       TSB   $08
+0FE4-   10 20       BPL   $1006
+0FE6-   40          RTI
+0FE7-   01 02       ORA   ($02,X)
+0FE9-   04 08       TSB   $08
+0FEB-   10 20       BPL   $100D
+0FED-   40          RTI
+0FEE-   01 02       ORA   ($02,X)
+0FF0-   04 08       TSB   $08
+0FF2-   10 20       BPL   $1014
+0FF4-   40          RTI
+0FF5-   01 02       ORA   ($02,X)
+0FF7-   04 08       TSB   $08
+0FF9-   10 20       BPL   $101B
+0FFB-   40          RTI
+0FFC-   01 02       ORA   ($02,X)
+0FFE-   04 08       TSB   $08

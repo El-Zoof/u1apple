@@ -1,0 +1,376 @@
+0B00-   06 00       ASL   $00
+0B02-   0E 00 35    ASL   $3500
+0B05-   00          BRK
+0B06-   6D 00 82    ADC   $8200
+0B09-   00          BRK
+0B0A-   CF          ???
+0B0B-   00          BRK
+0B0C-   2C 01 4A    BIT   $4A01
+0B0F-   49 49       EOR   #$49
+0B11-   2D 15 3F    AND   $3F15
+0B14-   3F          ???
+0B15-   37          ???
+0B16-   4D 2D 0E    EOR   $0E2D
+0B19-   3F          ???
+0B1A-   3F          ???
+0B1B-   4E 2D 3E    LSR   $3E2D
+0B1E-   77          ???
+0B1F-   2D 3E 37    AND   $373E
+0B22-   2D 15 3F    AND   $3F15
+0B25-   2E 35 3F    ROL   $3F35
+0B28-   DF          ???
+0B29-   3F          ???
+0B2A-   3F          ???
+0B2B-   3F          ???
+0B2C-   3F          ???
+0B2D-   2F          ???
+0B2E-   08          PHP
+0B2F-   2D 2D 3D    AND   $3D2D
+0B32-   18          CLC
+0B33-   27          ???
+0B34-   00          BRK
+0B35-   4A          LSR
+0B36-   49 29       EOR   #$29
+0B38-   35 3F       AND   $3F,X
+0B3A-   2E F5 4D    ROL   $4DF5
+0B3D-   49 09       EOR   #$09
+0B3F-   18          CLC
+0B40-   30 36       BMI   $0B78
+0B42-   36 36       ROL   $36,X
+0B44-   36 36       ROL   $36,X
+0B46-   26 08       ROL   $08
+0B48-   18          CLC
+0B49-   08          PHP
+0B4A-   18          CLC
+0B4B-   08          PHP
+0B4C-   18          CLC
+0B4D-   18          CLC
+0B4E-   17          ???
+0B4F-   0F          ???
+0B50-   18          CLC
+0B51-   0F          ???
+0B52-   18          CLC
+0B53-   3F          ???
+0B54-   3F          ???
+0B55-   3F          ???
+0B56-   1E 1E 1C    ASL   $1C1E,X
+0B59-   1C 4E 49    TRB   $494E
+0B5C-   2D 2D 1E    AND   $1E2D
+0B5F-   3F          ???
+0B60-   0E 1E 2D    ASL   $2D1E
+0B63-   2E 36 36    ROL   $3636
+0B66-   FD DB 2B    SBC   $2BDB,X
+0B69-   24 24       BIT   $24
+0B6B-   25 00       AND   $00
+0B6D-   92 49       STA   ($49)
+0B6F-   49 49       EOR   #$49
+0B71-   31 9F       AND   ($9F),Y
+0B73-   93          ???
+0B74-   64 2D       STZ   $2D
+0B76-   2D 0E 3E    AND   $3E0E
+0B79-   18          CLC
+0B7A-   3F          ???
+0B7B-   0E 0E 36    ASL   $360E
+0B7E-   1F          ???
+0B7F-   24 04       BIT   $04
+0B81-   00          BRK
+0B82-   49 49       EOR   #$49
+0B84-   2D 2D 75    AND   $752D
+0B87-   3F          ???
+0B88-   3F          ???
+0B89-   3F          ???
+0B8A-   37          ???
+0B8B-   2D 2D 2D    AND   $2D2D
+0B8E-   2D 0E 3F    AND   $3F0E
+0B91-   3F          ???
+0B92-   3F          ???
+0B93-   3F          ???
+0B94-   37          ???
+0B95-   2D 2D 2D    AND   $2D2D
+0B98-   2D 35 3F    AND   $3F35
+0B9B-   3F          ???
+0B9C-   3F          ???
+0B9D-   3F          ???
+0B9E-   0E 2D 2D    ASL   $2D2D
+0BA1-   2D 35 3F    AND   $3F35
+0BA4-   3F          ???
+0BA5-   3F          ???
+0BA6-   0E 2D 2D    ASL   $2D2D
+0BA9-   35 3F       AND   $3F,X
+0BAB-   3F          ???
+0BAC-   3F          ???
+0BAD-   DE DB DB    DEC   $DBDB,X
+0BB0-   2D 2D 2D    AND   $2D2D
+0BB3-   2D 2D 2D    AND   $2D2D
+0BB6-   2D 3E 3F    AND   $3F3E
+0BB9-   3F          ???
+0BBA-   3F          ???
+0BBB-   3F          ???
+0BBC-   3F          ???
+0BBD-   3F          ???
+0BBE-   37          ???
+0BBF-   2D 2D 2D    AND   $2D2D
+0BC2-   2D 2D 2D    AND   $2D2D
+0BC5-   2D 3E 3F    AND   $3F3E
+0BC8-   3F          ???
+0BC9-   3F          ???
+0BCA-   3F          ???
+0BCB-   3F          ???
+0BCC-   3F          ???
+0BCD-   27          ???
+0BCE-   00          BRK
+0BCF-   49 09       EOR   #$09
+0BD1-   2D 2D 6D    AND   $6D2D
+0BD4-   29 3E       AND   #$3E
+0BD6-   DF          ???
+0BD7-   3F          ???
+0BD8-   3F          ???
+0BD9-   37          ???
+0BDA-   2D 2D 2D    AND   $2D2D
+0BDD-   2D 35 3F    AND   $3F35
+0BE0-   3F          ???
+0BE1-   3F          ???
+0BE2-   3F          ???
+0BE3-   3F          ???
+0BE4-   3F          ???
+0BE5-   3F          ???
+0BE6-   2E 2D 2D    ROL   $2D2D
+0BE9-   2D 2D 2D    AND   $2D2D
+0BEC-   2D 35 3F    AND   $3F35
+0BEF-   3F          ???
+0BF0-   3F          ???
+0BF1-   3F          ???
+0BF2-   3F          ???
+0BF3-   3F          ???
+0BF4-   3F          ???
+0BF5-   2E 2D 2D    ROL   $2D2D
+0BF8-   2D 2D 2D    AND   $2D2D
+0BFB-   2D 35 3F    AND   $3F35
+0BFE-   3F          ???
+0BFF-   3F          ???
+0C00-   3F          ???
+0C01-   3F          ???
+0C02-   3F          ???
+0C03-   3F          ???
+0C04-   4E 49 2D    LSR   $2D49
+0C07-   2D 2D 2D    AND   $2D2D
+0C0A-   35 3F       AND   $3F,X
+0C0C-   3F          ???
+0C0D-   3F          ???
+0C0E-   3F          ???
+0C0F-   BF          ???
+0C10-   2D 2D 2D    AND   $2D2D
+0C13-   6D 39 0E    ADC   $0E39
+0C16-   FF          ???
+0C17-   3F          ???
+0C18-   3F          ???
+0C19-   3F          ???
+0C1A-   37          ???
+0C1B-   2D 2D 2D    AND   $2D2D
+0C1E-   6D 35 3F    ADC   $3F35
+0C21-   3F          ???
+0C22-   3F          ???
+0C23-   3F          ???
+0C24-   3F          ???
+0C25-   2E 2D 2D    ROL   $2D2D
+0C28-   2D 2D 25    AND   $252D
+0C2B-   00          BRK
+0C2C-   92 49       STA   ($49)
+0C2E-   49 49       EOR   #$49
+0C30-   2D 2D 35    AND   $352D
+0C33-   3F          ???
+0C34-   3F          ???
+0C35-   3F          ???
+0C36-   37          ???
+0C37-   2D 2D 2D    AND   $2D2D
+0C3A-   35 3F       AND   $3F,X
+0C3C-   3F          ???
+0C3D-   3F          ???
+0C3E-   37          ???
+0C3F-   2D 2D 2D    AND   $2D2D
+0C42-   35 3F       AND   $3F,X
+0C44-   3F          ???
+0C45-   3F          ???
+0C46-   77          ???
+0C47-   29 2D       AND   #$2D
+0C49-   2D 04 00    AND   $0004
+0C4C-   F7          ???
+0C4D-   F7          ???
+0C4E-   F7          ???
+0C4F-   F7          ???
+0C50-   F7          ???
+0C51-   F7          ???
+0C52-   F7          ???
+0C53-   F7          ???
+0C54-   F7          ???
+0C55-   F7          ???
+0C56-   F7          ???
+0C57-   F7          ???
+0C58-   F7          ???
+0C59-   F7          ???
+0C5A-   F7          ???
+0C5B-   F7          ???
+0C5C-   F7          ???
+0C5D-   F7          ???
+0C5E-   F7          ???
+0C5F-   F7          ???
+0C60-   F7          ???
+0C61-   F7          ???
+0C62-   F7          ???
+0C63-   F7          ???
+0C64-   F7          ???
+0C65-   F7          ???
+0C66-   F7          ???
+0C67-   F7          ???
+0C68-   F7          ???
+0C69-   F7          ???
+0C6A-   F7          ???
+0C6B-   F7          ???
+0C6C-   F7          ???
+0C6D-   F7          ???
+0C6E-   F7          ???
+0C6F-   F7          ???
+0C70-   F7          ???
+0C71-   F7          ???
+0C72-   F7          ???
+0C73-   F7          ???
+0C74-   F7          ???
+0C75-   F7          ???
+0C76-   F7          ???
+0C77-   F7          ???
+0C78-   F7          ???
+0C79-   F7          ???
+0C7A-   F7          ???
+0C7B-   F7          ???
+0C7C-   F7          ???
+0C7D-   F7          ???
+0C7E-   F7          ???
+0C7F-   F7          ???
+0C80-   F7          ???
+0C81-   F7          ???
+0C82-   F7          ???
+0C83-   F7          ???
+0C84-   F7          ???
+0C85-   F7          ???
+0C86-   F7          ???
+0C87-   F7          ???
+0C88-   F7          ???
+0C89-   F7          ???
+0C8A-   F7          ???
+0C8B-   F7          ???
+0C8C-   F7          ???
+0C8D-   F7          ???
+0C8E-   F7          ???
+0C8F-   F7          ???
+0C90-   F7          ???
+0C91-   F7          ???
+0C92-   F7          ???
+0C93-   F7          ???
+0C94-   F7          ???
+0C95-   F7          ???
+0C96-   F7          ???
+0C97-   F7          ???
+0C98-   F7          ???
+0C99-   F7          ???
+0C9A-   F7          ???
+0C9B-   F7          ???
+0C9C-   F7          ???
+0C9D-   F7          ???
+0C9E-   F7          ???
+0C9F-   F7          ???
+0CA0-   F7          ???
+0CA1-   F7          ???
+0CA2-   F7          ???
+0CA3-   F7          ???
+0CA4-   F7          ???
+0CA5-   F7          ???
+0CA6-   F7          ???
+0CA7-   F7          ???
+0CA8-   F7          ???
+0CA9-   F7          ???
+0CAA-   F7          ???
+0CAB-   F7          ???
+0CAC-   F7          ???
+0CAD-   F7          ???
+0CAE-   F7          ???
+0CAF-   F7          ???
+0CB0-   FF          ???
+0CB1-   FF          ???
+0CB2-   FF          ???
+0CB3-   FF          ???
+0CB4-   FF          ???
+0CB5-   FF          ???
+0CB6-   FF          ???
+0CB7-   FF          ???
+0CB8-   FF          ???
+0CB9-   FF          ???
+0CBA-   FF          ???
+0CBB-   FF          ???
+0CBC-   FF          ???
+0CBD-   FF          ???
+0CBE-   FF          ???
+0CBF-   FF          ???
+0CC0-   F7          ???
+0CC1-   F7          ???
+0CC2-   F7          ???
+0CC3-   F7          ???
+0CC4-   F7          ???
+0CC5-   F7          ???
+0CC6-   F7          ???
+0CC7-   F7          ???
+0CC8-   F7          ???
+0CC9-   F7          ???
+0CCA-   F7          ???
+0CCB-   F7          ???
+0CCC-   F7          ???
+0CCD-   F7          ???
+0CCE-   F7          ???
+0CCF-   F7          ???
+0CD0-   F7          ???
+0CD1-   F7          ???
+0CD2-   F7          ???
+0CD3-   F7          ???
+0CD4-   F7          ???
+0CD5-   F7          ???
+0CD6-   F7          ???
+0CD7-   F7          ???
+0CD8-   F7          ???
+0CD9-   F7          ???
+0CDA-   F7          ???
+0CDB-   F7          ???
+0CDC-   F7          ???
+0CDD-   F7          ???
+0CDE-   F7          ???
+0CDF-   F7          ???
+0CE0-   F7          ???
+0CE1-   F7          ???
+0CE2-   F7          ???
+0CE3-   F7          ???
+0CE4-   F7          ???
+0CE5-   F7          ???
+0CE6-   F7          ???
+0CE7-   F7          ???
+0CE8-   F7          ???
+0CE9-   F7          ???
+0CEA-   F7          ???
+0CEB-   F7          ???
+0CEC-   F7          ???
+0CED-   F7          ???
+0CEE-   F7          ???
+0CEF-   F7          ???
+0CF0-   F7          ???
+0CF1-   F7          ???
+0CF2-   F7          ???
+0CF3-   F7          ???
+0CF4-   F7          ???
+0CF5-   F7          ???
+0CF6-   F7          ???
+0CF7-   F7          ???
+0CF8-   F7          ???
+0CF9-   F7          ???
+0CFA-   F7          ???
+0CFB-   F7          ???
+0CFC-   F7          ???
+0CFD-   F7          ???
+0CFE-   F7          ???
+0CFF-   F7          ???

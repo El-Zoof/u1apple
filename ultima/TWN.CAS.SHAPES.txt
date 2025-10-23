@@ -1,0 +1,150 @@
+0E74-   07          ???
+0E75-   00          BRK
+0E76-   16 00       ASL   $00,X
+0E78-   24 00       BIT   $00
+0E7A-   33          ???
+0E7B-   00          BRK
+0E7C-   40          RTI
+0E7D-   00          BRK
+0E7E-   4A          LSR
+0E7F-   00          BRK
+0E80-   54          ???
+0E81-   00          BRK
+0E82-   5E 00 67    LSR   $6700,X
+0E85-   00          BRK
+0E86-   00          BRK
+0E87-   00          BRK
+0E88-   00          BRK
+0E89-   00          BRK
+0E8A-   49 36       EOR   #$36
+0E8C-   AE 36 1F    LDX   $1F36
+0E8F-   24 1F       BIT   $1F
+0E91-   60          RTS
+0E92-   0C 0D 0E    TSB   $0E0D
+0E95-   0E 04 00    ASL   $0004
+0E98-   92 64       STA   ($64)
+0E9A-   2D 74 75    AND   $7574
+0E9D-   3E 18 3F    ROL   $3F18,X
+0EA0-   0E 0E 36    ASL   $360E
+0EA3-   1F          ???
+0EA4-   24 25       BIT   $25
+0EA6-   00          BRK
+0EA7-   0A          ASL
+0EA8-   0E 25 0E    ASL   $0E25
+0EAB-   0C D6 33    TSB   $33D6
+0EAE-   0E 0E DF    ASL   $DF0E
+0EB1-   2B          ???
+0EB2-   20 00 92    JSR   $9200
+0EB5-   29 28       AND   #$28
+0EB7-   30 75       BMI   $0F2E
+0EB9-   1F          ???
+0EBA-   F6 6E       INC   $6E,X
+0EBC-   24 00       BIT   $00
+0EBE-   92 61       STA   ($61)
+0EC0-   0C 2E 0E    TSB   $0E2E
+0EC3-   1F          ???
+0EC4-   F6 6E       INC   $6E,X
+0EC6-   24 00       BIT   $00
+0EC8-   92 29       STA   ($29)
+0ECA-   28          PLP
+0ECB-   30 75       BMI   $0F42
+0ECD-   1F          ???
+0ECE-   F6 6E       INC   $6E,X
+0ED0-   24 00       BIT   $00
+0ED2-   52 2D       EOR   ($2D)
+0ED4-   74 F5       STZ   $F5,X
+0ED6-   33          ???
+0ED7-   1E 6E 24    ASL   $246E,X
+0EDA-   00          BRK
+0EDB-   48          PHA
+0EDC-   45 20       EOR   $20
+0EDE-   47          ???
+0EDF-   49 56       EOR   #$56
+0EE1-   45 53       EOR   $53
+0EE3-   20 59 4F    JSR   $4F59
+0EE6-   55 22       EOR   $22,X
+0EE8-   3A          DEC
+0EE9-   BA          TSX
+0EEA-   22          ???
+0EEB-   33          ???
+0EEC-   30 30       BMI   $0F1E
+0EEE-   30 20       BMI   $0F10
+0EF0-   48          PHA
+0EF1-   2E 50 2E    ROL   $2E50
+0EF4-   2C 47 2E    BIT   $2E47
+0EF7-   50 2E       BVC   $0F27
+0EF9-   2C 45 58    BIT   $5845
+0EFC-   50 2E       BVC   $0F2C
+0EFE-   22          ???
+0EFF-   3A          DEC
+0F00-   B0 35       BCS   $0F37
+0F02-   30 30       BMI   $0F34
+0F04-   30 3A       BMI   $0F40
+0F06-   43          ???
+0F07-   28          PLP
+0F08-   30 29       BMI   $0F33
+0F0A-   D0 43       BNE   $0F4F
+0F0C-   28          PLP
+0F0D-   30 29       BMI   $0F38
+0F0F-   C8          INY
+0F10-   33          ???
+0F11-   30 30       BMI   $0F43
+0F13-   30 3A       BMI   $0F4F
+0F15-   45 50       EOR   $50
+0F17-   D0 45       BNE   $0F5E
+0F19-   50 C8       BVC   $0EE3
+0F1B-   33          ???
+0F1C-   30 30       BMI   $0F4E
+0F1E-   30 3A       BMI   $0F5A
+0F20-   43          ???
+0F21-   28          PLP
+0F22-   37          ???
+0F23-   29 D0       AND   #$D0
+0F25-   43          ???
+0F26-   28          PLP
+0F27-   37          ???
+0F28-   29 C8       AND   #$C8
+0F2A-   33          ???
+0F2B-   30 30       BMI   $0F5D
+0F2D-   30 3A       BMI   $0F69
+0F2F-   A9 32       LDA   #$32
+0F31-   35 35       AND   $35,X
+0F33-   00          BRK
+0F34-   F5 0F       SBC   $0F,X
+0F36-   BC 04 AD    LDY   $AD04,X
+0F39-   50 58       BVC   $0F93
+0F3B-   C8          INY
+0F3C-   44          ???
+0F3D-   58          CLI
+0F3E-   D1 30       CMP   ($30),Y
+0F40-   CD 4D 58    CMP   $584D
+0F43-   28          PLP
+0F44-   35 29       AND   $29,X
+0F46-   D1 35       CMP   ($35),Y
+0F48-   CD 4D 59    CMP   $594D
+0F4B-   28          PLP
+0F4C-   35 29       AND   $29,X
+0F4E-   CF          ???
+0F4F-   30 CD       BMI   $0F1E
+0F51-   54          ???
+0F52-   49 CF       EOR   #$CF
+0F54-   37          ???
+0F55-   30 30       BMI   $0F87
+0F57-   30 CD       BMI   $0F26
+0F59-   4B          ???
+0F5A-   36 CF       ROL   $CF,X
+0F5C-   32 30       AND   ($30)
+0F5E-   C4 A9       CPY   $A9
+0F60-   33          ???
+0F61-   35 3A       AND   $3A,X
+0F63-   BA          TSX
+0F64-   22          ???
+0F65-   53          ???
+0F66-   48          PHA
+0F67-   45 20       EOR   $20
+0F69-   41 4C       EOR   ($4C,X)
+0F6B-   53          ???
+0F6C-   4F          ???
+0F6D-   20 54 45    JSR   $4554
+0F70-   4C 4C 53    JMP   $534C
+0F73-   20 00 00    JSR   $0000

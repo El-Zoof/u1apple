@@ -1,0 +1,19 @@
+6900-   A2 FF       LDX   #$FF
+6902-   BD 00 E0    LDA   $E000,X
+6905-   4A          LSR
+6906-   A8          TAY
+6907-   88          DEY
+6908-   D0 FD       BNE   $6907
+690A-   AD 30 C0    LDA   $C030    rw:SPKR
+690D-   CA          DEX
+690E-   D0 F2       BNE   $6902
+6910-   A9 00       LDA   #$00
+6912-   18          CLC
+6913-   69 01       ADC   #$01
+6915-   F0 0A       BEQ   $6921
+6917-   AA          TAX
+6918-   CA          DEX
+6919-   D0 FD       BNE   $6918
+691B-   AC 30 C0    LDY   $C030    rw:SPKR
+691E-   4C 12 69    JMP   $6912
+6921-   60          RTS

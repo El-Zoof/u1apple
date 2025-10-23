@@ -1,0 +1,5857 @@
+7800-   0A          ASL
+7801-   78          SEI
+7802-   2D 78 E8    AND   $E878
+7805-   82          ???
+7806-   41 8E       EOR   ($8E,X)
+7808-   FF          ???
+7809-   FF          ???
+780A-   44          ???
+780B-   80 01       BRA   $780E
+780D-   FF          ???
+780E-   95 00       STA   $00,X
+7810-   00          BRK
+7811-   51 80       EOR   ($80),Y
+7813-   05 F2       ORA   $F2
+7815-   95 00       STA   $00,X
+7817-   00          BRK
+7818-   58          CLI
+7819-   00          BRK
+781A-   87          ???
+781B-   62          ???
+781C-   00          BRK
+781D-   00          BRK
+781E-   00          BRK
+781F-   59 00 82    EOR   $8200,Y
+7822-   40          RTI
+7823-   00          BRK
+7824-   00          BRK
+7825-   00          BRK
+7826-   57          ???
+7827-   00          BRK
+7828-   00          BRK
+7829-   00          BRK
+782A-   00          BRK
+782B-   00          BRK
+782C-   00          BRK
+782D-   43          ???
+782E-   00          BRK
+782F-   39 00 01    AND   $0100,Y
+7832-   00          BRK
+7833-   0A          ASL
+7834-   00          BRK
+7835-   00          BRK
+7836-   00          BRK
+7837-   00          BRK
+7838-   00          BRK
+7839-   00          BRK
+783A-   00          BRK
+783B-   00          BRK
+783C-   00          BRK
+783D-   00          BRK
+783E-   00          BRK
+783F-   00          BRK
+7840-   00          BRK
+7841-   00          BRK
+7842-   00          BRK
+7843-   00          BRK
+7844-   00          BRK
+7845-   00          BRK
+7846-   00          BRK
+7847-   00          BRK
+7848-   00          BRK
+7849-   00          BRK
+784A-   00          BRK
+784B-   00          BRK
+784C-   00          BRK
+784D-   00          BRK
+784E-   00          BRK
+784F-   00          BRK
+7850-   00          BRK
+7851-   00          BRK
+7852-   00          BRK
+7853-   00          BRK
+7854-   00          BRK
+7855-   00          BRK
+7856-   00          BRK
+7857-   00          BRK
+7858-   00          BRK
+7859-   00          BRK
+785A-   00          BRK
+785B-   00          BRK
+785C-   00          BRK
+785D-   00          BRK
+785E-   00          BRK
+785F-   00          BRK
+7860-   00          BRK
+7861-   00          BRK
+7862-   00          BRK
+7863-   00          BRK
+7864-   00          BRK
+7865-   00          BRK
+7866-   43          ???
+7867-   80 25       BRA   $788E
+7869-   00          BRK
+786A-   01 00       ORA   ($00,X)
+786C-   0A          ASL
+786D-   0F          ???
+786E-   76 94       ROR   $94,X
+7870-   0F          ???
+7871-   67          ???
+7872-   94 0F       STY   $0F,X
+7874-   58          CLI
+7875-   94 0F       STY   $0F,X
+7877-   49 94       EOR   #$94
+7879-   0F          ???
+787A-   3A          DEC
+787B-   94 0F       STY   $0F,X
+787D-   2B          ???
+787E-   94 0F       STY   $0F,X
+7880-   1C 94 0F    TRB   $0F94
+7883-   0D 94 04    ORA   $0494
+7886-   FB          ???
+7887-   95 04       STA   $04,X
+7889-   F7          ???
+788A-   95 50       STA   $50,X
+788C-   57          ???
+788D-   57          ???
+788E-   00          BRK
+788F-   01 00       ORA   ($00,X)
+7891-   10 00       BPL   $7893
+7893-   00          BRK
+7894-   00          BRK
+7895-   00          BRK
+7896-   00          BRK
+7897-   00          BRK
+7898-   00          BRK
+7899-   00          BRK
+789A-   00          BRK
+789B-   00          BRK
+789C-   00          BRK
+789D-   00          BRK
+789E-   00          BRK
+789F-   00          BRK
+78A0-   00          BRK
+78A1-   00          BRK
+78A2-   00          BRK
+78A3-   00          BRK
+78A4-   00          BRK
+78A5-   00          BRK
+78A6-   00          BRK
+78A7-   00          BRK
+78A8-   00          BRK
+78A9-   00          BRK
+78AA-   00          BRK
+78AB-   00          BRK
+78AC-   00          BRK
+78AD-   00          BRK
+78AE-   00          BRK
+78AF-   00          BRK
+78B0-   00          BRK
+78B1-   00          BRK
+78B2-   00          BRK
+78B3-   00          BRK
+78B4-   00          BRK
+78B5-   00          BRK
+78B6-   00          BRK
+78B7-   00          BRK
+78B8-   00          BRK
+78B9-   00          BRK
+78BA-   00          BRK
+78BB-   00          BRK
+78BC-   00          BRK
+78BD-   00          BRK
+78BE-   00          BRK
+78BF-   00          BRK
+78C0-   00          BRK
+78C1-   00          BRK
+78C2-   00          BRK
+78C3-   00          BRK
+78C4-   00          BRK
+78C5-   00          BRK
+78C6-   00          BRK
+78C7-   00          BRK
+78C8-   00          BRK
+78C9-   00          BRK
+78CA-   00          BRK
+78CB-   00          BRK
+78CC-   00          BRK
+78CD-   00          BRK
+78CE-   00          BRK
+78CF-   00          BRK
+78D0-   00          BRK
+78D1-   00          BRK
+78D2-   00          BRK
+78D3-   00          BRK
+78D4-   00          BRK
+78D5-   00          BRK
+78D6-   00          BRK
+78D7-   00          BRK
+78D8-   00          BRK
+78D9-   00          BRK
+78DA-   00          BRK
+78DB-   00          BRK
+78DC-   00          BRK
+78DD-   00          BRK
+78DE-   00          BRK
+78DF-   00          BRK
+78E0-   00          BRK
+78E1-   00          BRK
+78E2-   50 D7       BVC   $78BB
+78E4-   37          ???
+78E5-   00          BRK
+78E6-   01 00       ORA   ($00,X)
+78E8-   10 05       BPL   $78EF
+78EA-   80 8F       BRA   $787B
+78EC-   06 7A       ASL   $7A
+78EE-   8F          ???
+78EF-   04 76       TSB   $76
+78F1-   8F          ???
+78F2-   03          ???
+78F3-   73          ???
+78F4-   8F          ???
+78F5-   0D 66 8F    ORA   $8F66
+78F8-   05 61       ORA   $61
+78FA-   8F          ???
+78FB-   0B          ???
+78FC-   56 8F       LSR   $8F,X
+78FE-   0C 4A 8F    TSB   $8F4A
+7901-   06 44       ASL   $44
+7903-   8F          ???
+7904-   04 40       TSB   $40
+7906-   8F          ???
+7907-   05 3B       ORA   $3B
+7909-   8F          ???
+790A-   08          PHP
+790B-   33          ???
+790C-   8F          ???
+790D-   06 2D       ASL   $2D
+790F-   8F          ???
+7910-   0B          ???
+7911-   22          ???
+7912-   8F          ???
+7913-   06 1C       ASL   $1C
+7915-   8F          ???
+7916-   07          ???
+7917-   15 8F       ORA   $8F,X
+7919-   56 45       LSR   $45,X
+791B-   3E 00 01    ROL   $0100,X
+791E-   00          BRK
+791F-   0B          ???
+7920-   00          BRK
+7921-   00          BRK
+7922-   00          BRK
+7923-   00          BRK
+7924-   00          BRK
+7925-   00          BRK
+7926-   00          BRK
+7927-   00          BRK
+7928-   00          BRK
+7929-   00          BRK
+792A-   00          BRK
+792B-   00          BRK
+792C-   00          BRK
+792D-   00          BRK
+792E-   00          BRK
+792F-   00          BRK
+7930-   00          BRK
+7931-   00          BRK
+7932-   00          BRK
+7933-   00          BRK
+7934-   00          BRK
+7935-   00          BRK
+7936-   00          BRK
+7937-   00          BRK
+7938-   00          BRK
+7939-   00          BRK
+793A-   00          BRK
+793B-   00          BRK
+793C-   00          BRK
+793D-   00          BRK
+793E-   00          BRK
+793F-   00          BRK
+7940-   00          BRK
+7941-   00          BRK
+7942-   00          BRK
+7943-   00          BRK
+7944-   00          BRK
+7945-   00          BRK
+7946-   00          BRK
+7947-   00          BRK
+7948-   00          BRK
+7949-   00          BRK
+794A-   00          BRK
+794B-   00          BRK
+794C-   00          BRK
+794D-   00          BRK
+794E-   00          BRK
+794F-   00          BRK
+7950-   00          BRK
+7951-   00          BRK
+7952-   00          BRK
+7953-   00          BRK
+7954-   00          BRK
+7955-   00          BRK
+7956-   00          BRK
+7957-   56 C5       LSR   $C5,X
+7959-   28          PLP
+795A-   00          BRK
+795B-   01 00       ORA   ($00,X)
+795D-   0B          ???
+795E-   04 11       TSB   $11
+7960-   8F          ???
+7961-   05 0C       ORA   $0C
+7963-   8F          ???
+7964-   04 08       TSB   $08
+7966-   8F          ???
+7967-   04 04       TSB   $04
+7969-   8F          ???
+796A-   07          ???
+796B-   FD 8E 07    SBC   $078E,X
+796E-   F6 8E       INC   $8E,X
+7970-   07          ???
+7971-   EF          ???
+7972-   8E 07 E8    STX   $E807
+7975-   8E 0B DD    STX   $DD0B
+7978-   8E 0B D2    STX   $D20B
+797B-   8E 0C C6    STX   $C60C
+797E-   8E 41 52    STX   $5241
+7981-   25 00       AND   $00
+7983-   01 00       ORA   ($00,X)
+7985-   06 00       ASL   $00
+7987-   00          BRK
+7988-   00          BRK
+7989-   00          BRK
+798A-   00          BRK
+798B-   00          BRK
+798C-   00          BRK
+798D-   00          BRK
+798E-   00          BRK
+798F-   00          BRK
+7990-   00          BRK
+7991-   00          BRK
+7992-   00          BRK
+7993-   00          BRK
+7994-   00          BRK
+7995-   00          BRK
+7996-   00          BRK
+7997-   00          BRK
+7998-   00          BRK
+7999-   00          BRK
+799A-   00          BRK
+799B-   00          BRK
+799C-   00          BRK
+799D-   00          BRK
+799E-   00          BRK
+799F-   00          BRK
+79A0-   00          BRK
+79A1-   00          BRK
+79A2-   00          BRK
+79A3-   00          BRK
+79A4-   41 D2       EOR   ($D2,X)
+79A6-   19 00 01    ORA   $0100,Y
+79A9-   00          BRK
+79AA-   06 04       ASL   $04
+79AC-   C2          ???
+79AD-   8E 0D B5    STX   $B50D
+79B0-   8E 0A AB    STX   $AB0A
+79B3-   8E 0A A1    STX   $A10A
+79B6-   8E 0B 96    STX   $960B
+79B9-   8E 0C 8A    STX   $8A0C
+79BC-   8E 53 50    STX   $5053
+79BF-   3E 00 01    ROL   $0100,X
+79C2-   00          BRK
+79C3-   0B          ???
+79C4-   00          BRK
+79C5-   00          BRK
+79C6-   00          BRK
+79C7-   00          BRK
+79C8-   00          BRK
+79C9-   00          BRK
+79CA-   00          BRK
+79CB-   00          BRK
+79CC-   00          BRK
+79CD-   00          BRK
+79CE-   00          BRK
+79CF-   00          BRK
+79D0-   00          BRK
+79D1-   00          BRK
+79D2-   00          BRK
+79D3-   00          BRK
+79D4-   00          BRK
+79D5-   00          BRK
+79D6-   00          BRK
+79D7-   00          BRK
+79D8-   00          BRK
+79D9-   00          BRK
+79DA-   00          BRK
+79DB-   00          BRK
+79DC-   00          BRK
+79DD-   00          BRK
+79DE-   00          BRK
+79DF-   00          BRK
+79E0-   00          BRK
+79E1-   00          BRK
+79E2-   00          BRK
+79E3-   00          BRK
+79E4-   00          BRK
+79E5-   00          BRK
+79E6-   00          BRK
+79E7-   00          BRK
+79E8-   00          BRK
+79E9-   00          BRK
+79EA-   00          BRK
+79EB-   00          BRK
+79EC-   00          BRK
+79ED-   00          BRK
+79EE-   00          BRK
+79EF-   00          BRK
+79F0-   00          BRK
+79F1-   00          BRK
+79F2-   00          BRK
+79F3-   00          BRK
+79F4-   00          BRK
+79F5-   00          BRK
+79F6-   00          BRK
+79F7-   00          BRK
+79F8-   00          BRK
+79F9-   00          BRK
+79FA-   00          BRK
+79FB-   53          ???
+79FC-   D0 28       BNE   $7A26
+79FE-   00          BRK
+79FF-   01 00       ORA   ($00,X)
+7A01-   0B          ???
+7A02-   06 84       ASL   $84
+7A04-   8E 04 80    STX   $8004
+7A07-   8E 06 7A    STX   $7A06
+7A0A-   8E 0A 70    STX   $700A
+7A0D-   8E 05 6B    STX   $6B05
+7A10-   8E 0B 60    STX   $600B
+7A13-   8E 09 57    STX   $5709
+7A16-   8E 05 52    STX   $5205
+7A19-   8E 06 4C    STX   $4C06
+7A1C-   8E 07 45    STX   $4507
+7A1F-   8E 04 41    STX   $4104
+7A22-   8E 54 C4    STX   $C454
+7A25-   FA          PLX
+7A26-   00          BRK
+7A27-   01 00       ORA   ($00,X)
+7A29-   51 00       EOR   ($00),Y
+7A2B-   00          BRK
+7A2C-   00          BRK
+7A2D-   1A          INC
+7A2E-   BB          ???
+7A2F-   93          ???
+7A30-   1B          ???
+7A31-   A0 93       LDY   #$93
+7A33-   16 8A       ASL   $8A,X
+7A35-   93          ???
+7A36-   19 71 93    ORA   $9371,Y
+7A39-   16 5B       ASL   $5B,X
+7A3B-   93          ???
+7A3C-   10 4B       BPL   $7A89
+7A3E-   93          ???
+7A3F-   16 35       ASL   $35,X
+7A41-   93          ???
+7A42-   15 20       ORA   $20,X
+7A44-   93          ???
+7A45-   0F          ???
+7A46-   11 93       ORA   ($93),Y
+7A48-   14 FD       TRB   $FD
+7A4A-   92 15       STA   ($15)
+7A4C-   E8          INX
+7A4D-   92 10       STA   ($10)
+7A4F-   D8          CLD
+7A50-   92 07       STA   ($07)
+7A52-   D1 92       CMP   ($92),Y
+7A54-   04 CD       TSB   $CD
+7A56-   92 04       STA   ($04)
+7A58-   C9 92       CMP   #$92
+7A5A-   04 C5       TSB   $C5
+7A5C-   92 06       STA   ($06)
+7A5E-   BF          ???
+7A5F-   92 03       STA   ($03)
+7A61-   BC 92 04    LDY   $0492,X
+7A64-   B8          CLV
+7A65-   92 04       STA   ($04)
+7A67-   B4 92       LDY   $92,X
+7A69-   14 A0       TRB   $A0
+7A6B-   92 14       STA   ($14)
+7A6D-   8C 92 18    STY   $1892
+7A70-   74 92       STZ   $92,X
+7A72-   1C 58 92    TRB   $9258
+7A75-   0D 4B 92    ORA   $924B
+7A78-   10 3B       BPL   $7AB5
+7A7A-   92 19       STA   ($19)
+7A7C-   22          ???
+7A7D-   92 0D       STA   ($0D)
+7A7F-   15 92       ORA   $92,X
+7A81-   0D 08 92    ORA   $9208
+7A84-   10 F8       BPL   $7A7E
+7A86-   91 13       STA   ($13),Y
+7A88-   E5 91       SBC   $91
+7A8A-   18          CLC
+7A8B-   CD 91 06    CMP   $0691
+7A8E-   C7          ???
+7A8F-   91 05       STA   ($05),Y
+7A91-   C2          ???
+7A92-   91 05       STA   ($05),Y
+7A94-   BD 91 04    LDA   $0491,X
+7A97-   B9 91 04    LDA   $0491,Y
+7A9A-   B5 91       LDA   $91,X
+7A9C-   05 B0       ORA   $B0
+7A9E-   91 04       STA   ($04),Y
+7AA0-   AC 91 09    LDY   $0991
+7AA3-   A3          ???
+7AA4-   91 15       STA   ($15),Y
+7AA6-   8E 91 18    STX   $1891
+7AA9-   76 91       ROR   $91,X
+7AAB-   0D 69 91    ORA   $9169
+7AAE-   15 54       ORA   $54,X
+7AB0-   91 11       STA   ($11),Y
+7AB2-   43          ???
+7AB3-   91 0F       STA   ($0F),Y
+7AB5-   34 91       BIT   $91,X
+7AB7-   0E 26 91    ASL   $9126
+7ABA-   12 14       ORA   ($14)
+7ABC-   91 0B       STA   ($0B),Y
+7ABE-   09 91       ORA   #$91
+7AC0-   11 F8       ORA   ($F8),Y
+7AC2-   90 0E       BCC   $7AD2
+7AC4-   EA          NOP
+7AC5-   90 0E       BCC   $7AD5
+7AC7-   DC          ???
+7AC8-   90 06       BCC   $7AD0
+7ACA-   D6 90       DEC   $90,X
+7ACC-   0C CA 90    TSB   $90CA
+7ACF-   05 C5       ORA   $C5
+7AD1-   90 08       BCC   $7ADB
+7AD3-   BD 90 0B    LDA   $0B90,X
+7AD6-   B2 90       LDA   ($90)
+7AD8-   06 AC       ASL   $AC
+7ADA-   90 06       BCC   $7AE2
+7ADC-   A6 90       LDX   $90
+7ADE-   04 A2       TSB   $A2
+7AE0-   90 18       BCC   $7AFA
+7AE2-   8A          TXA
+7AE3-   90 15       BCC   $7AFA
+7AE5-   75 90       ADC   $90,X
+7AE7-   1A          INC
+7AE8-   5B          ???
+7AE9-   90 11       BCC   $7AFC
+7AEB-   4A          LSR
+7AEC-   90 0D       BCC   $7AFB
+7AEE-   3D 90 0F    AND   $0F90,X
+7AF1-   2E 90 13    ROL   $1390
+7AF4-   1B          ???
+7AF5-   90 14       BCC   $7B0B
+7AF7-   07          ???
+7AF8-   90 11       BCC   $7B0B
+7AFA-   F6 8F       INC   $8F,X
+7AFC-   0E E8 8F    ASL   $8FE8
+7AFF-   13          ???
+7B00-   D5 8F       CMP   $8F,X
+7B02-   0D C8 8F    ORA   $8FC8
+7B05-   06 C2       ASL   $C2
+7B07-   8F          ???
+7B08-   07          ???
+7B09-   BB          ???
+7B0A-   8F          ???
+7B0B-   05 B6       ORA   $B6
+7B0D-   8F          ???
+7B0E-   07          ???
+7B0F-   AF          ???
+7B10-   8F          ???
+7B11-   09 A6       ORA   #$A6
+7B13-   8F          ???
+7B14-   0B          ???
+7B15-   9B          ???
+7B16-   8F          ???
+7B17-   0A          ASL
+7B18-   91 8F       STA   ($8F),Y
+7B1A-   0C 85 8F    TSB   $8F85
+7B1D-   4D 45 63    EOR   $6345
+7B20-   00          BRK
+7B21-   02          ???
+7B22-   00          BRK
+7B23-   03          ???
+7B24-   00          BRK
+7B25-   06 00       ASL   $00
+7B27-   00          BRK
+7B28-   00          BRK
+7B29-   00          BRK
+7B2A-   00          BRK
+7B2B-   00          BRK
+7B2C-   00          BRK
+7B2D-   00          BRK
+7B2E-   00          BRK
+7B2F-   00          BRK
+7B30-   00          BRK
+7B31-   00          BRK
+7B32-   00          BRK
+7B33-   00          BRK
+7B34-   00          BRK
+7B35-   00          BRK
+7B36-   00          BRK
+7B37-   00          BRK
+7B38-   00          BRK
+7B39-   00          BRK
+7B3A-   00          BRK
+7B3B-   00          BRK
+7B3C-   00          BRK
+7B3D-   00          BRK
+7B3E-   00          BRK
+7B3F-   00          BRK
+7B40-   00          BRK
+7B41-   00          BRK
+7B42-   00          BRK
+7B43-   00          BRK
+7B44-   00          BRK
+7B45-   00          BRK
+7B46-   00          BRK
+7B47-   00          BRK
+7B48-   00          BRK
+7B49-   00          BRK
+7B4A-   00          BRK
+7B4B-   00          BRK
+7B4C-   00          BRK
+7B4D-   00          BRK
+7B4E-   00          BRK
+7B4F-   00          BRK
+7B50-   00          BRK
+7B51-   00          BRK
+7B52-   00          BRK
+7B53-   00          BRK
+7B54-   00          BRK
+7B55-   00          BRK
+7B56-   00          BRK
+7B57-   00          BRK
+7B58-   00          BRK
+7B59-   00          BRK
+7B5A-   00          BRK
+7B5B-   00          BRK
+7B5C-   00          BRK
+7B5D-   00          BRK
+7B5E-   00          BRK
+7B5F-   00          BRK
+7B60-   00          BRK
+7B61-   00          BRK
+7B62-   00          BRK
+7B63-   00          BRK
+7B64-   00          BRK
+7B65-   00          BRK
+7B66-   00          BRK
+7B67-   00          BRK
+7B68-   00          BRK
+7B69-   00          BRK
+7B6A-   00          BRK
+7B6B-   00          BRK
+7B6C-   00          BRK
+7B6D-   00          BRK
+7B6E-   00          BRK
+7B6F-   00          BRK
+7B70-   00          BRK
+7B71-   00          BRK
+7B72-   00          BRK
+7B73-   00          BRK
+7B74-   00          BRK
+7B75-   00          BRK
+7B76-   00          BRK
+7B77-   00          BRK
+7B78-   00          BRK
+7B79-   00          BRK
+7B7A-   00          BRK
+7B7B-   00          BRK
+7B7C-   00          BRK
+7B7D-   00          BRK
+7B7E-   00          BRK
+7B7F-   00          BRK
+7B80-   47          ???
+7B81-   55 63       EOR   $63,X
+7B83-   00          BRK
+7B84-   02          ???
+7B85-   00          BRK
+7B86-   03          ???
+7B87-   00          BRK
+7B88-   06 00       ASL   $00
+7B8A-   00          BRK
+7B8B-   00          BRK
+7B8C-   00          BRK
+7B8D-   00          BRK
+7B8E-   00          BRK
+7B8F-   00          BRK
+7B90-   00          BRK
+7B91-   00          BRK
+7B92-   00          BRK
+7B93-   00          BRK
+7B94-   00          BRK
+7B95-   00          BRK
+7B96-   00          BRK
+7B97-   00          BRK
+7B98-   00          BRK
+7B99-   00          BRK
+7B9A-   00          BRK
+7B9B-   00          BRK
+7B9C-   00          BRK
+7B9D-   00          BRK
+7B9E-   00          BRK
+7B9F-   00          BRK
+7BA0-   00          BRK
+7BA1-   00          BRK
+7BA2-   00          BRK
+7BA3-   00          BRK
+7BA4-   00          BRK
+7BA5-   00          BRK
+7BA6-   00          BRK
+7BA7-   00          BRK
+7BA8-   00          BRK
+7BA9-   00          BRK
+7BAA-   00          BRK
+7BAB-   00          BRK
+7BAC-   00          BRK
+7BAD-   00          BRK
+7BAE-   00          BRK
+7BAF-   00          BRK
+7BB0-   00          BRK
+7BB1-   00          BRK
+7BB2-   00          BRK
+7BB3-   00          BRK
+7BB4-   00          BRK
+7BB5-   00          BRK
+7BB6-   00          BRK
+7BB7-   00          BRK
+7BB8-   00          BRK
+7BB9-   00          BRK
+7BBA-   00          BRK
+7BBB-   00          BRK
+7BBC-   00          BRK
+7BBD-   00          BRK
+7BBE-   00          BRK
+7BBF-   00          BRK
+7BC0-   00          BRK
+7BC1-   00          BRK
+7BC2-   00          BRK
+7BC3-   00          BRK
+7BC4-   00          BRK
+7BC5-   00          BRK
+7BC6-   00          BRK
+7BC7-   00          BRK
+7BC8-   00          BRK
+7BC9-   00          BRK
+7BCA-   00          BRK
+7BCB-   00          BRK
+7BCC-   00          BRK
+7BCD-   00          BRK
+7BCE-   00          BRK
+7BCF-   00          BRK
+7BD0-   00          BRK
+7BD1-   00          BRK
+7BD2-   00          BRK
+7BD3-   00          BRK
+7BD4-   00          BRK
+7BD5-   00          BRK
+7BD6-   00          BRK
+7BD7-   00          BRK
+7BD8-   00          BRK
+7BD9-   00          BRK
+7BDA-   00          BRK
+7BDB-   00          BRK
+7BDC-   00          BRK
+7BDD-   00          BRK
+7BDE-   00          BRK
+7BDF-   00          BRK
+7BE0-   00          BRK
+7BE1-   00          BRK
+7BE2-   00          BRK
+7BE3-   52 45       EOR   ($45)
+7BE5-   1B          ???
+7BE6-   00          BRK
+7BE7-   01 00       ORA   ($00,X)
+7BE9-   04 00       TSB   $00
+7BEB-   00          BRK
+7BEC-   00          BRK
+7BED-   00          BRK
+7BEE-   00          BRK
+7BEF-   00          BRK
+7BF0-   00          BRK
+7BF1-   00          BRK
+7BF2-   00          BRK
+7BF3-   00          BRK
+7BF4-   00          BRK
+7BF5-   00          BRK
+7BF6-   00          BRK
+7BF7-   00          BRK
+7BF8-   00          BRK
+7BF9-   00          BRK
+7BFA-   00          BRK
+7BFB-   00          BRK
+7BFC-   00          BRK
+7BFD-   00          BRK
+7BFE-   4D CE 91    EOR   $91CE
+7C01-   00          BRK
+7C02-   01 00       ORA   ($00,X)
+7C04-   2E 04 EE    ROL   $EE04
+7C07-   95 05       STA   $05,X
+7C09-   E9 95       SBC   #$95
+7C0B-   04 E5       TSB   $E5
+7C0D-   95 05       STA   $05,X
+7C0F-   E0 95       CPX   #$95
+7C11-   08          PHP
+7C12-   D8          CLD
+7C13-   95 05       STA   $05,X
+7C15-   D3          ???
+7C16-   95 11       STA   $11,X
+7C18-   C2          ???
+7C19-   95 0C       STA   $0C,X
+7C1B-   B6 95       LDX   $95,Y
+7C1D-   0D A9 95    ORA   $95A9
+7C20-   0D 9C 95    ORA   $959C
+7C23-   06 96       ASL   $96
+7C25-   95 04       STA   $04,X
+7C27-   92 95       STA   ($95)
+7C29-   0E 84 95    ASL   $9584
+7C2C-   0B          ???
+7C2D-   79 95 0A    ADC   $0A95,Y
+7C30-   6F          ???
+7C31-   95 05       STA   $05,X
+7C33-   6A          ROR
+7C34-   95 03       STA   $03,X
+7C36-   67          ???
+7C37-   95 06       STA   $06,X
+7C39-   61 95       ADC   ($95,X)
+7C3B-   0B          ???
+7C3C-   56 95       LSR   $95,X
+7C3E-   03          ???
+7C3F-   53          ???
+7C40-   95 06       STA   $06,X
+7C42-   4D 95 06    EOR   $0695
+7C45-   47          ???
+7C46-   95 08       STA   $08,X
+7C48-   3F          ???
+7C49-   95 05       STA   $05,X
+7C4B-   3A          DEC
+7C4C-   95 09       STA   $09,X
+7C4E-   31 95       AND   ($95),Y
+7C50-   03          ???
+7C51-   2E 95 0C    ROL   $0C95
+7C54-   22          ???
+7C55-   95 05       STA   $05,X
+7C57-   1D 95 03    ORA   $0395,X
+7C5A-   1A          INC
+7C5B-   95 07       STA   $07,X
+7C5D-   13          ???
+7C5E-   95 0A       STA   $0A,X
+7C60-   09 95       ORA   #$95
+7C62-   05 04       ORA   $04
+7C64-   95 06       STA   $06,X
+7C66-   FE 94 0F    INC   $0F94,X
+7C69-   EF          ???
+7C6A-   94 08       STY   $08,X
+7C6C-   E7          ???
+7C6D-   94 0F       STY   $0F,X
+7C6F-   D8          CLD
+7C70-   94 07       STY   $07,X
+7C72-   D1 94       CMP   ($94),Y
+7C74-   07          ???
+7C75-   CA          DEX
+7C76-   94 0E       STY   $0E,X
+7C78-   BC 94 10    LDY   $1094,X
+7C7B-   AC 94 05    LDY   $0594
+7C7E-   A7          ???
+7C7F-   94 06       STY   $06,X
+7C81-   A1 94       LDA   ($94,X)
+7C83-   0C 95 94    TSB   $9495
+7C86-   04 91       TSB   $91
+7C88-   94 06       STY   $06,X
+7C8A-   8B          ???
+7C8B-   94 06       STY   $06,X
+7C8D-   85 94       STA   $94
+7C8F-   4D 4E BB    EOR   $BB4E
+7C92-   02          ???
+7C93-   02          ???
+7C94-   00          BRK
+7C95-   03          ???
+7C96-   00          BRK
+7C97-   2E 81 00    ROL   $0081
+7C9A-   00          BRK
+7C9B-   00          BRK
+7C9C-   00          BRK
+7C9D-   83          ???
+7C9E-   40          RTI
+7C9F-   00          BRK
+7CA0-   00          BRK
+7CA1-   00          BRK
+7CA2-   81 00       STA   ($00,X)
+7CA4-   00          BRK
+7CA5-   00          BRK
+7CA6-   00          BRK
+7CA7-   82          ???
+7CA8-   40          RTI
+7CA9-   00          BRK
+7CAA-   00          BRK
+7CAB-   00          BRK
+7CAC-   83          ???
+7CAD-   40          RTI
+7CAE-   00          BRK
+7CAF-   00          BRK
+7CB0-   00          BRK
+7CB1-   81 00       STA   ($00,X)
+7CB3-   00          BRK
+7CB4-   00          BRK
+7CB5-   00          BRK
+7CB6-   83          ???
+7CB7-   00          BRK
+7CB8-   00          BRK
+7CB9-   00          BRK
+7CBA-   00          BRK
+7CBB-   83          ???
+7CBC-   00          BRK
+7CBD-   00          BRK
+7CBE-   00          BRK
+7CBF-   00          BRK
+7CC0-   82          ???
+7CC1-   00          BRK
+7CC2-   00          BRK
+7CC3-   00          BRK
+7CC4-   00          BRK
+7CC5-   81 00       STA   ($00,X)
+7CC7-   00          BRK
+7CC8-   00          BRK
+7CC9-   00          BRK
+7CCA-   83          ???
+7CCB-   00          BRK
+7CCC-   00          BRK
+7CCD-   00          BRK
+7CCE-   00          BRK
+7CCF-   83          ???
+7CD0-   00          BRK
+7CD1-   00          BRK
+7CD2-   00          BRK
+7CD3-   00          BRK
+7CD4-   84 20       STY   $20
+7CD6-   00          BRK
+7CD7-   00          BRK
+7CD8-   00          BRK
+7CD9-   81 00       STA   ($00,X)
+7CDB-   00          BRK
+7CDC-   00          BRK
+7CDD-   00          BRK
+7CDE-   83          ???
+7CDF-   00          BRK
+7CE0-   00          BRK
+7CE1-   00          BRK
+7CE2-   00          BRK
+7CE3-   83          ???
+7CE4-   00          BRK
+7CE5-   00          BRK
+7CE6-   00          BRK
+7CE7-   00          BRK
+7CE8-   84 00       STY   $00
+7CEA-   00          BRK
+7CEB-   00          BRK
+7CEC-   00          BRK
+7CED-   81 00       STA   ($00,X)
+7CEF-   00          BRK
+7CF0-   00          BRK
+7CF1-   00          BRK
+7CF2-   81 00       STA   ($00,X)
+7CF4-   00          BRK
+7CF5-   00          BRK
+7CF6-   00          BRK
+7CF7-   82          ???
+7CF8-   00          BRK
+7CF9-   00          BRK
+7CFA-   00          BRK
+7CFB-   00          BRK
+7CFC-   82          ???
+7CFD-   00          BRK
+7CFE-   00          BRK
+7CFF-   00          BRK
+7D00-   00          BRK
+7D01-   81 00       STA   ($00,X)
+7D03-   00          BRK
+7D04-   00          BRK
+7D05-   00          BRK
+7D06-   81 00       STA   ($00,X)
+7D08-   00          BRK
+7D09-   00          BRK
+7D0A-   00          BRK
+7D0B-   81 00       STA   ($00,X)
+7D0D-   00          BRK
+7D0E-   00          BRK
+7D0F-   00          BRK
+7D10-   81 00       STA   ($00,X)
+7D12-   00          BRK
+7D13-   00          BRK
+7D14-   00          BRK
+7D15-   81 00       STA   ($00,X)
+7D17-   00          BRK
+7D18-   00          BRK
+7D19-   00          BRK
+7D1A-   81 00       STA   ($00,X)
+7D1C-   00          BRK
+7D1D-   00          BRK
+7D1E-   00          BRK
+7D1F-   81 00       STA   ($00,X)
+7D21-   00          BRK
+7D22-   00          BRK
+7D23-   00          BRK
+7D24-   81 00       STA   ($00,X)
+7D26-   00          BRK
+7D27-   00          BRK
+7D28-   00          BRK
+7D29-   81 00       STA   ($00,X)
+7D2B-   00          BRK
+7D2C-   00          BRK
+7D2D-   00          BRK
+7D2E-   81 00       STA   ($00,X)
+7D30-   00          BRK
+7D31-   00          BRK
+7D32-   00          BRK
+7D33-   81 00       STA   ($00,X)
+7D35-   00          BRK
+7D36-   00          BRK
+7D37-   00          BRK
+7D38-   81 00       STA   ($00,X)
+7D3A-   00          BRK
+7D3B-   00          BRK
+7D3C-   00          BRK
+7D3D-   81 00       STA   ($00,X)
+7D3F-   00          BRK
+7D40-   00          BRK
+7D41-   00          BRK
+7D42-   81 00       STA   ($00,X)
+7D44-   00          BRK
+7D45-   00          BRK
+7D46-   00          BRK
+7D47-   81 00       STA   ($00,X)
+7D49-   00          BRK
+7D4A-   00          BRK
+7D4B-   00          BRK
+7D4C-   81 00       STA   ($00,X)
+7D4E-   00          BRK
+7D4F-   00          BRK
+7D50-   00          BRK
+7D51-   81 00       STA   ($00,X)
+7D53-   00          BRK
+7D54-   00          BRK
+7D55-   00          BRK
+7D56-   81 00       STA   ($00,X)
+7D58-   00          BRK
+7D59-   00          BRK
+7D5A-   00          BRK
+7D5B-   81 00       STA   ($00,X)
+7D5D-   00          BRK
+7D5E-   00          BRK
+7D5F-   00          BRK
+7D60-   81 00       STA   ($00,X)
+7D62-   00          BRK
+7D63-   00          BRK
+7D64-   00          BRK
+7D65-   81 00       STA   ($00,X)
+7D67-   00          BRK
+7D68-   00          BRK
+7D69-   00          BRK
+7D6A-   81 00       STA   ($00,X)
+7D6C-   00          BRK
+7D6D-   00          BRK
+7D6E-   00          BRK
+7D6F-   81 00       STA   ($00,X)
+7D71-   00          BRK
+7D72-   00          BRK
+7D73-   00          BRK
+7D74-   81 00       STA   ($00,X)
+7D76-   00          BRK
+7D77-   00          BRK
+7D78-   00          BRK
+7D79-   81 00       STA   ($00,X)
+7D7B-   00          BRK
+7D7C-   00          BRK
+7D7D-   00          BRK
+7D7E-   84 20       STY   $20
+7D80-   00          BRK
+7D81-   00          BRK
+7D82-   00          BRK
+7D83-   83          ???
+7D84-   20 00 00    JSR   $0000
+7D87-   00          BRK
+7D88-   83          ???
+7D89-   00          BRK
+7D8A-   00          BRK
+7D8B-   00          BRK
+7D8C-   00          BRK
+7D8D-   82          ???
+7D8E-   40          RTI
+7D8F-   00          BRK
+7D90-   00          BRK
+7D91-   00          BRK
+7D92-   82          ???
+7D93-   00          BRK
+7D94-   00          BRK
+7D95-   00          BRK
+7D96-   00          BRK
+7D97-   81 00       STA   ($00,X)
+7D99-   00          BRK
+7D9A-   00          BRK
+7D9B-   00          BRK
+7D9C-   83          ???
+7D9D-   00          BRK
+7D9E-   00          BRK
+7D9F-   00          BRK
+7DA0-   00          BRK
+7DA1-   83          ???
+7DA2-   40          RTI
+7DA3-   00          BRK
+7DA4-   00          BRK
+7DA5-   00          BRK
+7DA6-   84 00       STY   $00
+7DA8-   00          BRK
+7DA9-   00          BRK
+7DAA-   00          BRK
+7DAB-   84 20       STY   $20
+7DAD-   00          BRK
+7DAE-   00          BRK
+7DAF-   00          BRK
+7DB0-   81 00       STA   ($00,X)
+7DB2-   00          BRK
+7DB3-   00          BRK
+7DB4-   00          BRK
+7DB5-   82          ???
+7DB6-   00          BRK
+7DB7-   00          BRK
+7DB8-   00          BRK
+7DB9-   00          BRK
+7DBA-   83          ???
+7DBB-   00          BRK
+7DBC-   00          BRK
+7DBD-   00          BRK
+7DBE-   00          BRK
+7DBF-   83          ???
+7DC0-   40          RTI
+7DC1-   00          BRK
+7DC2-   00          BRK
+7DC3-   00          BRK
+7DC4-   84 00       STY   $00
+7DC6-   00          BRK
+7DC7-   00          BRK
+7DC8-   00          BRK
+7DC9-   82          ???
+7DCA-   00          BRK
+7DCB-   00          BRK
+7DCC-   00          BRK
+7DCD-   00          BRK
+7DCE-   83          ???
+7DCF-   00          BRK
+7DD0-   00          BRK
+7DD1-   00          BRK
+7DD2-   00          BRK
+7DD3-   83          ???
+7DD4-   40          RTI
+7DD5-   00          BRK
+7DD6-   00          BRK
+7DD7-   00          BRK
+7DD8-   84 00       STY   $00
+7DDA-   00          BRK
+7DDB-   00          BRK
+7DDC-   00          BRK
+7DDD-   84 10       STY   $10
+7DDF-   00          BRK
+7DE0-   00          BRK
+7DE1-   00          BRK
+7DE2-   84 20       STY   $20
+7DE4-   00          BRK
+7DE5-   00          BRK
+7DE6-   00          BRK
+7DE7-   82          ???
+7DE8-   00          BRK
+7DE9-   00          BRK
+7DEA-   00          BRK
+7DEB-   00          BRK
+7DEC-   82          ???
+7DED-   00          BRK
+7DEE-   00          BRK
+7DEF-   00          BRK
+7DF0-   00          BRK
+7DF1-   82          ???
+7DF2-   40          RTI
+7DF3-   00          BRK
+7DF4-   00          BRK
+7DF5-   00          BRK
+7DF6-   82          ???
+7DF7-   40          RTI
+7DF8-   00          BRK
+7DF9-   00          BRK
+7DFA-   00          BRK
+7DFB-   82          ???
+7DFC-   40          RTI
+7DFD-   00          BRK
+7DFE-   00          BRK
+7DFF-   00          BRK
+7E00-   83          ???
+7E01-   00          BRK
+7E02-   00          BRK
+7E03-   00          BRK
+7E04-   00          BRK
+7E05-   83          ???
+7E06-   00          BRK
+7E07-   00          BRK
+7E08-   00          BRK
+7E09-   00          BRK
+7E0A-   83          ???
+7E0B-   00          BRK
+7E0C-   00          BRK
+7E0D-   00          BRK
+7E0E-   00          BRK
+7E0F-   83          ???
+7E10-   20 00 00    JSR   $0000
+7E13-   00          BRK
+7E14-   83          ???
+7E15-   20 00 00    JSR   $0000
+7E18-   00          BRK
+7E19-   83          ???
+7E1A-   20 00 00    JSR   $0000
+7E1D-   00          BRK
+7E1E-   83          ???
+7E1F-   40          RTI
+7E20-   00          BRK
+7E21-   00          BRK
+7E22-   00          BRK
+7E23-   83          ???
+7E24-   40          RTI
+7E25-   00          BRK
+7E26-   00          BRK
+7E27-   00          BRK
+7E28-   83          ???
+7E29-   40          RTI
+7E2A-   00          BRK
+7E2B-   00          BRK
+7E2C-   00          BRK
+7E2D-   83          ???
+7E2E-   60          RTS
+7E2F-   00          BRK
+7E30-   00          BRK
+7E31-   00          BRK
+7E32-   83          ???
+7E33-   60          RTS
+7E34-   00          BRK
+7E35-   00          BRK
+7E36-   00          BRK
+7E37-   83          ???
+7E38-   60          RTS
+7E39-   00          BRK
+7E3A-   00          BRK
+7E3B-   00          BRK
+7E3C-   84 00       STY   $00
+7E3E-   00          BRK
+7E3F-   00          BRK
+7E40-   00          BRK
+7E41-   84 00       STY   $00
+7E43-   00          BRK
+7E44-   00          BRK
+7E45-   00          BRK
+7E46-   84 00       STY   $00
+7E48-   00          BRK
+7E49-   00          BRK
+7E4A-   00          BRK
+7E4B-   84 10       STY   $10
+7E4D-   00          BRK
+7E4E-   00          BRK
+7E4F-   00          BRK
+7E50-   84 10       STY   $10
+7E52-   00          BRK
+7E53-   00          BRK
+7E54-   00          BRK
+7E55-   84 10       STY   $10
+7E57-   00          BRK
+7E58-   00          BRK
+7E59-   00          BRK
+7E5A-   84 20       STY   $20
+7E5C-   00          BRK
+7E5D-   00          BRK
+7E5E-   00          BRK
+7E5F-   84 20       STY   $20
+7E61-   00          BRK
+7E62-   00          BRK
+7E63-   00          BRK
+7E64-   00          BRK
+7E65-   00          BRK
+7E66-   00          BRK
+7E67-   00          BRK
+7E68-   00          BRK
+7E69-   00          BRK
+7E6A-   00          BRK
+7E6B-   00          BRK
+7E6C-   00          BRK
+7E6D-   00          BRK
+7E6E-   00          BRK
+7E6F-   00          BRK
+7E70-   00          BRK
+7E71-   00          BRK
+7E72-   00          BRK
+7E73-   00          BRK
+7E74-   00          BRK
+7E75-   00          BRK
+7E76-   00          BRK
+7E77-   00          BRK
+7E78-   00          BRK
+7E79-   00          BRK
+7E7A-   00          BRK
+7E7B-   00          BRK
+7E7C-   00          BRK
+7E7D-   00          BRK
+7E7E-   00          BRK
+7E7F-   00          BRK
+7E80-   00          BRK
+7E81-   00          BRK
+7E82-   00          BRK
+7E83-   00          BRK
+7E84-   00          BRK
+7E85-   00          BRK
+7E86-   00          BRK
+7E87-   00          BRK
+7E88-   00          BRK
+7E89-   00          BRK
+7E8A-   00          BRK
+7E8B-   00          BRK
+7E8C-   00          BRK
+7E8D-   00          BRK
+7E8E-   00          BRK
+7E8F-   00          BRK
+7E90-   00          BRK
+7E91-   00          BRK
+7E92-   00          BRK
+7E93-   00          BRK
+7E94-   00          BRK
+7E95-   00          BRK
+7E96-   00          BRK
+7E97-   00          BRK
+7E98-   00          BRK
+7E99-   00          BRK
+7E9A-   00          BRK
+7E9B-   00          BRK
+7E9C-   00          BRK
+7E9D-   00          BRK
+7E9E-   00          BRK
+7E9F-   00          BRK
+7EA0-   00          BRK
+7EA1-   00          BRK
+7EA2-   00          BRK
+7EA3-   00          BRK
+7EA4-   00          BRK
+7EA5-   00          BRK
+7EA6-   00          BRK
+7EA7-   00          BRK
+7EA8-   00          BRK
+7EA9-   00          BRK
+7EAA-   00          BRK
+7EAB-   00          BRK
+7EAC-   00          BRK
+7EAD-   00          BRK
+7EAE-   00          BRK
+7EAF-   00          BRK
+7EB0-   00          BRK
+7EB1-   00          BRK
+7EB2-   00          BRK
+7EB3-   00          BRK
+7EB4-   00          BRK
+7EB5-   00          BRK
+7EB6-   00          BRK
+7EB7-   00          BRK
+7EB8-   00          BRK
+7EB9-   00          BRK
+7EBA-   00          BRK
+7EBB-   00          BRK
+7EBC-   00          BRK
+7EBD-   00          BRK
+7EBE-   00          BRK
+7EBF-   00          BRK
+7EC0-   00          BRK
+7EC1-   00          BRK
+7EC2-   00          BRK
+7EC3-   00          BRK
+7EC4-   00          BRK
+7EC5-   00          BRK
+7EC6-   00          BRK
+7EC7-   00          BRK
+7EC8-   00          BRK
+7EC9-   00          BRK
+7ECA-   00          BRK
+7ECB-   00          BRK
+7ECC-   00          BRK
+7ECD-   00          BRK
+7ECE-   00          BRK
+7ECF-   00          BRK
+7ED0-   00          BRK
+7ED1-   00          BRK
+7ED2-   00          BRK
+7ED3-   00          BRK
+7ED4-   00          BRK
+7ED5-   00          BRK
+7ED6-   00          BRK
+7ED7-   00          BRK
+7ED8-   00          BRK
+7ED9-   00          BRK
+7EDA-   00          BRK
+7EDB-   00          BRK
+7EDC-   00          BRK
+7EDD-   00          BRK
+7EDE-   00          BRK
+7EDF-   00          BRK
+7EE0-   00          BRK
+7EE1-   00          BRK
+7EE2-   00          BRK
+7EE3-   00          BRK
+7EE4-   00          BRK
+7EE5-   00          BRK
+7EE6-   00          BRK
+7EE7-   00          BRK
+7EE8-   00          BRK
+7EE9-   00          BRK
+7EEA-   00          BRK
+7EEB-   00          BRK
+7EEC-   00          BRK
+7EED-   00          BRK
+7EEE-   00          BRK
+7EEF-   00          BRK
+7EF0-   00          BRK
+7EF1-   00          BRK
+7EF2-   00          BRK
+7EF3-   00          BRK
+7EF4-   00          BRK
+7EF5-   00          BRK
+7EF6-   00          BRK
+7EF7-   00          BRK
+7EF8-   00          BRK
+7EF9-   00          BRK
+7EFA-   00          BRK
+7EFB-   00          BRK
+7EFC-   00          BRK
+7EFD-   00          BRK
+7EFE-   00          BRK
+7EFF-   00          BRK
+7F00-   00          BRK
+7F01-   00          BRK
+7F02-   00          BRK
+7F03-   00          BRK
+7F04-   00          BRK
+7F05-   00          BRK
+7F06-   00          BRK
+7F07-   00          BRK
+7F08-   00          BRK
+7F09-   00          BRK
+7F0A-   00          BRK
+7F0B-   00          BRK
+7F0C-   00          BRK
+7F0D-   00          BRK
+7F0E-   00          BRK
+7F0F-   00          BRK
+7F10-   00          BRK
+7F11-   00          BRK
+7F12-   00          BRK
+7F13-   00          BRK
+7F14-   00          BRK
+7F15-   00          BRK
+7F16-   00          BRK
+7F17-   00          BRK
+7F18-   00          BRK
+7F19-   00          BRK
+7F1A-   00          BRK
+7F1B-   00          BRK
+7F1C-   00          BRK
+7F1D-   00          BRK
+7F1E-   00          BRK
+7F1F-   00          BRK
+7F20-   00          BRK
+7F21-   00          BRK
+7F22-   00          BRK
+7F23-   00          BRK
+7F24-   00          BRK
+7F25-   00          BRK
+7F26-   00          BRK
+7F27-   00          BRK
+7F28-   00          BRK
+7F29-   00          BRK
+7F2A-   00          BRK
+7F2B-   00          BRK
+7F2C-   00          BRK
+7F2D-   00          BRK
+7F2E-   00          BRK
+7F2F-   00          BRK
+7F30-   00          BRK
+7F31-   00          BRK
+7F32-   00          BRK
+7F33-   00          BRK
+7F34-   00          BRK
+7F35-   00          BRK
+7F36-   00          BRK
+7F37-   00          BRK
+7F38-   00          BRK
+7F39-   00          BRK
+7F3A-   00          BRK
+7F3B-   00          BRK
+7F3C-   00          BRK
+7F3D-   00          BRK
+7F3E-   00          BRK
+7F3F-   00          BRK
+7F40-   00          BRK
+7F41-   00          BRK
+7F42-   00          BRK
+7F43-   00          BRK
+7F44-   00          BRK
+7F45-   00          BRK
+7F46-   00          BRK
+7F47-   00          BRK
+7F48-   00          BRK
+7F49-   00          BRK
+7F4A-   54          ???
+7F4B-   D9 16 00    CMP   $0016,Y
+7F4E-   01 00       ORA   ($00,X)
+7F50-   05 07       ORA   $07
+7F52-   ED 93 07    SBC   $0793
+7F55-   E6 93       INC   $93
+7F57-   06 E0       ASL   $E0
+7F59-   93          ???
+7F5A-   06 DA       ASL   $DA
+7F5C-   93          ???
+7F5D-   05 D5       ORA   $D5
+7F5F-   93          ???
+7F60-   52 C1       EOR   ($C1)
+7F62-   16 00       ASL   $00,X
+7F64-   01 00       ORA   ($00,X)
+7F66-   05 06       ORA   $06
+7F68-   07          ???
+7F69-   94 05       STY   $05,X
+7F6B-   02          ???
+7F6C-   94 03       STY   $03,X
+7F6E-   FF          ???
+7F6F-   93          ???
+7F70-   05 FA       ORA   $FA
+7F72-   93          ???
+7F73-   06 F4       ASL   $F4
+7F75-   93          ???
+7F76-   C4 CE       CPY   $CE
+7F78-   FB          ???
+7F79-   00          BRK
+7F7A-   02          ???
+7F7B-   00          BRK
+7F7C-   0B          ???
+7F7D-   00          BRK
+7F7E-   0B          ???
+7F7F-   00          BRK
+7F80-   00          BRK
+7F81-   00          BRK
+7F82-   00          BRK
+7F83-   00          BRK
+7F84-   00          BRK
+7F85-   00          BRK
+7F86-   00          BRK
+7F87-   00          BRK
+7F88-   00          BRK
+7F89-   00          BRK
+7F8A-   00          BRK
+7F8B-   00          BRK
+7F8C-   00          BRK
+7F8D-   00          BRK
+7F8E-   00          BRK
+7F8F-   00          BRK
+7F90-   00          BRK
+7F91-   00          BRK
+7F92-   00          BRK
+7F93-   00          BRK
+7F94-   00          BRK
+7F95-   00          BRK
+7F96-   00          BRK
+7F97-   00          BRK
+7F98-   00          BRK
+7F99-   00          BRK
+7F9A-   00          BRK
+7F9B-   00          BRK
+7F9C-   00          BRK
+7F9D-   00          BRK
+7F9E-   00          BRK
+7F9F-   00          BRK
+7FA0-   00          BRK
+7FA1-   00          BRK
+7FA2-   00          BRK
+7FA3-   00          BRK
+7FA4-   00          BRK
+7FA5-   00          BRK
+7FA6-   00          BRK
+7FA7-   00          BRK
+7FA8-   00          BRK
+7FA9-   00          BRK
+7FAA-   00          BRK
+7FAB-   00          BRK
+7FAC-   00          BRK
+7FAD-   00          BRK
+7FAE-   00          BRK
+7FAF-   00          BRK
+7FB0-   00          BRK
+7FB1-   00          BRK
+7FB2-   00          BRK
+7FB3-   00          BRK
+7FB4-   00          BRK
+7FB5-   00          BRK
+7FB6-   00          BRK
+7FB7-   00          BRK
+7FB8-   00          BRK
+7FB9-   00          BRK
+7FBA-   00          BRK
+7FBB-   00          BRK
+7FBC-   00          BRK
+7FBD-   00          BRK
+7FBE-   00          BRK
+7FBF-   00          BRK
+7FC0-   00          BRK
+7FC1-   00          BRK
+7FC2-   00          BRK
+7FC3-   00          BRK
+7FC4-   00          BRK
+7FC5-   00          BRK
+7FC6-   00          BRK
+7FC7-   00          BRK
+7FC8-   00          BRK
+7FC9-   00          BRK
+7FCA-   00          BRK
+7FCB-   00          BRK
+7FCC-   00          BRK
+7FCD-   00          BRK
+7FCE-   00          BRK
+7FCF-   00          BRK
+7FD0-   00          BRK
+7FD1-   00          BRK
+7FD2-   00          BRK
+7FD3-   00          BRK
+7FD4-   00          BRK
+7FD5-   00          BRK
+7FD6-   00          BRK
+7FD7-   00          BRK
+7FD8-   00          BRK
+7FD9-   00          BRK
+7FDA-   00          BRK
+7FDB-   00          BRK
+7FDC-   00          BRK
+7FDD-   00          BRK
+7FDE-   00          BRK
+7FDF-   00          BRK
+7FE0-   00          BRK
+7FE1-   00          BRK
+7FE2-   00          BRK
+7FE3-   00          BRK
+7FE4-   00          BRK
+7FE5-   00          BRK
+7FE6-   00          BRK
+7FE7-   00          BRK
+7FE8-   00          BRK
+7FE9-   00          BRK
+7FEA-   00          BRK
+7FEB-   00          BRK
+7FEC-   00          BRK
+7FED-   00          BRK
+7FEE-   00          BRK
+7FEF-   00          BRK
+7FF0-   00          BRK
+7FF1-   00          BRK
+7FF2-   00          BRK
+7FF3-   00          BRK
+7FF4-   00          BRK
+7FF5-   00          BRK
+7FF6-   00          BRK
+7FF7-   00          BRK
+7FF8-   00          BRK
+7FF9-   00          BRK
+7FFA-   00          BRK
+7FFB-   00          BRK
+7FFC-   00          BRK
+7FFD-   00          BRK
+7FFE-   00          BRK
+7FFF-   00          BRK
+8000-   00          BRK
+8001-   00          BRK
+8002-   00          BRK
+8003-   00          BRK
+8004-   00          BRK
+8005-   00          BRK
+8006-   00          BRK
+8007-   00          BRK
+8008-   00          BRK
+8009-   00          BRK
+800A-   00          BRK
+800B-   00          BRK
+800C-   00          BRK
+800D-   00          BRK
+800E-   00          BRK
+800F-   00          BRK
+8010-   00          BRK
+8011-   00          BRK
+8012-   00          BRK
+8013-   00          BRK
+8014-   00          BRK
+8015-   00          BRK
+8016-   00          BRK
+8017-   00          BRK
+8018-   00          BRK
+8019-   00          BRK
+801A-   00          BRK
+801B-   00          BRK
+801C-   00          BRK
+801D-   00          BRK
+801E-   00          BRK
+801F-   00          BRK
+8020-   00          BRK
+8021-   00          BRK
+8022-   00          BRK
+8023-   00          BRK
+8024-   00          BRK
+8025-   00          BRK
+8026-   00          BRK
+8027-   00          BRK
+8028-   00          BRK
+8029-   00          BRK
+802A-   00          BRK
+802B-   00          BRK
+802C-   00          BRK
+802D-   00          BRK
+802E-   00          BRK
+802F-   00          BRK
+8030-   00          BRK
+8031-   00          BRK
+8032-   00          BRK
+8033-   00          BRK
+8034-   00          BRK
+8035-   00          BRK
+8036-   00          BRK
+8037-   00          BRK
+8038-   00          BRK
+8039-   00          BRK
+803A-   00          BRK
+803B-   00          BRK
+803C-   00          BRK
+803D-   00          BRK
+803E-   00          BRK
+803F-   00          BRK
+8040-   00          BRK
+8041-   00          BRK
+8042-   00          BRK
+8043-   00          BRK
+8044-   00          BRK
+8045-   00          BRK
+8046-   00          BRK
+8047-   00          BRK
+8048-   00          BRK
+8049-   00          BRK
+804A-   00          BRK
+804B-   00          BRK
+804C-   00          BRK
+804D-   00          BRK
+804E-   00          BRK
+804F-   00          BRK
+8050-   00          BRK
+8051-   00          BRK
+8052-   00          BRK
+8053-   00          BRK
+8054-   00          BRK
+8055-   00          BRK
+8056-   00          BRK
+8057-   00          BRK
+8058-   00          BRK
+8059-   00          BRK
+805A-   00          BRK
+805B-   00          BRK
+805C-   00          BRK
+805D-   00          BRK
+805E-   00          BRK
+805F-   00          BRK
+8060-   00          BRK
+8061-   00          BRK
+8062-   00          BRK
+8063-   00          BRK
+8064-   00          BRK
+8065-   00          BRK
+8066-   00          BRK
+8067-   00          BRK
+8068-   00          BRK
+8069-   00          BRK
+806A-   00          BRK
+806B-   00          BRK
+806C-   00          BRK
+806D-   00          BRK
+806E-   00          BRK
+806F-   00          BRK
+8070-   00          BRK
+8071-   D8          CLD
+8072-   D8          CLD
+8073-   1D 00 01    ORA   $0100,X
+8076-   00          BRK
+8077-   0B          ???
+8078-   00          BRK
+8079-   8B          ???
+807A-   00          BRK
+807B-   53          ???
+807C-   00          BRK
+807D-   2C 00 1D    BIT   $1D00
+8080-   00          BRK
+8081-   16 00       ASL   $00,X
+8083-   12 00       ORA   ($00)
+8085-   0F          ???
+8086-   00          BRK
+8087-   0D 00 0B    ORA   $0B00
+808A-   00          BRK
+808B-   0A          ASL
+808C-   00          BRK
+808D-   09 D9       ORA   #$D9
+808F-   D9 1D 00    CMP   $001D,Y
+8092-   01 00       ORA   ($00,X)
+8094-   0B          ???
+8095-   00          BRK
+8096-   4F          ???
+8097-   00          BRK
+8098-   2F          ???
+8099-   00          BRK
+809A-   19 00 10    ORA   $1000,Y
+809D-   00          BRK
+809E-   0C 00 0A    TSB   $0A00
+80A1-   00          BRK
+80A2-   08          PHP
+80A3-   00          BRK
+80A4-   07          ???
+80A5-   00          BRK
+80A6-   06 00       ASL   $00
+80A8-   05 00       ORA   $00
+80AA-   05 D0       ORA   $D0
+80AC-   C5 61       CMP   $61
+80AE-   00          BRK
+80AF-   02          ???
+80B0-   00          BRK
+80B1-   04 00       TSB   $00
+80B3-   0B          ???
+80B4-   00          BRK
+80B5-   00          BRK
+80B6-   00          BRK
+80B7-   38          SEC
+80B8-   00          BRK
+80B9-   5F          ???
+80BA-   00          BRK
+80BB-   6E 00 75    ROR   $7500
+80BE-   00          BRK
+80BF-   79 00 7C    ADC   $7C00,Y
+80C2-   00          BRK
+80C3-   7E 00 80    ROR   $8000,X
+80C6-   00          BRK
+80C7-   81 00       STA   ($00,X)
+80C9-   82          ???
+80CA-   01 17       ORA   ($17,X)
+80CC-   00          BRK
+80CD-   DE 00 B7    DEC   $B700,X
+80D0-   00          BRK
+80D1-   A8          TAY
+80D2-   00          BRK
+80D3-   A1 00       LDA   ($00,X)
+80D5-   9D 00 9A    STA   $9A00,X
+80D8-   00          BRK
+80D9-   98          TYA
+80DA-   00          BRK
+80DB-   96 00       STX   $00,Y
+80DD-   95 00       STA   $00,X
+80DF-   94 00       STY   $00,X
+80E1-   00          BRK
+80E2-   00          BRK
+80E3-   20 00 36    JSR   $3600
+80E6-   00          BRK
+80E7-   3F          ???
+80E8-   00          BRK
+80E9-   43          ???
+80EA-   00          BRK
+80EB-   45 00       EOR   $00
+80ED-   47          ???
+80EE-   00          BRK
+80EF-   48          PHA
+80F0-   00          BRK
+80F1-   49 00       EOR   #$00
+80F3-   4A          LSR
+80F4-   00          BRK
+80F5-   4A          LSR
+80F6-   00          BRK
+80F7-   9F          ???
+80F8-   00          BRK
+80F9-   7E 00 68    ROR   $6800,X
+80FC-   00          BRK
+80FD-   5F          ???
+80FE-   00          BRK
+80FF-   5B          ???
+8100-   00          BRK
+8101-   59 00 57    EOR   $5700,Y
+8104-   00          BRK
+8105-   56 00       LSR   $00,X
+8107-   55 00       EOR   $00,X
+8109-   54          ???
+810A-   00          BRK
+810B-   54          ???
+810C-   CC C4 8D    CPY   $8DC4
+810F-   00          BRK
+8110-   02          ???
+8111-   00          BRK
+8112-   06 00       ASL   $00
+8114-   0B          ???
+8115-   00          BRK
+8116-   12 00       ORA   ($00)
+8118-   45 00       EOR   $00
+811A-   64 00       STZ   $00
+811C-   70 00       BVS   $811E
+811E-   76 00       ROR   $00,X
+8120-   7A          PLY
+8121-   00          BRK
+8122-   7C 00 7E    JMP   ($7E00,X)
+8125-   00          BRK
+8126-   80 00       BRA   $8128
+8128-   81 00       STA   ($00,X)
+812A-   00          BRK
+812B-   00          BRK
+812C-   25 00       AND   $00
+812E-   52 00       EOR   ($00)
+8130-   69 00       ADC   #$00
+8132-   72 00       ADC   ($00)
+8134-   77          ???
+8135-   00          BRK
+8136-   7B          ???
+8137-   00          BRK
+8138-   7D 00 7F    ADC   $7F00,X
+813B-   00          BRK
+813C-   80 00       BRA   $813E
+813E-   81 00       STA   ($00,X)
+8140-   00          BRK
+8141-   00          BRK
+8142-   25 00       AND   $00
+8144-   36 00       ROL   $00,X
+8146-   41 00       EOR   ($00,X)
+8148-   45 00       EOR   $00
+814A-   47          ???
+814B-   00          BRK
+814C-   48          PHA
+814D-   00          BRK
+814E-   4A          LSR
+814F-   00          BRK
+8150-   4A          LSR
+8151-   00          BRK
+8152-   4B          ???
+8153-   00          BRK
+8154-   4C 00 00    JMP   $0000
+8157-   00          BRK
+8158-   2B          ???
+8159-   00          BRK
+815A-   3B          ???
+815B-   00          BRK
+815C-   42          ???
+815D-   00          BRK
+815E-   46 00       LSR   $00
+8160-   48          PHA
+8161-   00          BRK
+8162-   49 00       EOR   #$00
+8164-   4A          LSR
+8165-   00          BRK
+8166-   4A          LSR
+8167-   00          BRK
+8168-   4B          ???
+8169-   00          BRK
+816A-   4C 00 00    JMP   $0000
+816D-   00          BRK
+816E-   94 00       STY   $00,X
+8170-   76 00       ROR   $00,X
+8172-   65 00       ADC   $00
+8174-   5D 00 5A    EOR   $5A00,X
+8177-   00          BRK
+8178-   58          CLI
+8179-   00          BRK
+817A-   56 00       LSR   $00,X
+817C-   55 00       EOR   $00,X
+817E-   54          ???
+817F-   00          BRK
+8180-   54          ???
+8181-   00          BRK
+8182-   00          BRK
+8183-   00          BRK
+8184-   89 00       BIT   #$00
+8186-   6F          ???
+8187-   00          BRK
+8188-   62          ???
+8189-   00          BRK
+818A-   5C          ???
+818B-   00          BRK
+818C-   59 00 57    EOR   $5700,Y
+818F-   00          BRK
+8190-   56 00       LSR   $00,X
+8192-   55 00       EOR   $00,X
+8194-   54          ???
+8195-   00          BRK
+8196-   54          ???
+8197-   00          BRK
+8198-   00          BRK
+8199-   C3          ???
+819A-   C4 61       CPY   $61
+819C-   00          BRK
+819D-   02          ???
+819E-   00          BRK
+819F-   04 00       TSB   $00
+81A1-   0B          ???
+81A2-   00          BRK
+81A3-   00          BRK
+81A4-   00          BRK
+81A5-   6F          ???
+81A6-   00          BRK
+81A7-   7C 00 81    JMP   ($8100,X)
+81AA-   00          BRK
+81AB-   83          ???
+81AC-   00          BRK
+81AD-   85 00       STA   $00
+81AF-   86 00       STX   $00
+81B1-   86 00       STX   $00
+81B3-   87          ???
+81B4-   00          BRK
+81B5-   87          ???
+81B6-   00          BRK
+81B7-   88          DEY
+81B8-   00          BRK
+81B9-   00          BRK
+81BA-   00          BRK
+81BB-   A6 00       LDX   $00
+81BD-   99 00 94    STA   $9400,Y
+81C0-   00          BRK
+81C1-   92 00       STA   ($00)
+81C3-   91 00       STA   ($00),Y
+81C5-   90 00       BCC   $81C7
+81C7-   8F          ???
+81C8-   00          BRK
+81C9-   8E 00 8E    STX   $8E00
+81CC-   00          BRK
+81CD-   8E 00 00    STX   $0000
+81D0-   00          BRK
+81D1-   2E 00 3D    ROL   $3D00
+81D4-   00          BRK
+81D5-   43          ???
+81D6-   00          BRK
+81D7-   46 00       LSR   $00
+81D9-   48          PHA
+81DA-   00          BRK
+81DB-   49 00       EOR   #$00
+81DD-   4A          LSR
+81DE-   00          BRK
+81DF-   4A          LSR
+81E0-   00          BRK
+81E1-   4B          ???
+81E2-   00          BRK
+81E3-   4B          ???
+81E4-   00          BRK
+81E5-   00          BRK
+81E6-   00          BRK
+81E7-   7E 00 68    ROR   $6800,X
+81EA-   00          BRK
+81EB-   5F          ???
+81EC-   00          BRK
+81ED-   5B          ???
+81EE-   00          BRK
+81EF-   59 00 57    EOR   $5700,Y
+81F2-   00          BRK
+81F3-   56 00       LSR   $00,X
+81F5-   55 00       EOR   $00,X
+81F7-   54          ???
+81F8-   00          BRK
+81F9-   54          ???
+81FA-   C6 D4       DEC   $D4
+81FC-   8D 00 02    STA   $0200
+81FF-   00          BRK
+8200-   06 00       ASL   $00
+8202-   0B          ???
+8203-   00          BRK
+8204-   5C          ???
+8205-   00          BRK
+8206-   6F          ???
+8207-   00          BRK
+8208-   7C 00 81    JMP   ($8100,X)
+820B-   00          BRK
+820C-   83          ???
+820D-   00          BRK
+820E-   85 00       STA   $00
+8210-   86 00       STX   $00
+8212-   86 00       STX   $00
+8214-   87          ???
+8215-   00          BRK
+8216-   87          ???
+8217-   00          BRK
+8218-   00          BRK
+8219-   00          BRK
+821A-   B9 00 A6    LDA   $A600,Y
+821D-   00          BRK
+821E-   99 00 94    STA   $9400,Y
+8221-   00          BRK
+8222-   92 00       STA   ($00)
+8224-   91 00       STA   ($00),Y
+8226-   90 00       BCC   $8228
+8228-   8F          ???
+8229-   00          BRK
+822A-   8E 00 8E    STX   $8E00
+822D-   00          BRK
+822E-   00          BRK
+822F-   00          BRK
+8230-   6F          ???
+8231-   00          BRK
+8232-   7C 00 81    JMP   ($8100,X)
+8235-   00          BRK
+8236-   83          ???
+8237-   00          BRK
+8238-   85 00       STA   $00
+823A-   86 00       STX   $00
+823C-   86 00       STX   $00
+823E-   87          ???
+823F-   00          BRK
+8240-   87          ???
+8241-   00          BRK
+8242-   88          DEY
+8243-   00          BRK
+8244-   00          BRK
+8245-   00          BRK
+8246-   A6 00       LDX   $00
+8248-   99 00 94    STA   $9400,Y
+824B-   00          BRK
+824C-   92 00       STA   ($00)
+824E-   91 00       STA   ($00),Y
+8250-   90 00       BCC   $8252
+8252-   8F          ???
+8253-   00          BRK
+8254-   8E 00 8E    STX   $8E00
+8257-   00          BRK
+8258-   8E 00 00    STX   $0000
+825B-   00          BRK
+825C-   93          ???
+825D-   00          BRK
+825E-   76 00       ROR   $00,X
+8260-   65 00       ADC   $00
+8262-   5D 00 5A    EOR   $5A00,X
+8265-   00          BRK
+8266-   58          CLI
+8267-   00          BRK
+8268-   56 00       LSR   $00,X
+826A-   55 00       EOR   $00,X
+826C-   54          ???
+826D-   00          BRK
+826E-   54          ???
+826F-   00          BRK
+8270-   00          BRK
+8271-   00          BRK
+8272-   88          DEY
+8273-   00          BRK
+8274-   6F          ???
+8275-   00          BRK
+8276-   62          ???
+8277-   00          BRK
+8278-   5C          ???
+8279-   00          BRK
+827A-   59 00 57    EOR   $5700,Y
+827D-   00          BRK
+827E-   56 00       LSR   $00,X
+8280-   55 00       EOR   $00,X
+8282-   54          ???
+8283-   00          BRK
+8284-   54          ???
+8285-   00          BRK
+8286-   00          BRK
+8287-   CC C1 61    CPY   $61C1
+828A-   00          BRK
+828B-   02          ???
+828C-   00          BRK
+828D-   04 00       TSB   $00
+828F-   0B          ???
+8290-   00          BRK
+8291-   7B          ???
+8292-   00          BRK
+8293-   81 00       STA   ($00,X)
+8295-   85 00       STA   $00
+8297-   87          ???
+8298-   00          BRK
+8299-   88          DEY
+829A-   00          BRK
+829B-   89 00       BIT   #$00
+829D-   89 00       BIT   #$00
+829F-   89 00       BIT   #$00
+82A1-   89 00       BIT   #$00
+82A3-   89 00       BIT   #$00
+82A5-   00          BRK
+82A6-   00          BRK
+82A7-   9A          TXS
+82A8-   00          BRK
+82A9-   93          ???
+82AA-   00          BRK
+82AB-   8F          ???
+82AC-   00          BRK
+82AD-   8D 00 8D    STA   $8D00
+82B0-   00          BRK
+82B1-   8D 00 8C    STA   $8C00
+82B4-   00          BRK
+82B5-   8C 00 8B    STY   $8B00
+82B8-   00          BRK
+82B9-   8B          ???
+82BA-   00          BRK
+82BB-   00          BRK
+82BC-   00          BRK
+82BD-   0C 00 29    TSB   $2900
+82C0-   00          BRK
+82C1-   3A          DEC
+82C2-   00          BRK
+82C3-   42          ???
+82C4-   00          BRK
+82C5-   45 00       EOR   $00
+82C7-   47          ???
+82C8-   00          BRK
+82C9-   49 00       EOR   #$00
+82CB-   4A          LSR
+82CC-   00          BRK
+82CD-   4B          ???
+82CE-   00          BRK
+82CF-   4B          ???
+82D0-   00          BRK
+82D1-   00          BRK
+82D2-   00          BRK
+82D3-   93          ???
+82D4-   00          BRK
+82D5-   76 00       ROR   $00,X
+82D7-   65 00       ADC   $00
+82D9-   5D 00 5A    EOR   $5A00,X
+82DC-   00          BRK
+82DD-   58          CLI
+82DE-   00          BRK
+82DF-   56 00       LSR   $00,X
+82E1-   55 00       EOR   $00,X
+82E3-   54          ???
+82E4-   00          BRK
+82E5-   54          ???
+82E6-   00          BRK
+82E7-   00          BRK
+82E8-   FF          ???
+82E9-   FF          ???
+82EA-   00          BRK
+82EB-   00          BRK
+82EC-   FF          ???
+82ED-   FF          ???
+82EE-   00          BRK
+82EF-   00          BRK
+82F0-   FF          ???
+82F1-   FF          ???
+82F2-   00          BRK
+82F3-   00          BRK
+82F4-   FF          ???
+82F5-   FF          ???
+82F6-   00          BRK
+82F7-   00          BRK
+82F8-   FF          ???
+82F9-   FF          ???
+82FA-   00          BRK
+82FB-   00          BRK
+82FC-   FF          ???
+82FD-   FF          ???
+82FE-   00          BRK
+82FF-   00          BRK
+8300-   FF          ???
+8301-   FF          ???
+8302-   00          BRK
+8303-   00          BRK
+8304-   FF          ???
+8305-   FF          ???
+8306-   00          BRK
+8307-   00          BRK
+8308-   FF          ???
+8309-   FF          ???
+830A-   00          BRK
+830B-   00          BRK
+830C-   FF          ???
+830D-   FF          ???
+830E-   00          BRK
+830F-   00          BRK
+8310-   FF          ???
+8311-   FF          ???
+8312-   00          BRK
+8313-   00          BRK
+8314-   FF          ???
+8315-   FF          ???
+8316-   00          BRK
+8317-   00          BRK
+8318-   FF          ???
+8319-   FF          ???
+831A-   00          BRK
+831B-   00          BRK
+831C-   FF          ???
+831D-   FF          ???
+831E-   00          BRK
+831F-   00          BRK
+8320-   FF          ???
+8321-   FF          ???
+8322-   00          BRK
+8323-   00          BRK
+8324-   FF          ???
+8325-   FF          ???
+8326-   00          BRK
+8327-   00          BRK
+8328-   FF          ???
+8329-   FF          ???
+832A-   00          BRK
+832B-   00          BRK
+832C-   FF          ???
+832D-   FF          ???
+832E-   00          BRK
+832F-   00          BRK
+8330-   FF          ???
+8331-   FF          ???
+8332-   00          BRK
+8333-   00          BRK
+8334-   FF          ???
+8335-   FF          ???
+8336-   00          BRK
+8337-   00          BRK
+8338-   FF          ???
+8339-   FF          ???
+833A-   00          BRK
+833B-   00          BRK
+833C-   FF          ???
+833D-   FF          ???
+833E-   00          BRK
+833F-   00          BRK
+8340-   FF          ???
+8341-   FF          ???
+8342-   00          BRK
+8343-   00          BRK
+8344-   FF          ???
+8345-   FF          ???
+8346-   00          BRK
+8347-   00          BRK
+8348-   FF          ???
+8349-   FF          ???
+834A-   00          BRK
+834B-   00          BRK
+834C-   FF          ???
+834D-   FF          ???
+834E-   00          BRK
+834F-   00          BRK
+8350-   FF          ???
+8351-   FF          ???
+8352-   00          BRK
+8353-   00          BRK
+8354-   FF          ???
+8355-   FF          ???
+8356-   00          BRK
+8357-   00          BRK
+8358-   FF          ???
+8359-   FF          ???
+835A-   00          BRK
+835B-   00          BRK
+835C-   FF          ???
+835D-   FF          ???
+835E-   00          BRK
+835F-   00          BRK
+8360-   FF          ???
+8361-   FF          ???
+8362-   00          BRK
+8363-   00          BRK
+8364-   FF          ???
+8365-   FF          ???
+8366-   00          BRK
+8367-   00          BRK
+8368-   FF          ???
+8369-   FF          ???
+836A-   00          BRK
+836B-   00          BRK
+836C-   FF          ???
+836D-   FF          ???
+836E-   00          BRK
+836F-   00          BRK
+8370-   FF          ???
+8371-   FF          ???
+8372-   00          BRK
+8373-   00          BRK
+8374-   FF          ???
+8375-   FF          ???
+8376-   00          BRK
+8377-   00          BRK
+8378-   FF          ???
+8379-   FF          ???
+837A-   00          BRK
+837B-   00          BRK
+837C-   FF          ???
+837D-   FF          ???
+837E-   00          BRK
+837F-   00          BRK
+8380-   FF          ???
+8381-   FF          ???
+8382-   00          BRK
+8383-   00          BRK
+8384-   FF          ???
+8385-   FF          ???
+8386-   00          BRK
+8387-   00          BRK
+8388-   FF          ???
+8389-   FF          ???
+838A-   00          BRK
+838B-   00          BRK
+838C-   FF          ???
+838D-   FF          ???
+838E-   00          BRK
+838F-   00          BRK
+8390-   FF          ???
+8391-   FF          ???
+8392-   00          BRK
+8393-   00          BRK
+8394-   FF          ???
+8395-   FF          ???
+8396-   00          BRK
+8397-   00          BRK
+8398-   FF          ???
+8399-   FF          ???
+839A-   00          BRK
+839B-   00          BRK
+839C-   FF          ???
+839D-   FF          ???
+839E-   00          BRK
+839F-   00          BRK
+83A0-   FF          ???
+83A1-   FF          ???
+83A2-   00          BRK
+83A3-   00          BRK
+83A4-   FF          ???
+83A5-   FF          ???
+83A6-   00          BRK
+83A7-   00          BRK
+83A8-   FF          ???
+83A9-   FF          ???
+83AA-   00          BRK
+83AB-   00          BRK
+83AC-   FF          ???
+83AD-   FF          ???
+83AE-   00          BRK
+83AF-   00          BRK
+83B0-   FF          ???
+83B1-   FF          ???
+83B2-   00          BRK
+83B3-   00          BRK
+83B4-   FF          ???
+83B5-   FF          ???
+83B6-   00          BRK
+83B7-   00          BRK
+83B8-   FF          ???
+83B9-   FF          ???
+83BA-   00          BRK
+83BB-   00          BRK
+83BC-   FF          ???
+83BD-   FF          ???
+83BE-   00          BRK
+83BF-   00          BRK
+83C0-   FF          ???
+83C1-   FF          ???
+83C2-   00          BRK
+83C3-   00          BRK
+83C4-   FF          ???
+83C5-   FF          ???
+83C6-   00          BRK
+83C7-   00          BRK
+83C8-   FF          ???
+83C9-   FF          ???
+83CA-   00          BRK
+83CB-   00          BRK
+83CC-   FF          ???
+83CD-   FF          ???
+83CE-   00          BRK
+83CF-   00          BRK
+83D0-   FF          ???
+83D1-   FF          ???
+83D2-   00          BRK
+83D3-   00          BRK
+83D4-   FF          ???
+83D5-   FF          ???
+83D6-   00          BRK
+83D7-   00          BRK
+83D8-   FF          ???
+83D9-   FF          ???
+83DA-   00          BRK
+83DB-   00          BRK
+83DC-   FF          ???
+83DD-   FF          ???
+83DE-   00          BRK
+83DF-   00          BRK
+83E0-   FF          ???
+83E1-   FF          ???
+83E2-   00          BRK
+83E3-   00          BRK
+83E4-   FF          ???
+83E5-   FF          ???
+83E6-   00          BRK
+83E7-   00          BRK
+83E8-   FF          ???
+83E9-   FF          ???
+83EA-   00          BRK
+83EB-   00          BRK
+83EC-   FF          ???
+83ED-   FF          ???
+83EE-   00          BRK
+83EF-   00          BRK
+83F0-   FF          ???
+83F1-   FF          ???
+83F2-   00          BRK
+83F3-   00          BRK
+83F4-   FF          ???
+83F5-   FF          ???
+83F6-   00          BRK
+83F7-   00          BRK
+83F8-   FF          ???
+83F9-   FF          ???
+83FA-   00          BRK
+83FB-   00          BRK
+83FC-   FF          ???
+83FD-   FF          ???
+83FE-   00          BRK
+83FF-   00          BRK
+8400-   FF          ???
+8401-   FF          ???
+8402-   00          BRK
+8403-   00          BRK
+8404-   FF          ???
+8405-   FF          ???
+8406-   00          BRK
+8407-   00          BRK
+8408-   FF          ???
+8409-   FF          ???
+840A-   00          BRK
+840B-   00          BRK
+840C-   FF          ???
+840D-   FF          ???
+840E-   00          BRK
+840F-   00          BRK
+8410-   FF          ???
+8411-   FF          ???
+8412-   00          BRK
+8413-   00          BRK
+8414-   FF          ???
+8415-   FF          ???
+8416-   00          BRK
+8417-   00          BRK
+8418-   FF          ???
+8419-   FF          ???
+841A-   00          BRK
+841B-   00          BRK
+841C-   FF          ???
+841D-   FF          ???
+841E-   00          BRK
+841F-   00          BRK
+8420-   FF          ???
+8421-   FF          ???
+8422-   00          BRK
+8423-   00          BRK
+8424-   FF          ???
+8425-   FF          ???
+8426-   00          BRK
+8427-   00          BRK
+8428-   FF          ???
+8429-   FF          ???
+842A-   00          BRK
+842B-   00          BRK
+842C-   FF          ???
+842D-   FF          ???
+842E-   00          BRK
+842F-   00          BRK
+8430-   FF          ???
+8431-   FF          ???
+8432-   00          BRK
+8433-   00          BRK
+8434-   FF          ???
+8435-   FF          ???
+8436-   00          BRK
+8437-   00          BRK
+8438-   FF          ???
+8439-   FF          ???
+843A-   00          BRK
+843B-   00          BRK
+843C-   FF          ???
+843D-   FF          ???
+843E-   00          BRK
+843F-   00          BRK
+8440-   FF          ???
+8441-   FF          ???
+8442-   00          BRK
+8443-   00          BRK
+8444-   FF          ???
+8445-   FF          ???
+8446-   00          BRK
+8447-   00          BRK
+8448-   FF          ???
+8449-   FF          ???
+844A-   00          BRK
+844B-   00          BRK
+844C-   FF          ???
+844D-   FF          ???
+844E-   00          BRK
+844F-   00          BRK
+8450-   FF          ???
+8451-   FF          ???
+8452-   00          BRK
+8453-   00          BRK
+8454-   FF          ???
+8455-   FF          ???
+8456-   00          BRK
+8457-   00          BRK
+8458-   FF          ???
+8459-   FF          ???
+845A-   00          BRK
+845B-   00          BRK
+845C-   FF          ???
+845D-   FF          ???
+845E-   00          BRK
+845F-   00          BRK
+8460-   FF          ???
+8461-   FF          ???
+8462-   00          BRK
+8463-   00          BRK
+8464-   FF          ???
+8465-   FF          ???
+8466-   00          BRK
+8467-   00          BRK
+8468-   FF          ???
+8469-   FF          ???
+846A-   00          BRK
+846B-   00          BRK
+846C-   FF          ???
+846D-   FF          ???
+846E-   00          BRK
+846F-   00          BRK
+8470-   FF          ???
+8471-   FF          ???
+8472-   00          BRK
+8473-   00          BRK
+8474-   FF          ???
+8475-   FF          ???
+8476-   00          BRK
+8477-   00          BRK
+8478-   FF          ???
+8479-   FF          ???
+847A-   00          BRK
+847B-   00          BRK
+847C-   FF          ???
+847D-   FF          ???
+847E-   00          BRK
+847F-   00          BRK
+8480-   FF          ???
+8481-   FF          ???
+8482-   00          BRK
+8483-   00          BRK
+8484-   FF          ???
+8485-   FF          ???
+8486-   00          BRK
+8487-   00          BRK
+8488-   FF          ???
+8489-   FF          ???
+848A-   00          BRK
+848B-   00          BRK
+848C-   FF          ???
+848D-   FF          ???
+848E-   00          BRK
+848F-   00          BRK
+8490-   FF          ???
+8491-   FF          ???
+8492-   00          BRK
+8493-   00          BRK
+8494-   FF          ???
+8495-   FF          ???
+8496-   00          BRK
+8497-   00          BRK
+8498-   FF          ???
+8499-   FF          ???
+849A-   00          BRK
+849B-   00          BRK
+849C-   FF          ???
+849D-   FF          ???
+849E-   00          BRK
+849F-   00          BRK
+84A0-   FF          ???
+84A1-   FF          ???
+84A2-   00          BRK
+84A3-   00          BRK
+84A4-   FF          ???
+84A5-   FF          ???
+84A6-   00          BRK
+84A7-   00          BRK
+84A8-   FF          ???
+84A9-   FF          ???
+84AA-   00          BRK
+84AB-   00          BRK
+84AC-   FF          ???
+84AD-   FF          ???
+84AE-   00          BRK
+84AF-   00          BRK
+84B0-   FF          ???
+84B1-   FF          ???
+84B2-   00          BRK
+84B3-   00          BRK
+84B4-   FF          ???
+84B5-   FF          ???
+84B6-   00          BRK
+84B7-   00          BRK
+84B8-   FF          ???
+84B9-   FF          ???
+84BA-   00          BRK
+84BB-   00          BRK
+84BC-   FF          ???
+84BD-   FF          ???
+84BE-   00          BRK
+84BF-   00          BRK
+84C0-   FF          ???
+84C1-   FF          ???
+84C2-   00          BRK
+84C3-   00          BRK
+84C4-   FF          ???
+84C5-   FF          ???
+84C6-   00          BRK
+84C7-   00          BRK
+84C8-   FF          ???
+84C9-   FF          ???
+84CA-   00          BRK
+84CB-   00          BRK
+84CC-   FF          ???
+84CD-   FF          ???
+84CE-   00          BRK
+84CF-   00          BRK
+84D0-   FF          ???
+84D1-   FF          ???
+84D2-   00          BRK
+84D3-   00          BRK
+84D4-   FF          ???
+84D5-   FF          ???
+84D6-   00          BRK
+84D7-   00          BRK
+84D8-   FF          ???
+84D9-   FF          ???
+84DA-   00          BRK
+84DB-   00          BRK
+84DC-   FF          ???
+84DD-   FF          ???
+84DE-   00          BRK
+84DF-   00          BRK
+84E0-   FF          ???
+84E1-   FF          ???
+84E2-   00          BRK
+84E3-   00          BRK
+84E4-   FF          ???
+84E5-   FF          ???
+84E6-   00          BRK
+84E7-   00          BRK
+84E8-   FF          ???
+84E9-   FF          ???
+84EA-   00          BRK
+84EB-   00          BRK
+84EC-   FF          ???
+84ED-   FF          ???
+84EE-   00          BRK
+84EF-   00          BRK
+84F0-   FF          ???
+84F1-   FF          ???
+84F2-   00          BRK
+84F3-   00          BRK
+84F4-   FF          ???
+84F5-   FF          ???
+84F6-   00          BRK
+84F7-   00          BRK
+84F8-   FF          ???
+84F9-   FF          ???
+84FA-   00          BRK
+84FB-   00          BRK
+84FC-   FF          ???
+84FD-   FF          ???
+84FE-   00          BRK
+84FF-   00          BRK
+8500-   FF          ???
+8501-   FF          ???
+8502-   00          BRK
+8503-   00          BRK
+8504-   FF          ???
+8505-   FF          ???
+8506-   00          BRK
+8507-   00          BRK
+8508-   FF          ???
+8509-   FF          ???
+850A-   00          BRK
+850B-   00          BRK
+850C-   FF          ???
+850D-   FF          ???
+850E-   00          BRK
+850F-   00          BRK
+8510-   FF          ???
+8511-   FF          ???
+8512-   00          BRK
+8513-   00          BRK
+8514-   FF          ???
+8515-   FF          ???
+8516-   00          BRK
+8517-   00          BRK
+8518-   FF          ???
+8519-   FF          ???
+851A-   00          BRK
+851B-   00          BRK
+851C-   FF          ???
+851D-   FF          ???
+851E-   00          BRK
+851F-   00          BRK
+8520-   FF          ???
+8521-   FF          ???
+8522-   00          BRK
+8523-   00          BRK
+8524-   FF          ???
+8525-   FF          ???
+8526-   00          BRK
+8527-   00          BRK
+8528-   FF          ???
+8529-   FF          ???
+852A-   00          BRK
+852B-   00          BRK
+852C-   FF          ???
+852D-   FF          ???
+852E-   00          BRK
+852F-   00          BRK
+8530-   FF          ???
+8531-   FF          ???
+8532-   00          BRK
+8533-   00          BRK
+8534-   FF          ???
+8535-   FF          ???
+8536-   00          BRK
+8537-   00          BRK
+8538-   FF          ???
+8539-   FF          ???
+853A-   00          BRK
+853B-   00          BRK
+853C-   FF          ???
+853D-   FF          ???
+853E-   00          BRK
+853F-   00          BRK
+8540-   FF          ???
+8541-   FF          ???
+8542-   00          BRK
+8543-   00          BRK
+8544-   FF          ???
+8545-   FF          ???
+8546-   00          BRK
+8547-   00          BRK
+8548-   FF          ???
+8549-   FF          ???
+854A-   00          BRK
+854B-   00          BRK
+854C-   FF          ???
+854D-   FF          ???
+854E-   00          BRK
+854F-   00          BRK
+8550-   FF          ???
+8551-   FF          ???
+8552-   00          BRK
+8553-   00          BRK
+8554-   FF          ???
+8555-   FF          ???
+8556-   00          BRK
+8557-   00          BRK
+8558-   FF          ???
+8559-   FF          ???
+855A-   00          BRK
+855B-   00          BRK
+855C-   FF          ???
+855D-   FF          ???
+855E-   00          BRK
+855F-   00          BRK
+8560-   FF          ???
+8561-   FF          ???
+8562-   00          BRK
+8563-   00          BRK
+8564-   FF          ???
+8565-   FF          ???
+8566-   00          BRK
+8567-   00          BRK
+8568-   FF          ???
+8569-   FF          ???
+856A-   00          BRK
+856B-   00          BRK
+856C-   FF          ???
+856D-   FF          ???
+856E-   00          BRK
+856F-   00          BRK
+8570-   FF          ???
+8571-   FF          ???
+8572-   00          BRK
+8573-   00          BRK
+8574-   FF          ???
+8575-   FF          ???
+8576-   00          BRK
+8577-   00          BRK
+8578-   FF          ???
+8579-   FF          ???
+857A-   00          BRK
+857B-   00          BRK
+857C-   FF          ???
+857D-   FF          ???
+857E-   00          BRK
+857F-   00          BRK
+8580-   FF          ???
+8581-   FF          ???
+8582-   00          BRK
+8583-   00          BRK
+8584-   FF          ???
+8585-   FF          ???
+8586-   00          BRK
+8587-   00          BRK
+8588-   FF          ???
+8589-   FF          ???
+858A-   00          BRK
+858B-   00          BRK
+858C-   FF          ???
+858D-   FF          ???
+858E-   00          BRK
+858F-   00          BRK
+8590-   FF          ???
+8591-   FF          ???
+8592-   00          BRK
+8593-   00          BRK
+8594-   FF          ???
+8595-   FF          ???
+8596-   00          BRK
+8597-   00          BRK
+8598-   FF          ???
+8599-   FF          ???
+859A-   00          BRK
+859B-   00          BRK
+859C-   FF          ???
+859D-   FF          ???
+859E-   00          BRK
+859F-   00          BRK
+85A0-   FF          ???
+85A1-   FF          ???
+85A2-   00          BRK
+85A3-   00          BRK
+85A4-   FF          ???
+85A5-   FF          ???
+85A6-   00          BRK
+85A7-   00          BRK
+85A8-   FF          ???
+85A9-   FF          ???
+85AA-   00          BRK
+85AB-   00          BRK
+85AC-   FF          ???
+85AD-   FF          ???
+85AE-   00          BRK
+85AF-   00          BRK
+85B0-   FF          ???
+85B1-   FF          ???
+85B2-   00          BRK
+85B3-   00          BRK
+85B4-   FF          ???
+85B5-   FF          ???
+85B6-   00          BRK
+85B7-   00          BRK
+85B8-   FF          ???
+85B9-   FF          ???
+85BA-   00          BRK
+85BB-   00          BRK
+85BC-   FF          ???
+85BD-   FF          ???
+85BE-   00          BRK
+85BF-   00          BRK
+85C0-   FF          ???
+85C1-   FF          ???
+85C2-   00          BRK
+85C3-   00          BRK
+85C4-   FF          ???
+85C5-   FF          ???
+85C6-   00          BRK
+85C7-   00          BRK
+85C8-   FF          ???
+85C9-   FF          ???
+85CA-   00          BRK
+85CB-   00          BRK
+85CC-   FF          ???
+85CD-   FF          ???
+85CE-   00          BRK
+85CF-   00          BRK
+85D0-   FF          ???
+85D1-   FF          ???
+85D2-   00          BRK
+85D3-   00          BRK
+85D4-   FF          ???
+85D5-   FF          ???
+85D6-   00          BRK
+85D7-   00          BRK
+85D8-   FF          ???
+85D9-   FF          ???
+85DA-   00          BRK
+85DB-   00          BRK
+85DC-   FF          ???
+85DD-   FF          ???
+85DE-   00          BRK
+85DF-   00          BRK
+85E0-   FF          ???
+85E1-   FF          ???
+85E2-   00          BRK
+85E3-   00          BRK
+85E4-   FF          ???
+85E5-   FF          ???
+85E6-   00          BRK
+85E7-   00          BRK
+85E8-   FF          ???
+85E9-   FF          ???
+85EA-   00          BRK
+85EB-   00          BRK
+85EC-   FF          ???
+85ED-   FF          ???
+85EE-   00          BRK
+85EF-   00          BRK
+85F0-   FF          ???
+85F1-   FF          ???
+85F2-   00          BRK
+85F3-   00          BRK
+85F4-   FF          ???
+85F5-   FF          ???
+85F6-   00          BRK
+85F7-   00          BRK
+85F8-   FF          ???
+85F9-   FF          ???
+85FA-   00          BRK
+85FB-   00          BRK
+85FC-   FF          ???
+85FD-   FF          ???
+85FE-   00          BRK
+85FF-   00          BRK
+8600-   FF          ???
+8601-   FF          ???
+8602-   00          BRK
+8603-   00          BRK
+8604-   FF          ???
+8605-   FF          ???
+8606-   00          BRK
+8607-   00          BRK
+8608-   FF          ???
+8609-   FF          ???
+860A-   00          BRK
+860B-   00          BRK
+860C-   FF          ???
+860D-   FF          ???
+860E-   00          BRK
+860F-   00          BRK
+8610-   FF          ???
+8611-   FF          ???
+8612-   00          BRK
+8613-   00          BRK
+8614-   FF          ???
+8615-   FF          ???
+8616-   00          BRK
+8617-   00          BRK
+8618-   FF          ???
+8619-   FF          ???
+861A-   00          BRK
+861B-   00          BRK
+861C-   FF          ???
+861D-   FF          ???
+861E-   00          BRK
+861F-   00          BRK
+8620-   FF          ???
+8621-   FF          ???
+8622-   00          BRK
+8623-   00          BRK
+8624-   FF          ???
+8625-   FF          ???
+8626-   00          BRK
+8627-   00          BRK
+8628-   FF          ???
+8629-   FF          ???
+862A-   00          BRK
+862B-   00          BRK
+862C-   FF          ???
+862D-   FF          ???
+862E-   00          BRK
+862F-   00          BRK
+8630-   FF          ???
+8631-   FF          ???
+8632-   00          BRK
+8633-   00          BRK
+8634-   FF          ???
+8635-   FF          ???
+8636-   00          BRK
+8637-   00          BRK
+8638-   FF          ???
+8639-   FF          ???
+863A-   00          BRK
+863B-   00          BRK
+863C-   FF          ???
+863D-   FF          ???
+863E-   00          BRK
+863F-   00          BRK
+8640-   FF          ???
+8641-   FF          ???
+8642-   00          BRK
+8643-   00          BRK
+8644-   FF          ???
+8645-   FF          ???
+8646-   00          BRK
+8647-   00          BRK
+8648-   FF          ???
+8649-   FF          ???
+864A-   00          BRK
+864B-   00          BRK
+864C-   FF          ???
+864D-   FF          ???
+864E-   00          BRK
+864F-   00          BRK
+8650-   FF          ???
+8651-   FF          ???
+8652-   00          BRK
+8653-   00          BRK
+8654-   FF          ???
+8655-   FF          ???
+8656-   00          BRK
+8657-   00          BRK
+8658-   FF          ???
+8659-   FF          ???
+865A-   00          BRK
+865B-   00          BRK
+865C-   FF          ???
+865D-   FF          ???
+865E-   00          BRK
+865F-   00          BRK
+8660-   FF          ???
+8661-   FF          ???
+8662-   00          BRK
+8663-   00          BRK
+8664-   FF          ???
+8665-   FF          ???
+8666-   00          BRK
+8667-   00          BRK
+8668-   FF          ???
+8669-   FF          ???
+866A-   00          BRK
+866B-   00          BRK
+866C-   FF          ???
+866D-   FF          ???
+866E-   00          BRK
+866F-   00          BRK
+8670-   FF          ???
+8671-   FF          ???
+8672-   00          BRK
+8673-   00          BRK
+8674-   FF          ???
+8675-   FF          ???
+8676-   00          BRK
+8677-   00          BRK
+8678-   FF          ???
+8679-   FF          ???
+867A-   00          BRK
+867B-   00          BRK
+867C-   FF          ???
+867D-   FF          ???
+867E-   00          BRK
+867F-   00          BRK
+8680-   FF          ???
+8681-   FF          ???
+8682-   00          BRK
+8683-   00          BRK
+8684-   FF          ???
+8685-   FF          ???
+8686-   00          BRK
+8687-   00          BRK
+8688-   FF          ???
+8689-   FF          ???
+868A-   00          BRK
+868B-   00          BRK
+868C-   FF          ???
+868D-   FF          ???
+868E-   00          BRK
+868F-   00          BRK
+8690-   FF          ???
+8691-   FF          ???
+8692-   00          BRK
+8693-   00          BRK
+8694-   FF          ???
+8695-   FF          ???
+8696-   00          BRK
+8697-   00          BRK
+8698-   FF          ???
+8699-   FF          ???
+869A-   00          BRK
+869B-   00          BRK
+869C-   FF          ???
+869D-   FF          ???
+869E-   00          BRK
+869F-   00          BRK
+86A0-   FF          ???
+86A1-   FF          ???
+86A2-   00          BRK
+86A3-   00          BRK
+86A4-   FF          ???
+86A5-   FF          ???
+86A6-   00          BRK
+86A7-   00          BRK
+86A8-   FF          ???
+86A9-   FF          ???
+86AA-   00          BRK
+86AB-   00          BRK
+86AC-   FF          ???
+86AD-   FF          ???
+86AE-   00          BRK
+86AF-   00          BRK
+86B0-   FF          ???
+86B1-   FF          ???
+86B2-   00          BRK
+86B3-   00          BRK
+86B4-   FF          ???
+86B5-   FF          ???
+86B6-   00          BRK
+86B7-   00          BRK
+86B8-   FF          ???
+86B9-   FF          ???
+86BA-   00          BRK
+86BB-   00          BRK
+86BC-   FF          ???
+86BD-   FF          ???
+86BE-   00          BRK
+86BF-   00          BRK
+86C0-   FF          ???
+86C1-   FF          ???
+86C2-   00          BRK
+86C3-   00          BRK
+86C4-   FF          ???
+86C5-   FF          ???
+86C6-   00          BRK
+86C7-   00          BRK
+86C8-   FF          ???
+86C9-   FF          ???
+86CA-   00          BRK
+86CB-   00          BRK
+86CC-   FF          ???
+86CD-   FF          ???
+86CE-   00          BRK
+86CF-   00          BRK
+86D0-   FF          ???
+86D1-   FF          ???
+86D2-   00          BRK
+86D3-   00          BRK
+86D4-   FF          ???
+86D5-   FF          ???
+86D6-   00          BRK
+86D7-   00          BRK
+86D8-   FF          ???
+86D9-   FF          ???
+86DA-   00          BRK
+86DB-   00          BRK
+86DC-   FF          ???
+86DD-   FF          ???
+86DE-   00          BRK
+86DF-   00          BRK
+86E0-   FF          ???
+86E1-   FF          ???
+86E2-   00          BRK
+86E3-   00          BRK
+86E4-   FF          ???
+86E5-   FF          ???
+86E6-   00          BRK
+86E7-   00          BRK
+86E8-   FF          ???
+86E9-   FF          ???
+86EA-   00          BRK
+86EB-   00          BRK
+86EC-   FF          ???
+86ED-   FF          ???
+86EE-   00          BRK
+86EF-   00          BRK
+86F0-   FF          ???
+86F1-   FF          ???
+86F2-   00          BRK
+86F3-   00          BRK
+86F4-   FF          ???
+86F5-   FF          ???
+86F6-   00          BRK
+86F7-   00          BRK
+86F8-   FF          ???
+86F9-   FF          ???
+86FA-   00          BRK
+86FB-   00          BRK
+86FC-   FF          ???
+86FD-   FF          ???
+86FE-   00          BRK
+86FF-   00          BRK
+8700-   FF          ???
+8701-   FF          ???
+8702-   00          BRK
+8703-   00          BRK
+8704-   FF          ???
+8705-   FF          ???
+8706-   00          BRK
+8707-   00          BRK
+8708-   FF          ???
+8709-   FF          ???
+870A-   00          BRK
+870B-   00          BRK
+870C-   FF          ???
+870D-   FF          ???
+870E-   00          BRK
+870F-   00          BRK
+8710-   FF          ???
+8711-   FF          ???
+8712-   00          BRK
+8713-   00          BRK
+8714-   FF          ???
+8715-   FF          ???
+8716-   00          BRK
+8717-   00          BRK
+8718-   FF          ???
+8719-   FF          ???
+871A-   00          BRK
+871B-   00          BRK
+871C-   FF          ???
+871D-   FF          ???
+871E-   00          BRK
+871F-   00          BRK
+8720-   FF          ???
+8721-   FF          ???
+8722-   00          BRK
+8723-   00          BRK
+8724-   FF          ???
+8725-   FF          ???
+8726-   00          BRK
+8727-   00          BRK
+8728-   FF          ???
+8729-   FF          ???
+872A-   00          BRK
+872B-   00          BRK
+872C-   FF          ???
+872D-   FF          ???
+872E-   00          BRK
+872F-   00          BRK
+8730-   FF          ???
+8731-   FF          ???
+8732-   00          BRK
+8733-   00          BRK
+8734-   FF          ???
+8735-   FF          ???
+8736-   00          BRK
+8737-   00          BRK
+8738-   FF          ???
+8739-   FF          ???
+873A-   00          BRK
+873B-   00          BRK
+873C-   FF          ???
+873D-   FF          ???
+873E-   00          BRK
+873F-   00          BRK
+8740-   FF          ???
+8741-   FF          ???
+8742-   00          BRK
+8743-   00          BRK
+8744-   FF          ???
+8745-   FF          ???
+8746-   00          BRK
+8747-   00          BRK
+8748-   FF          ???
+8749-   FF          ???
+874A-   00          BRK
+874B-   00          BRK
+874C-   FF          ???
+874D-   FF          ???
+874E-   00          BRK
+874F-   00          BRK
+8750-   FF          ???
+8751-   FF          ???
+8752-   00          BRK
+8753-   00          BRK
+8754-   FF          ???
+8755-   FF          ???
+8756-   00          BRK
+8757-   00          BRK
+8758-   FF          ???
+8759-   FF          ???
+875A-   00          BRK
+875B-   00          BRK
+875C-   FF          ???
+875D-   FF          ???
+875E-   00          BRK
+875F-   00          BRK
+8760-   FF          ???
+8761-   FF          ???
+8762-   00          BRK
+8763-   00          BRK
+8764-   FF          ???
+8765-   FF          ???
+8766-   00          BRK
+8767-   00          BRK
+8768-   FF          ???
+8769-   FF          ???
+876A-   00          BRK
+876B-   00          BRK
+876C-   FF          ???
+876D-   FF          ???
+876E-   00          BRK
+876F-   00          BRK
+8770-   FF          ???
+8771-   FF          ???
+8772-   00          BRK
+8773-   00          BRK
+8774-   FF          ???
+8775-   FF          ???
+8776-   00          BRK
+8777-   00          BRK
+8778-   FF          ???
+8779-   FF          ???
+877A-   00          BRK
+877B-   00          BRK
+877C-   FF          ???
+877D-   FF          ???
+877E-   00          BRK
+877F-   00          BRK
+8780-   FF          ???
+8781-   FF          ???
+8782-   00          BRK
+8783-   00          BRK
+8784-   FF          ???
+8785-   FF          ???
+8786-   00          BRK
+8787-   00          BRK
+8788-   FF          ???
+8789-   FF          ???
+878A-   00          BRK
+878B-   00          BRK
+878C-   FF          ???
+878D-   FF          ???
+878E-   00          BRK
+878F-   00          BRK
+8790-   FF          ???
+8791-   FF          ???
+8792-   00          BRK
+8793-   00          BRK
+8794-   FF          ???
+8795-   FF          ???
+8796-   00          BRK
+8797-   00          BRK
+8798-   FF          ???
+8799-   FF          ???
+879A-   00          BRK
+879B-   00          BRK
+879C-   FF          ???
+879D-   FF          ???
+879E-   00          BRK
+879F-   00          BRK
+87A0-   FF          ???
+87A1-   FF          ???
+87A2-   00          BRK
+87A3-   00          BRK
+87A4-   FF          ???
+87A5-   FF          ???
+87A6-   00          BRK
+87A7-   00          BRK
+87A8-   FF          ???
+87A9-   FF          ???
+87AA-   00          BRK
+87AB-   00          BRK
+87AC-   FF          ???
+87AD-   FF          ???
+87AE-   00          BRK
+87AF-   00          BRK
+87B0-   FF          ???
+87B1-   FF          ???
+87B2-   00          BRK
+87B3-   00          BRK
+87B4-   FF          ???
+87B5-   FF          ???
+87B6-   00          BRK
+87B7-   00          BRK
+87B8-   FF          ???
+87B9-   FF          ???
+87BA-   00          BRK
+87BB-   00          BRK
+87BC-   FF          ???
+87BD-   FF          ???
+87BE-   00          BRK
+87BF-   00          BRK
+87C0-   FF          ???
+87C1-   FF          ???
+87C2-   00          BRK
+87C3-   00          BRK
+87C4-   FF          ???
+87C5-   FF          ???
+87C6-   00          BRK
+87C7-   00          BRK
+87C8-   FF          ???
+87C9-   FF          ???
+87CA-   00          BRK
+87CB-   00          BRK
+87CC-   FF          ???
+87CD-   FF          ???
+87CE-   00          BRK
+87CF-   00          BRK
+87D0-   FF          ???
+87D1-   FF          ???
+87D2-   00          BRK
+87D3-   00          BRK
+87D4-   FF          ???
+87D5-   FF          ???
+87D6-   00          BRK
+87D7-   00          BRK
+87D8-   FF          ???
+87D9-   FF          ???
+87DA-   00          BRK
+87DB-   00          BRK
+87DC-   FF          ???
+87DD-   FF          ???
+87DE-   00          BRK
+87DF-   00          BRK
+87E0-   FF          ???
+87E1-   FF          ???
+87E2-   00          BRK
+87E3-   00          BRK
+87E4-   FF          ???
+87E5-   FF          ???
+87E6-   00          BRK
+87E7-   00          BRK
+87E8-   FF          ???
+87E9-   FF          ???
+87EA-   00          BRK
+87EB-   00          BRK
+87EC-   FF          ???
+87ED-   FF          ???
+87EE-   00          BRK
+87EF-   00          BRK
+87F0-   FF          ???
+87F1-   FF          ???
+87F2-   00          BRK
+87F3-   00          BRK
+87F4-   FF          ???
+87F5-   FF          ???
+87F6-   00          BRK
+87F7-   00          BRK
+87F8-   FF          ???
+87F9-   FF          ???
+87FA-   00          BRK
+87FB-   00          BRK
+87FC-   FF          ???
+87FD-   FF          ???
+87FE-   00          BRK
+87FF-   00          BRK
+8800-   FF          ???
+8801-   FF          ???
+8802-   00          BRK
+8803-   00          BRK
+8804-   FF          ???
+8805-   FF          ???
+8806-   00          BRK
+8807-   00          BRK
+8808-   FF          ???
+8809-   FF          ???
+880A-   00          BRK
+880B-   00          BRK
+880C-   FF          ???
+880D-   FF          ???
+880E-   00          BRK
+880F-   00          BRK
+8810-   FF          ???
+8811-   FF          ???
+8812-   00          BRK
+8813-   00          BRK
+8814-   FF          ???
+8815-   FF          ???
+8816-   00          BRK
+8817-   00          BRK
+8818-   FF          ???
+8819-   FF          ???
+881A-   00          BRK
+881B-   00          BRK
+881C-   FF          ???
+881D-   FF          ???
+881E-   00          BRK
+881F-   00          BRK
+8820-   FF          ???
+8821-   FF          ???
+8822-   00          BRK
+8823-   00          BRK
+8824-   FF          ???
+8825-   FF          ???
+8826-   00          BRK
+8827-   00          BRK
+8828-   FF          ???
+8829-   FF          ???
+882A-   00          BRK
+882B-   00          BRK
+882C-   FF          ???
+882D-   FF          ???
+882E-   00          BRK
+882F-   00          BRK
+8830-   FF          ???
+8831-   FF          ???
+8832-   00          BRK
+8833-   00          BRK
+8834-   FF          ???
+8835-   FF          ???
+8836-   00          BRK
+8837-   00          BRK
+8838-   FF          ???
+8839-   FF          ???
+883A-   00          BRK
+883B-   00          BRK
+883C-   FF          ???
+883D-   FF          ???
+883E-   00          BRK
+883F-   00          BRK
+8840-   FF          ???
+8841-   FF          ???
+8842-   00          BRK
+8843-   00          BRK
+8844-   FF          ???
+8845-   FF          ???
+8846-   00          BRK
+8847-   00          BRK
+8848-   FF          ???
+8849-   FF          ???
+884A-   00          BRK
+884B-   00          BRK
+884C-   FF          ???
+884D-   FF          ???
+884E-   00          BRK
+884F-   00          BRK
+8850-   FF          ???
+8851-   FF          ???
+8852-   00          BRK
+8853-   00          BRK
+8854-   FF          ???
+8855-   FF          ???
+8856-   00          BRK
+8857-   00          BRK
+8858-   FF          ???
+8859-   FF          ???
+885A-   00          BRK
+885B-   00          BRK
+885C-   FF          ???
+885D-   FF          ???
+885E-   00          BRK
+885F-   00          BRK
+8860-   FF          ???
+8861-   FF          ???
+8862-   00          BRK
+8863-   00          BRK
+8864-   FF          ???
+8865-   FF          ???
+8866-   00          BRK
+8867-   00          BRK
+8868-   FF          ???
+8869-   FF          ???
+886A-   00          BRK
+886B-   00          BRK
+886C-   FF          ???
+886D-   FF          ???
+886E-   00          BRK
+886F-   00          BRK
+8870-   FF          ???
+8871-   FF          ???
+8872-   00          BRK
+8873-   00          BRK
+8874-   FF          ???
+8875-   FF          ???
+8876-   00          BRK
+8877-   00          BRK
+8878-   FF          ???
+8879-   FF          ???
+887A-   00          BRK
+887B-   00          BRK
+887C-   FF          ???
+887D-   FF          ???
+887E-   00          BRK
+887F-   00          BRK
+8880-   FF          ???
+8881-   FF          ???
+8882-   00          BRK
+8883-   00          BRK
+8884-   FF          ???
+8885-   FF          ???
+8886-   00          BRK
+8887-   00          BRK
+8888-   FF          ???
+8889-   FF          ???
+888A-   00          BRK
+888B-   00          BRK
+888C-   FF          ???
+888D-   FF          ???
+888E-   00          BRK
+888F-   00          BRK
+8890-   FF          ???
+8891-   FF          ???
+8892-   00          BRK
+8893-   00          BRK
+8894-   FF          ???
+8895-   FF          ???
+8896-   00          BRK
+8897-   00          BRK
+8898-   FF          ???
+8899-   FF          ???
+889A-   00          BRK
+889B-   00          BRK
+889C-   FF          ???
+889D-   FF          ???
+889E-   00          BRK
+889F-   00          BRK
+88A0-   FF          ???
+88A1-   FF          ???
+88A2-   00          BRK
+88A3-   00          BRK
+88A4-   FF          ???
+88A5-   FF          ???
+88A6-   00          BRK
+88A7-   00          BRK
+88A8-   FF          ???
+88A9-   FF          ???
+88AA-   00          BRK
+88AB-   00          BRK
+88AC-   FF          ???
+88AD-   FF          ???
+88AE-   00          BRK
+88AF-   00          BRK
+88B0-   FF          ???
+88B1-   FF          ???
+88B2-   00          BRK
+88B3-   00          BRK
+88B4-   FF          ???
+88B5-   FF          ???
+88B6-   00          BRK
+88B7-   00          BRK
+88B8-   FF          ???
+88B9-   FF          ???
+88BA-   00          BRK
+88BB-   00          BRK
+88BC-   FF          ???
+88BD-   FF          ???
+88BE-   00          BRK
+88BF-   00          BRK
+88C0-   FF          ???
+88C1-   FF          ???
+88C2-   00          BRK
+88C3-   00          BRK
+88C4-   FF          ???
+88C5-   FF          ???
+88C6-   00          BRK
+88C7-   00          BRK
+88C8-   FF          ???
+88C9-   FF          ???
+88CA-   00          BRK
+88CB-   00          BRK
+88CC-   FF          ???
+88CD-   FF          ???
+88CE-   00          BRK
+88CF-   00          BRK
+88D0-   FF          ???
+88D1-   FF          ???
+88D2-   00          BRK
+88D3-   00          BRK
+88D4-   FF          ???
+88D5-   FF          ???
+88D6-   00          BRK
+88D7-   00          BRK
+88D8-   FF          ???
+88D9-   FF          ???
+88DA-   00          BRK
+88DB-   00          BRK
+88DC-   FF          ???
+88DD-   FF          ???
+88DE-   00          BRK
+88DF-   00          BRK
+88E0-   FF          ???
+88E1-   FF          ???
+88E2-   00          BRK
+88E3-   00          BRK
+88E4-   FF          ???
+88E5-   FF          ???
+88E6-   00          BRK
+88E7-   00          BRK
+88E8-   FF          ???
+88E9-   FF          ???
+88EA-   00          BRK
+88EB-   00          BRK
+88EC-   FF          ???
+88ED-   FF          ???
+88EE-   00          BRK
+88EF-   00          BRK
+88F0-   FF          ???
+88F1-   FF          ???
+88F2-   00          BRK
+88F3-   00          BRK
+88F4-   FF          ???
+88F5-   FF          ???
+88F6-   00          BRK
+88F7-   00          BRK
+88F8-   FF          ???
+88F9-   FF          ???
+88FA-   00          BRK
+88FB-   00          BRK
+88FC-   FF          ???
+88FD-   FF          ???
+88FE-   00          BRK
+88FF-   00          BRK
+8900-   FF          ???
+8901-   FF          ???
+8902-   00          BRK
+8903-   00          BRK
+8904-   FF          ???
+8905-   FF          ???
+8906-   00          BRK
+8907-   00          BRK
+8908-   FF          ???
+8909-   FF          ???
+890A-   00          BRK
+890B-   00          BRK
+890C-   FF          ???
+890D-   FF          ???
+890E-   00          BRK
+890F-   00          BRK
+8910-   FF          ???
+8911-   FF          ???
+8912-   00          BRK
+8913-   00          BRK
+8914-   FF          ???
+8915-   FF          ???
+8916-   00          BRK
+8917-   00          BRK
+8918-   FF          ???
+8919-   FF          ???
+891A-   00          BRK
+891B-   00          BRK
+891C-   FF          ???
+891D-   FF          ???
+891E-   00          BRK
+891F-   00          BRK
+8920-   FF          ???
+8921-   FF          ???
+8922-   00          BRK
+8923-   00          BRK
+8924-   FF          ???
+8925-   FF          ???
+8926-   00          BRK
+8927-   00          BRK
+8928-   FF          ???
+8929-   FF          ???
+892A-   00          BRK
+892B-   00          BRK
+892C-   FF          ???
+892D-   FF          ???
+892E-   00          BRK
+892F-   00          BRK
+8930-   FF          ???
+8931-   FF          ???
+8932-   00          BRK
+8933-   00          BRK
+8934-   FF          ???
+8935-   FF          ???
+8936-   00          BRK
+8937-   00          BRK
+8938-   FF          ???
+8939-   FF          ???
+893A-   00          BRK
+893B-   00          BRK
+893C-   FF          ???
+893D-   FF          ???
+893E-   00          BRK
+893F-   00          BRK
+8940-   FF          ???
+8941-   FF          ???
+8942-   00          BRK
+8943-   00          BRK
+8944-   FF          ???
+8945-   FF          ???
+8946-   00          BRK
+8947-   00          BRK
+8948-   FF          ???
+8949-   FF          ???
+894A-   00          BRK
+894B-   00          BRK
+894C-   FF          ???
+894D-   FF          ???
+894E-   00          BRK
+894F-   00          BRK
+8950-   FF          ???
+8951-   FF          ???
+8952-   00          BRK
+8953-   00          BRK
+8954-   FF          ???
+8955-   FF          ???
+8956-   00          BRK
+8957-   00          BRK
+8958-   FF          ???
+8959-   FF          ???
+895A-   00          BRK
+895B-   00          BRK
+895C-   FF          ???
+895D-   FF          ???
+895E-   00          BRK
+895F-   00          BRK
+8960-   FF          ???
+8961-   FF          ???
+8962-   00          BRK
+8963-   00          BRK
+8964-   FF          ???
+8965-   FF          ???
+8966-   00          BRK
+8967-   00          BRK
+8968-   FF          ???
+8969-   FF          ???
+896A-   00          BRK
+896B-   00          BRK
+896C-   FF          ???
+896D-   FF          ???
+896E-   00          BRK
+896F-   00          BRK
+8970-   FF          ???
+8971-   FF          ???
+8972-   00          BRK
+8973-   00          BRK
+8974-   FF          ???
+8975-   FF          ???
+8976-   00          BRK
+8977-   00          BRK
+8978-   FF          ???
+8979-   FF          ???
+897A-   00          BRK
+897B-   00          BRK
+897C-   FF          ???
+897D-   FF          ???
+897E-   00          BRK
+897F-   00          BRK
+8980-   FF          ???
+8981-   FF          ???
+8982-   00          BRK
+8983-   00          BRK
+8984-   FF          ???
+8985-   FF          ???
+8986-   00          BRK
+8987-   00          BRK
+8988-   FF          ???
+8989-   FF          ???
+898A-   00          BRK
+898B-   00          BRK
+898C-   FF          ???
+898D-   FF          ???
+898E-   00          BRK
+898F-   00          BRK
+8990-   FF          ???
+8991-   FF          ???
+8992-   00          BRK
+8993-   00          BRK
+8994-   FF          ???
+8995-   FF          ???
+8996-   00          BRK
+8997-   00          BRK
+8998-   FF          ???
+8999-   FF          ???
+899A-   00          BRK
+899B-   00          BRK
+899C-   FF          ???
+899D-   FF          ???
+899E-   00          BRK
+899F-   00          BRK
+89A0-   FF          ???
+89A1-   FF          ???
+89A2-   00          BRK
+89A3-   00          BRK
+89A4-   FF          ???
+89A5-   FF          ???
+89A6-   00          BRK
+89A7-   00          BRK
+89A8-   FF          ???
+89A9-   FF          ???
+89AA-   00          BRK
+89AB-   00          BRK
+89AC-   FF          ???
+89AD-   FF          ???
+89AE-   00          BRK
+89AF-   00          BRK
+89B0-   FF          ???
+89B1-   FF          ???
+89B2-   00          BRK
+89B3-   00          BRK
+89B4-   FF          ???
+89B5-   FF          ???
+89B6-   00          BRK
+89B7-   00          BRK
+89B8-   FF          ???
+89B9-   FF          ???
+89BA-   00          BRK
+89BB-   00          BRK
+89BC-   FF          ???
+89BD-   FF          ???
+89BE-   00          BRK
+89BF-   00          BRK
+89C0-   FF          ???
+89C1-   FF          ???
+89C2-   00          BRK
+89C3-   00          BRK
+89C4-   FF          ???
+89C5-   FF          ???
+89C6-   00          BRK
+89C7-   00          BRK
+89C8-   FF          ???
+89C9-   FF          ???
+89CA-   00          BRK
+89CB-   00          BRK
+89CC-   FF          ???
+89CD-   FF          ???
+89CE-   00          BRK
+89CF-   00          BRK
+89D0-   FF          ???
+89D1-   FF          ???
+89D2-   00          BRK
+89D3-   00          BRK
+89D4-   FF          ???
+89D5-   FF          ???
+89D6-   00          BRK
+89D7-   00          BRK
+89D8-   FF          ???
+89D9-   FF          ???
+89DA-   00          BRK
+89DB-   00          BRK
+89DC-   FF          ???
+89DD-   FF          ???
+89DE-   00          BRK
+89DF-   00          BRK
+89E0-   FF          ???
+89E1-   FF          ???
+89E2-   00          BRK
+89E3-   00          BRK
+89E4-   FF          ???
+89E5-   FF          ???
+89E6-   00          BRK
+89E7-   00          BRK
+89E8-   FF          ???
+89E9-   FF          ???
+89EA-   00          BRK
+89EB-   00          BRK
+89EC-   FF          ???
+89ED-   FF          ???
+89EE-   00          BRK
+89EF-   00          BRK
+89F0-   FF          ???
+89F1-   FF          ???
+89F2-   00          BRK
+89F3-   00          BRK
+89F4-   FF          ???
+89F5-   FF          ???
+89F6-   00          BRK
+89F7-   00          BRK
+89F8-   FF          ???
+89F9-   FF          ???
+89FA-   00          BRK
+89FB-   00          BRK
+89FC-   FF          ???
+89FD-   FF          ???
+89FE-   00          BRK
+89FF-   00          BRK
+8A00-   FF          ???
+8A01-   FF          ???
+8A02-   00          BRK
+8A03-   00          BRK
+8A04-   FF          ???
+8A05-   FF          ???
+8A06-   00          BRK
+8A07-   00          BRK
+8A08-   FF          ???
+8A09-   FF          ???
+8A0A-   00          BRK
+8A0B-   00          BRK
+8A0C-   FF          ???
+8A0D-   FF          ???
+8A0E-   00          BRK
+8A0F-   00          BRK
+8A10-   FF          ???
+8A11-   FF          ???
+8A12-   00          BRK
+8A13-   00          BRK
+8A14-   FF          ???
+8A15-   FF          ???
+8A16-   00          BRK
+8A17-   00          BRK
+8A18-   FF          ???
+8A19-   FF          ???
+8A1A-   00          BRK
+8A1B-   00          BRK
+8A1C-   FF          ???
+8A1D-   FF          ???
+8A1E-   00          BRK
+8A1F-   00          BRK
+8A20-   FF          ???
+8A21-   FF          ???
+8A22-   00          BRK
+8A23-   00          BRK
+8A24-   FF          ???
+8A25-   FF          ???
+8A26-   00          BRK
+8A27-   00          BRK
+8A28-   FF          ???
+8A29-   FF          ???
+8A2A-   00          BRK
+8A2B-   00          BRK
+8A2C-   FF          ???
+8A2D-   FF          ???
+8A2E-   00          BRK
+8A2F-   00          BRK
+8A30-   FF          ???
+8A31-   FF          ???
+8A32-   00          BRK
+8A33-   00          BRK
+8A34-   FF          ???
+8A35-   FF          ???
+8A36-   00          BRK
+8A37-   00          BRK
+8A38-   FF          ???
+8A39-   FF          ???
+8A3A-   00          BRK
+8A3B-   00          BRK
+8A3C-   FF          ???
+8A3D-   FF          ???
+8A3E-   00          BRK
+8A3F-   00          BRK
+8A40-   FF          ???
+8A41-   FF          ???
+8A42-   00          BRK
+8A43-   00          BRK
+8A44-   FF          ???
+8A45-   FF          ???
+8A46-   00          BRK
+8A47-   00          BRK
+8A48-   FF          ???
+8A49-   FF          ???
+8A4A-   00          BRK
+8A4B-   00          BRK
+8A4C-   FF          ???
+8A4D-   FF          ???
+8A4E-   00          BRK
+8A4F-   00          BRK
+8A50-   FF          ???
+8A51-   FF          ???
+8A52-   00          BRK
+8A53-   00          BRK
+8A54-   FF          ???
+8A55-   FF          ???
+8A56-   00          BRK
+8A57-   00          BRK
+8A58-   FF          ???
+8A59-   FF          ???
+8A5A-   00          BRK
+8A5B-   00          BRK
+8A5C-   FF          ???
+8A5D-   FF          ???
+8A5E-   00          BRK
+8A5F-   00          BRK
+8A60-   FF          ???
+8A61-   FF          ???
+8A62-   00          BRK
+8A63-   00          BRK
+8A64-   FF          ???
+8A65-   FF          ???
+8A66-   00          BRK
+8A67-   00          BRK
+8A68-   FF          ???
+8A69-   FF          ???
+8A6A-   00          BRK
+8A6B-   00          BRK
+8A6C-   FF          ???
+8A6D-   FF          ???
+8A6E-   00          BRK
+8A6F-   00          BRK
+8A70-   FF          ???
+8A71-   FF          ???
+8A72-   00          BRK
+8A73-   00          BRK
+8A74-   FF          ???
+8A75-   FF          ???
+8A76-   00          BRK
+8A77-   00          BRK
+8A78-   FF          ???
+8A79-   FF          ???
+8A7A-   00          BRK
+8A7B-   00          BRK
+8A7C-   FF          ???
+8A7D-   FF          ???
+8A7E-   00          BRK
+8A7F-   00          BRK
+8A80-   FF          ???
+8A81-   FF          ???
+8A82-   00          BRK
+8A83-   00          BRK
+8A84-   FF          ???
+8A85-   FF          ???
+8A86-   00          BRK
+8A87-   00          BRK
+8A88-   FF          ???
+8A89-   FF          ???
+8A8A-   00          BRK
+8A8B-   00          BRK
+8A8C-   FF          ???
+8A8D-   FF          ???
+8A8E-   00          BRK
+8A8F-   00          BRK
+8A90-   FF          ???
+8A91-   FF          ???
+8A92-   00          BRK
+8A93-   00          BRK
+8A94-   FF          ???
+8A95-   FF          ???
+8A96-   00          BRK
+8A97-   00          BRK
+8A98-   FF          ???
+8A99-   FF          ???
+8A9A-   00          BRK
+8A9B-   00          BRK
+8A9C-   FF          ???
+8A9D-   FF          ???
+8A9E-   00          BRK
+8A9F-   00          BRK
+8AA0-   FF          ???
+8AA1-   FF          ???
+8AA2-   00          BRK
+8AA3-   00          BRK
+8AA4-   FF          ???
+8AA5-   FF          ???
+8AA6-   00          BRK
+8AA7-   00          BRK
+8AA8-   FF          ???
+8AA9-   FF          ???
+8AAA-   00          BRK
+8AAB-   00          BRK
+8AAC-   FF          ???
+8AAD-   FF          ???
+8AAE-   00          BRK
+8AAF-   00          BRK
+8AB0-   FF          ???
+8AB1-   FF          ???
+8AB2-   00          BRK
+8AB3-   00          BRK
+8AB4-   FF          ???
+8AB5-   FF          ???
+8AB6-   00          BRK
+8AB7-   00          BRK
+8AB8-   FF          ???
+8AB9-   FF          ???
+8ABA-   00          BRK
+8ABB-   00          BRK
+8ABC-   FF          ???
+8ABD-   FF          ???
+8ABE-   00          BRK
+8ABF-   00          BRK
+8AC0-   FF          ???
+8AC1-   FF          ???
+8AC2-   00          BRK
+8AC3-   00          BRK
+8AC4-   FF          ???
+8AC5-   FF          ???
+8AC6-   00          BRK
+8AC7-   00          BRK
+8AC8-   FF          ???
+8AC9-   FF          ???
+8ACA-   00          BRK
+8ACB-   00          BRK
+8ACC-   FF          ???
+8ACD-   FF          ???
+8ACE-   00          BRK
+8ACF-   00          BRK
+8AD0-   FF          ???
+8AD1-   FF          ???
+8AD2-   00          BRK
+8AD3-   00          BRK
+8AD4-   FF          ???
+8AD5-   FF          ???
+8AD6-   00          BRK
+8AD7-   00          BRK
+8AD8-   FF          ???
+8AD9-   FF          ???
+8ADA-   00          BRK
+8ADB-   00          BRK
+8ADC-   FF          ???
+8ADD-   FF          ???
+8ADE-   00          BRK
+8ADF-   00          BRK
+8AE0-   FF          ???
+8AE1-   FF          ???
+8AE2-   00          BRK
+8AE3-   00          BRK
+8AE4-   FF          ???
+8AE5-   FF          ???
+8AE6-   00          BRK
+8AE7-   00          BRK
+8AE8-   FF          ???
+8AE9-   FF          ???
+8AEA-   00          BRK
+8AEB-   00          BRK
+8AEC-   FF          ???
+8AED-   FF          ???
+8AEE-   00          BRK
+8AEF-   00          BRK
+8AF0-   FF          ???
+8AF1-   FF          ???
+8AF2-   00          BRK
+8AF3-   00          BRK
+8AF4-   FF          ???
+8AF5-   FF          ???
+8AF6-   00          BRK
+8AF7-   00          BRK
+8AF8-   FF          ???
+8AF9-   FF          ???
+8AFA-   00          BRK
+8AFB-   00          BRK
+8AFC-   FF          ???
+8AFD-   FF          ???
+8AFE-   00          BRK
+8AFF-   00          BRK
+8B00-   FF          ???
+8B01-   FF          ???
+8B02-   00          BRK
+8B03-   00          BRK
+8B04-   FF          ???
+8B05-   FF          ???
+8B06-   00          BRK
+8B07-   00          BRK
+8B08-   FF          ???
+8B09-   FF          ???
+8B0A-   00          BRK
+8B0B-   00          BRK
+8B0C-   FF          ???
+8B0D-   FF          ???
+8B0E-   00          BRK
+8B0F-   00          BRK
+8B10-   FF          ???
+8B11-   FF          ???
+8B12-   00          BRK
+8B13-   00          BRK
+8B14-   FF          ???
+8B15-   FF          ???
+8B16-   00          BRK
+8B17-   00          BRK
+8B18-   FF          ???
+8B19-   FF          ???
+8B1A-   00          BRK
+8B1B-   00          BRK
+8B1C-   FF          ???
+8B1D-   FF          ???
+8B1E-   00          BRK
+8B1F-   00          BRK
+8B20-   FF          ???
+8B21-   FF          ???
+8B22-   00          BRK
+8B23-   00          BRK
+8B24-   4B          ???
+8B25-   49 4C       EOR   #$4C
+8B27-   4C 43 52    JMP   $5243
+8B2A-   45 41       EOR   $41
+8B2C-   54          ???
+8B2D-   45 44       EOR   $44
+8B2F-   45 53       EOR   $53
+8B31-   54          ???
+8B32-   52 4F       EOR   ($4F)
+8B34-   59 43 52    EOR   $5243,Y
+8B37-   45 41       EOR   $41
+8B39-   54          ???
+8B3A-   45 44       EOR   $44
+8B3C-   45 53       EOR   $53
+8B3E-   54          ???
+8B3F-   52 4F       EOR   ($4F)
+8B41-   59 42 4C    EOR   $4C42,Y
+8B44-   49 4E       EOR   #$4E
+8B46-   4B          ???
+8B47-   4C 41 44    JMP   $4441
+8B4A-   44          ???
+8B4B-   45 4C       EOR   $4C
+8B4D-   45 4E       EOR   $4E
+8B4F-   47          ???
+8B50-   54          ???
+8B51-   48          PHA
+8B52-   3D 4B 49    AND   $494B,X
+8B55-   4C 4C 43    JMP   $434C
+8B58-   52 45       EOR   ($45)
+8B5A-   41 54       EOR   ($54,X)
+8B5C-   45 44       EOR   $44
+8B5E-   45 53       EOR   $53
+8B60-   54          ???
+8B61-   52 4F       EOR   ($4F)
+8B63-   59 42 4C    EOR   $4C42,Y
+8B66-   49 4E       EOR   #$4E
+8B68-   4B          ???
+8B69-   4C 41 44    JMP   $4441
+8B6C-   44          ???
+8B6D-   45 52       EOR   $52
+8B6F-   20 55 50    JSR   $5055
+8B72-   4C 41 44    JMP   $4441
+8B75-   44          ???
+8B76-   45 52       EOR   $52
+8B78-   20 44 4F    JSR   $4F44
+8B7B-   57          ???
+8B7C-   4E 53 54    LSR   $5453
+8B7F-   45 41       EOR   $41
+8B81-   4C 50 52    JMP   $5250
+8B84-   4F          ???
+8B85-   4A          LSR
+8B86-   45 43       EOR   $43
+8B88-   54          ???
+8B89-   49 4C       EOR   #$4C
+8B8B-   45 55       EOR   $55
+8B8D-   4E 4C 4F    LSR   $4F4C
+8B90-   43          ???
+8B91-   4B          ???
+8B92-   4F          ???
+8B93-   50 45       BVC   $8BDA
+8B95-   4E 50 52    LSR   $5250
+8B98-   41 59       EOR   ($59,X)
+8B9A-   45 52       EOR   $52
+8B9C-   54          ???
+8B9D-   48          PHA
+8B9E-   49 45       EOR   #$45
+8BA0-   46 57       LSR   $57
+8BA2-   49 5A       EOR   #$5A
+8BA4-   41 52       EOR   ($52,X)
+8BA6-   44          ???
+8BA7-   43          ???
+8BA8-   4C 45 52    JMP   $5245
+8BAB-   49 43       EOR   #$43
+8BAD-   46 49       LSR   $49
+8BAF-   47          ???
+8BB0-   48          PHA
+8BB1-   54          ???
+8BB2-   45 52       EOR   $52
+8BB4-   50 45       BVC   $8BFB
+8BB6-   41 53       EOR   ($53,X)
+8BB8-   41 4E       EOR   ($4E,X)
+8BBA-   54          ???
+8BBB-   4C 49 5A    JMP   $5A49
+8BBE-   41 52       EOR   ($52,X)
+8BC0-   44          ???
+8BC1-   48          PHA
+8BC2-   4F          ???
+8BC3-   42          ???
+8BC4-   42          ???
+8BC5-   49 54       EOR   #$54
+8BC7-   44          ???
+8BC8-   57          ???
+8BC9-   41 52       EOR   ($52,X)
+8BCB-   46 45       LSR   $45
+8BCD-   4C 46 48    JMP   $4846
+8BD0-   55 4D       EOR   $4D,X
+8BD2-   41 4E       EOR   ($4E,X)
+8BD4-   42          ???
+8BD5-   41 4C       EOR   ($4C,X)
+8BD7-   52 4F       EOR   ($4F)
+8BD9-   4E 44 41    LSR   $4144
+8BDC-   45 4D       EOR   $4D
+8BDE-   4F          ???
+8BDF-   4E 5A 4F    LSR   $4F5A
+8BE2-   52 4E       EOR   ($4E)
+8BE4-   4D 49 4E    EOR   $4E49
+8BE7-   44          ???
+8BE8-   20 57 48    JSR   $4857
+8BEB-   49 50       EOR   #$50
+8BED-   50 45       BVC   $8C34
+8BEF-   52 57       EOR   ($57)
+8BF1-   52 41       EOR   ($41)
+8BF3-   49 54       EOR   #$54
+8BF5-   48          PHA
+8BF6-   4C 49 43    JMP   $4349
+8BF9-   48          PHA
+8BFA-   45 49       EOR   $49
+8BFC-   4E 56 49    LSR   $4956
+8BFF-   53          ???
+8C00-   49 42       EOR   #$42
+8C02-   4C 45 20    JMP   $2045
+8C05-   53          ???
+8C06-   45 45       EOR   $45
+8C08-   4B          ???
+8C09-   45 52       EOR   $52
+8C0B-   57          ???
+8C0C-   41 4E       EOR   ($4E,X)
+8C0E-   44          ???
+8C0F-   45 52       EOR   $52
+8C11-   49 4E       EOR   #$4E
+8C13-   47          ???
+8C14-   20 45 59    JSR   $5945
+8C17-   45 53       EOR   $53
+8C19-   47          ???
+8C1A-   52 45       EOR   ($45)
+8C1C-   4D 4C 49    EOR   $494C
+8C1F-   4E 54 41    LSR   $4154
+8C22-   4E 47 4C    LSR   $4C47
+8C25-   45 52       EOR   $52
+8C27-   43          ???
+8C28-   41 52       EOR   ($52,X)
+8C2A-   52 49       EOR   ($49)
+8C2C-   4F          ???
+8C2D-   4E 20 43    LSR   $4320
+8C30-   52 45       EOR   ($45)
+8C32-   45 50       EOR   $50
+8C34-   45 52       EOR   $52
+8C36-   4D 49 4E    EOR   $4E49
+8C39-   4F          ???
+8C3A-   54          ???
+8C3B-   41 55       EOR   ($55,X)
+8C3D-   52 47       EOR   ($47)
+8C3F-   45 4C       EOR   $4C
+8C41-   41 54       EOR   ($54,X)
+8C43-   49 4E       EOR   #$4E
+8C45-   4F          ???
+8C46-   55 53       EOR   $53,X
+8C48-   20 43 55    JSR   $5543
+8C4B-   42          ???
+8C4C-   45 4D       EOR   $4D
+8C4E-   49 4D       EOR   #$4D
+8C50-   4D 49 43    EOR   $4349
+8C53-   45 54       EOR   $54
+8C55-   54          ???
+8C56-   49 4E       EOR   #$4E
+8C58-   4C 49 5A    JMP   $5A49
+8C5B-   41 52       EOR   ($52,X)
+8C5D-   44          ???
+8C5E-   20 4D 41    JSR   $414D
+8C61-   4E 43 59    LSR   $5943
+8C64-   43          ???
+8C65-   4C 4F 50    JMP   $504F
+8C68-   53          ???
+8C69-   4F          ???
+8C6A-   52 43       EOR   ($43)
+8C6C-   56 49       LSR   $49,X
+8C6E-   50 45       BVC   $8CB5
+8C70-   52 47       EOR   ($47)
+8C72-   49 41       EOR   #$41
+8C74-   4E 54 20    LSR   $2054
+8C77-   53          ???
+8C78-   50 49       BVC   $8CC3
+8C7A-   44          ???
+8C7B-   45 52       EOR   $52
+8C7D-   42          ???
+8C7E-   41 54       EOR   ($54,X)
+8C80-   47          ???
+8C81-   49 4B       EOR   #$4B
+8C83-   49 4C       EOR   #$4C
+8C85-   4C 44 45    JMP   $4544
+8C88-   53          ???
+8C89-   54          ???
+8C8A-   52 4F       EOR   ($4F)
+8C8C-   59 43 52    EOR   $5243,Y
+8C8F-   45 41       EOR   $41
+8C91-   54          ???
+8C92-   45 42       EOR   $42
+8C94-   4C 49 4E    JMP   $4E49
+8C97-   4B          ???
+8C98-   4C 41 44    JMP   $4441
+8C9B-   44          ???
+8C9C-   45 52       EOR   $52
+8C9E-   20 55 50    JSR   $5055
+8CA1-   4C 41 44    JMP   $4441
+8CA4-   44          ???
+8CA5-   45 52       EOR   $52
+8CA7-   20 44 4F    JSR   $4F44
+8CAA-   57          ???
+8CAB-   4E 53 54    LSR   $5453
+8CAE-   45 41       EOR   $41
+8CB0-   4C 50 52    JMP   $5250
+8CB3-   4F          ???
+8CB4-   4A          LSR
+8CB5-   45 43       EOR   $43
+8CB7-   54          ???
+8CB8-   49 4C       EOR   #$4C
+8CBA-   45 55       EOR   $55
+8CBC-   4E 4C 4F    LSR   $4F4C
+8CBF-   43          ???
+8CC0-   4B          ???
+8CC1-   4F          ???
+8CC2-   50 45       BVC   $8D09
+8CC4-   4E 50 52    LSR   $5250
+8CC7-   41 59       EOR   ($59,X)
+8CC9-   45 52       EOR   $52
+8CCB-   54          ???
+8CCC-   48          PHA
+8CCD-   49 45       EOR   #$45
+8CCF-   46 57       LSR   $57
+8CD1-   49 5A       EOR   #$5A
+8CD3-   41 52       EOR   ($52,X)
+8CD5-   44          ???
+8CD6-   43          ???
+8CD7-   4C 45 52    JMP   $5245
+8CDA-   49 43       EOR   #$43
+8CDC-   46 49       LSR   $49
+8CDE-   47          ???
+8CDF-   48          PHA
+8CE0-   54          ???
+8CE1-   45 52       EOR   $52
+8CE3-   50 45       BVC   $8D2A
+8CE5-   41 53       EOR   ($53,X)
+8CE7-   41 4E       EOR   ($4E,X)
+8CE9-   54          ???
+8CEA-   48          PHA
+8CEB-   4F          ???
+8CEC-   42          ???
+8CED-   42          ???
+8CEE-   49 54       EOR   #$54
+8CF0-   44          ???
+8CF1-   57          ???
+8CF2-   41 52       EOR   ($52,X)
+8CF4-   46 45       LSR   $45
+8CF6-   4C 46 48    JMP   $4846
+8CF9-   55 4D       EOR   $4D,X
+8CFB-   41 4E       EOR   ($4E,X)
+8CFD-   4C 49 5A    JMP   $5A49
+8D00-   41 52       EOR   ($52,X)
+8D02-   44          ???
+8D03-   42          ???
+8D04-   41 4C       EOR   ($4C,X)
+8D06-   52 4F       EOR   ($4F)
+8D08-   4E 44 41    LSR   $4144
+8D0B-   45 4D       EOR   $4D
+8D0D-   4F          ???
+8D0E-   4E 5A 4F    LSR   $4F5A
+8D11-   52 4E       EOR   ($4E)
+8D13-   4D 49 4E    EOR   $4E49
+8D16-   44          ???
+8D17-   20 57 48    JSR   $4857
+8D1A-   49 50       EOR   #$50
+8D1C-   50 45       BVC   $8D63
+8D1E-   52 57       EOR   ($57)
+8D20-   52 41       EOR   ($41)
+8D22-   49 54       EOR   #$54
+8D24-   48          PHA
+8D25-   4C 49 43    JMP   $4349
+8D28-   48          PHA
+8D29-   45 49       EOR   $49
+8D2B-   4E 56 49    LSR   $4956
+8D2E-   53          ???
+8D2F-   49 42       EOR   #$42
+8D31-   4C 45 20    JMP   $2045
+8D34-   53          ???
+8D35-   45 45       EOR   $45
+8D37-   4B          ???
+8D38-   45 52       EOR   $52
+8D3A-   57          ???
+8D3B-   41 4E       EOR   ($4E,X)
+8D3D-   44          ???
+8D3E-   45 52       EOR   $52
+8D40-   49 4E       EOR   #$4E
+8D42-   47          ???
+8D43-   20 45 59    JSR   $5945
+8D46-   45 53       EOR   $53
+8D48-   47          ???
+8D49-   52 45       EOR   ($45)
+8D4B-   4D 4C 49    EOR   $494C
+8D4E-   4E 54 41    LSR   $4154
+8D51-   4E 47 4C    LSR   $4C47
+8D54-   45 52       EOR   $52
+8D56-   43          ???
+8D57-   41 52       EOR   ($52,X)
+8D59-   52 49       EOR   ($49)
+8D5B-   4F          ???
+8D5C-   4E 20 43    LSR   $4320
+8D5F-   52 45       EOR   ($45)
+8D61-   45 50       EOR   $50
+8D63-   45 52       EOR   $52
+8D65-   4D 49 4E    EOR   $4E49
+8D68-   4F          ???
+8D69-   54          ???
+8D6A-   41 55       EOR   ($55,X)
+8D6C-   52 47       EOR   ($47)
+8D6E-   45 4C       EOR   $4C
+8D70-   41 54       EOR   ($54,X)
+8D72-   49 4E       EOR   #$4E
+8D74-   4F          ???
+8D75-   55 53       EOR   $53,X
+8D77-   20 43 55    JSR   $5543
+8D7A-   42          ???
+8D7B-   45 4D       EOR   $4D
+8D7D-   49 4D       EOR   #$4D
+8D7F-   4D 49 43    EOR   $4349
+8D82-   45 54       EOR   $54
+8D84-   54          ???
+8D85-   49 4E       EOR   #$4E
+8D87-   4C 49 5A    JMP   $5A49
+8D8A-   41 52       EOR   ($52,X)
+8D8C-   44          ???
+8D8D-   20 4D 41    JSR   $414D
+8D90-   4E 43 59    LSR   $5943
+8D93-   43          ???
+8D94-   4C 4F 50    JMP   $504F
+8D97-   53          ???
+8D98-   4F          ???
+8D99-   52 43       EOR   ($43)
+8D9B-   56 49       LSR   $49,X
+8D9D-   50 45       BVC   $8DE4
+8D9F-   52 47       EOR   ($47)
+8DA1-   49 41       EOR   #$41
+8DA3-   4E 54 20    LSR   $2054
+8DA6-   53          ???
+8DA7-   50 49       BVC   $8DF2
+8DA9-   44          ???
+8DAA-   45 52       EOR   $52
+8DAC-   42          ???
+8DAD-   41 54       EOR   ($54,X)
+8DAF-   47          ???
+8DB0-   49 41       EOR   #$41
+8DB2-   4E 54 20    LSR   $2054
+8DB5-   52 41       EOR   ($41)
+8DB7-   54          ???
+8DB8-   54          ???
+8DB9-   48          PHA
+8DBA-   49 45       EOR   #$45
+8DBC-   46 53       LSR   $53
+8DBE-   4B          ???
+8DBF-   45 4C       EOR   $4C
+8DC1-   45 54       EOR   $54
+8DC3-   4F          ???
+8DC4-   4E 52 41    LSR   $4152
+8DC7-   4E 47 45    LSR   $4547
+8DCA-   52 44       EOR   ($44)
+8DCC-   52 41       EOR   ($41)
+8DCE-   47          ???
+8DCF-   4F          ???
+8DD0-   4E 52 4F    LSR   $4F52
+8DD3-   43          ???
+8DD4-   4E 45 43    LSR   $4345
+8DD7-   52 4F       EOR   ($4F)
+8DD9-   4D 41 4E    EOR   $4E41
+8DDC-   43          ???
+8DDD-   45 52       EOR   $52
+8DDF-   4B          ???
+8DE0-   4E 49 47    LSR   $4749
+8DE3-   48          PHA
+8DE4-   54          ???
+8DE5-   4F          ???
+8DE6-   52 43       EOR   ($43)
+8DE8-   54          ???
+8DE9-   48          PHA
+8DEA-   49 45       EOR   #$45
+8DEC-   46 45       LSR   $45
+8DEE-   56 49       LSR   $49,X
+8DF0-   4C 20 54    JMP   $5420
+8DF3-   52 45       EOR   ($45)
+8DF5-   4E 54 44    LSR   $4454
+8DF8-   41 52       EOR   ($52,X)
+8DFA-   4B          ???
+8DFB-   20 54 59    JSR   $5954
+8DFE-   50 45       BVC   $8E45
+8E00-   52 41       EOR   ($41)
+8E02-   43          ???
+8E03-   45 54       EOR   $54
+8E05-   49 4D       EOR   #$4D
+8E07-   45 20       EOR   $20
+8E09-   4D 41 43    EOR   $4341
+8E0C-   48          PHA
+8E0D-   49 4E       EOR   #$4E
+8E0F-   45 42       EOR   $42
+8E11-   41 54       EOR   ($54,X)
+8E13-   54          ???
+8E14-   4C 45 20    JMP   $2045
+8E17-   42          ???
+8E18-   41 53       EOR   ($53,X)
+8E1A-   45 5A       EOR   $5A
+8E1C-   45 50       EOR   $50
+8E1E-   48          PHA
+8E1F-   45 52       EOR   $52
+8E21-   43          ???
+8E22-   52 55       EOR   ($55)
+8E24-   49 53       EOR   #$53
+8E26-   45 52       EOR   $52
+8E28-   53          ???
+8E29-   48          PHA
+8E2A-   55 54       EOR   $54,X
+8E2C-   54          ???
+8E2D-   4C 45 41    JMP   $4145
+8E30-   49 52       EOR   #$52
+8E32-   20 43 41    JSR   $4143
+8E35-   52 46       EOR   ($46)
+8E37-   52 49       EOR   ($49)
+8E39-   47          ???
+8E3A-   41 54       EOR   ($54,X)
+8E3C-   45 4B       EOR   $4B
+8E3E-   49 4C       EOR   #$4C
+8E40-   4C 4B 49    JMP   $494B
+8E43-   4C 4C 44    JMP   $444C
+8E46-   45 53       EOR   $53
+8E48-   54          ???
+8E49-   52 4F       EOR   ($4F)
+8E4B-   59 43 52    EOR   $5243,Y
+8E4E-   45 41       EOR   $41
+8E50-   54          ???
+8E51-   45 42       EOR   $42
+8E53-   4C 49 4E    JMP   $4E49
+8E56-   4B          ???
+8E57-   4C 41 44    JMP   $4441
+8E5A-   44          ???
+8E5B-   45 52       EOR   $52
+8E5D-   20 55 50    JSR   $5055
+8E60-   4C 41 44    JMP   $4441
+8E63-   44          ???
+8E64-   45 52       EOR   $52
+8E66-   20 44 4F    JSR   $4F44
+8E69-   57          ???
+8E6A-   4E 53 54    LSR   $5453
+8E6D-   45 41       EOR   $41
+8E6F-   4C 50 52    JMP   $5250
+8E72-   4F          ???
+8E73-   4A          LSR
+8E74-   45 43       EOR   $43
+8E76-   54          ???
+8E77-   49 4C       EOR   #$4C
+8E79-   45 55       EOR   $55
+8E7B-   4E 4C 4F    LSR   $4F4C
+8E7E-   43          ???
+8E7F-   4B          ???
+8E80-   4F          ???
+8E81-   50 45       BVC   $8EC8
+8E83-   4E 50 52    LSR   $5250
+8E86-   41 59       EOR   ($59,X)
+8E88-   45 52       EOR   $52
+8E8A-   52 45       EOR   ($45)
+8E8C-   46 4C       LSR   $4C
+8E8E-   45 43       EOR   $43
+8E90-   54          ???
+8E91-   20 53 55    JSR   $5553
+8E94-   49 54       EOR   #$54
+8E96-   56 41       LSR   $41,X
+8E98-   43          ???
+8E99-   55 55       EOR   $55,X
+8E9B-   4D 20 53    EOR   $5320
+8E9E-   55 49       EOR   $49,X
+8EA0-   54          ???
+8EA1-   50 4C       BVC   $8EEF
+8EA3-   41 54       EOR   ($54,X)
+8EA5-   45 20       EOR   $20
+8EA7-   4D 41 49    EOR   $4941
+8EAA-   4C 43 48    JMP   $4843
+8EAD-   41 49       EOR   ($49,X)
+8EAF-   4E 20 4D    LSR   $4D20
+8EB2-   41 49       EOR   ($49,X)
+8EB4-   4C 4C 45    JMP   $454C
+8EB7-   41 54       EOR   ($54,X)
+8EB9-   48          PHA
+8EBA-   45 52       EOR   $52
+8EBC-   20 41 52    JSR   $5241
+8EBF-   4D 4F 52    EOR   $524F
+8EC2-   53          ???
+8EC3-   4B          ???
+8EC4-   49 4E       EOR   #$4E
+8EC6-   54          ???
+8EC7-   49 4D       EOR   #$4D
+8EC9-   45 20       EOR   $20
+8ECB-   4D 41 43    EOR   $4341
+8ECE-   48          PHA
+8ECF-   49 4E       EOR   #$4E
+8ED1-   45 42       EOR   $42
+8ED3-   41 54       EOR   ($54,X)
+8ED5-   54          ???
+8ED6-   4C 45 20    JMP   $2045
+8ED9-   42          ???
+8EDA-   41 53       EOR   ($53,X)
+8EDC-   45 53       EOR   $53
+8EDE-   54          ???
+8EDF-   41 52       EOR   ($52,X)
+8EE1-   20 43 52    JSR   $5243
+8EE4-   55 5A       EOR   $5A,X
+8EE6-   45 52       EOR   $52
+8EE8-   50 48       BVC   $8F32
+8EEA-   41 4E       EOR   ($4E,X)
+8EEC-   54          ???
+8EED-   4F          ???
+8EEE-   4D 53 48    EOR   $4853
+8EF1-   55 54       EOR   $54,X
+8EF3-   54          ???
+8EF4-   4C 45 41    JMP   $4145
+8EF7-   49 52       EOR   #$52
+8EF9-   20 43 41    JSR   $4143
+8EFC-   52 46       EOR   ($46)
+8EFE-   52 49       EOR   ($49)
+8F00-   47          ???
+8F01-   41 54       EOR   ($54,X)
+8F03-   45 52       EOR   $52
+8F05-   41 46       EOR   ($46,X)
+8F07-   54          ???
+8F08-   43          ???
+8F09-   41 52       EOR   ($52,X)
+8F0B-   54          ???
+8F0C-   48          PHA
+8F0D-   4F          ???
+8F0E-   52 53       EOR   ($53)
+8F10-   45 46       EOR   $46
+8F12-   4F          ???
+8F13-   4F          ???
+8F14-   54          ???
+8F15-   42          ???
+8F16-   4C 41 53    JMP   $5341
+8F19-   54          ???
+8F1A-   45 52       EOR   $52
+8F1C-   50 48       BVC   $8F66
+8F1E-   41 5A       EOR   ($5A,X)
+8F20-   4F          ???
+8F21-   52 4C       EOR   ($4C)
+8F23-   49 47       EOR   #$47
+8F25-   48          PHA
+8F26-   54          ???
+8F27-   20 53 57    JSR   $5753
+8F2A-   4F          ???
+8F2B-   52 44       EOR   ($44)
+8F2D-   50 49       BVC   $8F78
+8F2F-   53          ???
+8F30-   54          ???
+8F31-   4F          ???
+8F32-   4C 54 52    JMP   $5254
+8F35-   49 41       EOR   #$41
+8F37-   4E 47 4C    LSR   $4C47
+8F3A-   45 53       EOR   $53
+8F3C-   54          ???
+8F3D-   41 46       EOR   ($46,X)
+8F3F-   46 57       LSR   $57
+8F41-   41 4E       EOR   ($4E,X)
+8F43-   44          ???
+8F44-   41 4D       EOR   ($4D,X)
+8F46-   55 4C       EOR   $4C,X
+8F48-   45 54       EOR   $54
+8F4A-   42          ???
+8F4B-   4F          ???
+8F4C-   57          ???
+8F4D-   20 26 20    JSR   $2026
+8F50-   41 52       EOR   ($52,X)
+8F52-   52 4F       EOR   ($4F)
+8F54-   57          ???
+8F55-   53          ???
+8F56-   47          ???
+8F57-   52 45       EOR   ($45)
+8F59-   41 54       EOR   ($54,X)
+8F5B-   20 53 57    JSR   $5753
+8F5E-   4F          ???
+8F5F-   52 44       EOR   ($44)
+8F61-   53          ???
+8F62-   57          ???
+8F63-   4F          ???
+8F64-   52 44       EOR   ($44)
+8F66-   52 4F       EOR   ($4F)
+8F68-   50 45       BVC   $8FAF
+8F6A-   20 26 20    JSR   $2026
+8F6D-   53          ???
+8F6E-   50 49       BVC   $8FB9
+8F70-   4B          ???
+8F71-   45 53       EOR   $53
+8F73-   41 58       EOR   ($58,X)
+8F75-   45 4D       EOR   $4D
+8F77-   41 43       EOR   ($43,X)
+8F79-   45 44       EOR   $44
+8F7B-   41 47       EOR   ($47,X)
+8F7D-   47          ???
+8F7E-   45 52       EOR   $52
+8F80-   48          PHA
+8F81-   41 4E       EOR   ($4E,X)
+8F83-   44          ???
+8F84-   53          ???
+8F85-   4C 4F 53    JMP   $534F
+8F88-   54          ???
+8F89-   20 46 52    JSR   $5246
+8F8C-   49 45       EOR   #$45
+8F8E-   4E 44 53    LSR   $5344
+8F91-   54          ???
+8F92-   48          PHA
+8F93-   45 20       EOR   $20
+8F95-   54          ???
+8F96-   55 52       EOR   $52,X
+8F98-   54          ???
+8F99-   4C 45 54    JMP   $5445
+8F9C-   48          PHA
+8F9D-   45 20       EOR   $20
+8F9F-   42          ???
+8FA0-   52 4F       EOR   ($4F)
+8FA2-   54          ???
+8FA3-   48          PHA
+8FA4-   45 52       EOR   $52
+8FA6-   42          ???
+8FA7-   55 4C       EOR   $4C,X
+8FA9-   4C 44 4F    JMP   $4F44
+8FAC-   5A          PHY
+8FAD-   45 52       EOR   $52
+8FAF-   57          ???
+8FB0-   48          PHA
+8FB1-   45 45       EOR   $45
+8FB3-   4C 45 52    JMP   $5245
+8FB6-   4D 41 47    EOR   $4741
+8FB9-   49 43       EOR   #$43
+8FBB-   44          ???
+8FBC-   45 58       EOR   $58
+8FBE-   54          ???
+8FBF-   52 4F       EOR   ($4F)
+8FC1-   4E 47 4F    LSR   $4F47
+8FC4-   52 4C       EOR   ($4C)
+8FC6-   41 42       EOR   ($42,X)
+8FC8-   48          PHA
+8FC9-   4F          ???
+8FCA-   4C 45 20    JMP   $2045
+8FCD-   54          ???
+8FCE-   4F          ???
+8FCF-   20 48 41    JSR   $4148
+8FD2-   44          ???
+8FD3-   45 53       EOR   $53
+8FD5-   54          ???
+8FD6-   48          PHA
+8FD7-   45 20       EOR   $20
+8FD9-   44          ???
+8FDA-   55 4E       EOR   $4E,X
+8FDC-   47          ???
+8FDD-   45 4F       EOR   $4F
+8FDF-   4E 20 4F    LSR   $4F20
+8FE2-   46 20       LSR   $20
+8FE4-   44          ???
+8FE5-   4F          ???
+8FE6-   4F          ???
+8FE7-   4D 44 45    EOR   $4544
+8FEA-   41 44       EOR   ($44,X)
+8FEC-   20 4D 41    JSR   $414D
+8FEF-   4E 53 20    LSR   $2053
+8FF2-   57          ???
+8FF3-   41 4C       EOR   ($4C,X)
+8FF5-   4B          ???
+8FF6-   54          ???
+8FF7-   48          PHA
+8FF8-   45 20       EOR   $20
+8FFA-   53          ???
+8FFB-   4B          ???
+8FFC-   55 4C       EOR   $4C,X
+8FFE-   4C 20 53    JMP   $5320
+9001-   4D 41 53    EOR   $5341
+9004-   48          PHA
+9005-   45 52       EOR   $52
+9007-   54          ???
+9008-   48          PHA
+9009-   45 20       EOR   $20
+900B-   4D 4F 52    EOR   $524F
+900E-   42          ???
+900F-   49 44       EOR   #$44
+9011-   20 41 44    JSR   $4441
+9014-   56 45       LSR   $45,X
+9016-   4E 54 55    LSR   $5554
+9019-   52 45       EOR   ($45)
+901B-   54          ???
+901C-   48          PHA
+901D-   45 20       EOR   $20
+901F-   44          ???
+9020-   45 41       EOR   $41
+9022-   44          ???
+9023-   20 43 41    JSR   $4143
+9026-   54          ???
+9027-   27          ???
+9028-   53          ???
+9029-   20 4C 49    JSR   $494C
+902C-   46 45       LSR   $45
+902E-   46 52       LSR   $52
+9030-   45 45       EOR   $45
+9032-   20 44 45    JSR   $4544
+9035-   41 54       EOR   ($54,X)
+9037-   48          PHA
+9038-   20 48 4F    JSR   $4F48
+903B-   4C 45 53    JMP   $5345
+903E-   50 49       BVC   $9089
+9040-   4E 45 20    LSR   $2045
+9043-   42          ???
+9044-   52 45       EOR   ($45)
+9046-   41 4B       EOR   ($4B,X)
+9048-   45 52       EOR   $52
+904A-   45 41       EOR   $41
+904C-   53          ???
+904D-   54          ???
+904E-   45 52       EOR   $52
+9050-   4E 20 53    LSR   $5320
+9053-   49 47       EOR   #$47
+9055-   4E 20 50    LSR   $5020
+9058-   4F          ???
+9059-   53          ???
+905A-   54          ???
+905B-   54          ???
+905C-   48          PHA
+905D-   45 20       EOR   $20
+905F-   47          ???
+9060-   52 41       EOR   ($41)
+9062-   56 45       LSR   $45,X
+9064-   20 4F 46    JSR   $464F
+9067-   20 54 48    JSR   $4854
+906A-   45 20       EOR   $20
+906C-   4C 4F 53    JMP   $534F
+906F-   54          ???
+9070-   20 53 4F    JSR   $4F53
+9073-   55 4C       EOR   $4C,X
+9075-   54          ???
+9076-   48          PHA
+9077-   45 20       EOR   $20
+9079-   43          ???
+907A-   41 53       EOR   ($53,X)
+907C-   54          ???
+907D-   4C 45 20    JMP   $2045
+9080-   4F          ???
+9081-   46 20       LSR   $20
+9083-   53          ???
+9084-   48          PHA
+9085-   41 4D       EOR   ($4D,X)
+9087-   49 4E       EOR   #$4E
+9089-   4F          ???
+908A-   54          ???
+908B-   48          PHA
+908C-   45 20       EOR   $20
+908E-   57          ???
+908F-   48          PHA
+9090-   49 54       EOR   #$54
+9092-   45 20       EOR   $20
+9094-   44          ???
+9095-   52 41       EOR   ($41)
+9097-   47          ???
+9098-   4F          ???
+9099-   4E 53 20    LSR   $2053
+909C-   43          ???
+909D-   41 53       EOR   ($53,X)
+909F-   54          ???
+90A0-   4C 45 50    JMP   $5045
+90A3-   4F          ???
+90A4-   4F          ???
+90A5-   52 57       EOR   ($57)
+90A7-   45 41       EOR   $41
+90A9-   4C 54 48    JMP   $4854
+90AC-   50 4F       BVC   $90FD
+90AE-   4E 44 45    LSR   $4544
+90B1-   52 49       EOR   ($49)
+90B3-   4D 41 47    EOR   $4741
+90B6-   49 4E       EOR   #$4E
+90B8-   41 54       EOR   ($54,X)
+90BA-   49 4F       EOR   #$4F
+90BC-   4E 47 41    LSR   $4147
+90BF-   55 4E       EOR   $4E,X
+90C1-   54          ???
+90C2-   4C 45 54    JMP   $5445
+90C5-   53          ???
+90C6-   54          ???
+90C7-   4F          ???
+90C8-   55 54       EOR   $54,X
+90CA-   43          ???
+90CB-   4C 45 41    JMP   $4145
+90CE-   52 20       EOR   ($20)
+90D0-   4C 41 47    JMP   $4741
+90D3-   4F          ???
+90D4-   4F          ???
+90D5-   4E 4E 41    LSR   $414E
+90D8-   53          ???
+90D9-   53          ???
+90DA-   41 55       EOR   ($55,X)
+90DC-   54          ???
+90DD-   48          PHA
+90DE-   45 20       EOR   $20
+90E0-   53          ???
+90E1-   4C 4F 57    JMP   $574F
+90E4-   20 44 45    JSR   $4544
+90E7-   41 54       EOR   ($54,X)
+90E9-   48          PHA
+90EA-   54          ???
+90EB-   48          PHA
+90EC-   45 20       EOR   $20
+90EE-   4C 4F 4E    JMP   $4E4F
+90F1-   47          ???
+90F2-   20 44 45    JSR   $4544
+90F5-   41 54       EOR   ($54,X)
+90F7-   48          PHA
+90F8-   54          ???
+90F9-   48          PHA
+90FA-   45 20       EOR   $20
+90FC-   54          ???
+90FD-   52 41       EOR   ($41)
+90FF-   4D 50 20    EOR   $2050
+9102-   4F          ???
+9103-   46 20       LSR   $20
+9105-   44          ???
+9106-   4F          ???
+9107-   4F          ???
+9108-   4D 54 48    EOR   $4854
+910B-   45 20       EOR   $20
+910D-   45 4E       EOR   $4E
+910F-   44          ???
+9110-   2E 2E 2E    ROL   $2E2E
+9113-   2E 54 48    ROL   $4854
+9116-   45 20       EOR   $20
+9118-   47          ???
+9119-   55 49       EOR   $49,X
+911B-   4C 44 20    JMP   $2044
+911E-   4F          ???
+911F-   46 20       LSR   $20
+9121-   44          ???
+9122-   45 41       EOR   $41
+9124-   54          ???
+9125-   48          PHA
+9126-   54          ???
+9127-   48          PHA
+9128-   45 20       EOR   $20
+912A-   56 49       LSR   $49,X
+912C-   50 45       BVC   $9173
+912E-   52 53       EOR   ($53)
+9130-   20 50 49    JSR   $4950
+9133-   54          ???
+9134-   54          ???
+9135-   48          PHA
+9136-   45 20       EOR   $20
+9138-   54          ???
+9139-   52 4F       EOR   ($4F)
+913B-   4C 4C 53    JMP   $534C
+913E-   20 48 4F    JSR   $4F48
+9141-   4C 45 54    JMP   $5445
+9144-   48          PHA
+9145-   45 20       EOR   $20
+9147-   4D 45 54    EOR   $5445
+914A-   41 4C       EOR   ($4C,X)
+914C-   20 54 57    JSR   $5754
+914F-   49 53       EOR   #$53
+9151-   54          ???
+9152-   45 52       EOR   $52
+9154-   54          ???
+9155-   48          PHA
+9156-   45 20       EOR   $20
+9158-   53          ???
+9159-   4F          ???
+915A-   54          ???
+915B-   48          PHA
+915C-   45 52       EOR   $52
+915E-   4E 20 53    LSR   $5320
+9161-   49 47       EOR   #$47
+9163-   4E 20 50    LSR   $5020
+9166-   4F          ???
+9167-   53          ???
+9168-   54          ???
+9169-   54          ???
+916A-   48          PHA
+916B-   45 20       EOR   $20
+916D-   53          ???
+916E-   49 47       EOR   #$47
+9170-   4E 20 50    LSR   $5020
+9173-   4F          ???
+9174-   53          ???
+9175-   54          ???
+9176-   54          ???
+9177-   48          PHA
+9178-   45 20       EOR   $20
+917A-   42          ???
+917B-   4C 41 43    JMP   $4341
+917E-   4B          ???
+917F-   20 44 52    JSR   $5244
+9182-   41 47       EOR   ($47,X)
+9184-   4F          ???
+9185-   4E 53 20    LSR   $2053
+9188-   43          ???
+9189-   41 53       EOR   ($53,X)
+918B-   54          ???
+918C-   4C 45 54    JMP   $5445
+918F-   48          PHA
+9190-   45 20       EOR   $20
+9192-   43          ???
+9193-   41 53       EOR   ($53,X)
+9195-   54          ???
+9196-   4C 45 20    JMP   $2045
+9199-   4F          ???
+919A-   46 20       LSR   $20
+919C-   4F          ???
+919D-   4C 59 4D    JMP   $4D59
+91A0-   50 55       BVC   $91F7
+91A2-   53          ???
+91A3-   54          ???
+91A4-   48          PHA
+91A5-   45 20       EOR   $20
+91A7-   53          ???
+91A8-   4E 41 4B    LSR   $4B41
+91AB-   45 57       EOR   $57
+91AD-   4F          ???
+91AE-   4C 46 47    JMP   $4746
+91B1-   45 52       EOR   $52
+91B3-   52 59       EOR   ($59)
+91B5-   4A          LSR
+91B6-   4F          ???
+91B7-   48          PHA
+91B8-   4E 4F 57    LSR   $574F
+91BB-   45 4E       EOR   $4E
+91BD-   48          PHA
+91BE-   45 4C       EOR   $4C
+91C0-   45 4E       EOR   $4E
+91C2-   4C 49 4E    JMP   $4E49
+91C5-   44          ???
+91C6-   41 41       EOR   ($41,X)
+91C8-   52 4E       EOR   ($4E)
+91CA-   4F          ???
+91CB-   4C 44 54    JMP   $5444
+91CE-   48          PHA
+91CF-   45 20       EOR   $20
+91D1-   44          ???
+91D2-   45 41       EOR   $41
+91D4-   44          ???
+91D5-   20 57 41    JSR   $4157
+91D8-   52 52       EOR   ($52)
+91DA-   49 4F       EOR   #$4F
+91DC-   52 27       EOR   ($27)
+91DE-   53          ???
+91DF-   20 46 49    JSR   $4946
+91E2-   47          ???
+91E3-   48          PHA
+91E4-   54          ???
+91E5-   57          ???
+91E6-   48          PHA
+91E7-   45 52       EOR   $52
+91E9-   45 20       EOR   $20
+91EB-   48          PHA
+91EC-   45 52       EOR   $52
+91EE-   43          ???
+91EF-   55 4C       EOR   $4C,X
+91F1-   45 53       EOR   $53
+91F3-   20 44 49    JSR   $4944
+91F6-   45 44       EOR   $44
+91F8-   54          ???
+91F9-   48          PHA
+91FA-   45 20       EOR   $20
+91FC-   47          ???
+91FD-   4F          ???
+91FE-   52 47       EOR   ($47)
+9200-   4F          ???
+9201-   4E 53 20    LSR   $2053
+9204-   48          PHA
+9205-   4F          ???
+9206-   4C 45 54    JMP   $5445
+9209-   48          PHA
+920A-   45 20       EOR   $20
+920C-   4C 41 42    JMP   $4241
+920F-   59 52 49    EOR   $4952,Y
+9212-   4E 54 48    LSR   $4854
+9215-   41 44       EOR   ($44,X)
+9217-   56 41       LSR   $41,X
+9219-   52 49       EOR   ($49)
+921B-   27          ???
+921C-   53          ???
+921D-   20 48 4F    JSR   $4F48
+9220-   4C 45 54    JMP   $5445
+9223-   48          PHA
+9224-   45 20       EOR   $20
+9226-   48          PHA
+9227-   4F          ???
+9228-   52 52       EOR   ($52)
+922A-   4F          ???
+922B-   52 20       EOR   ($20)
+922D-   4F          ???
+922E-   46 20       LSR   $20
+9230-   54          ???
+9231-   48          PHA
+9232-   45 20       EOR   $20
+9234-   48          PHA
+9235-   41 52       EOR   ($52,X)
+9237-   50 49       BVC   $9282
+9239-   45 53       EOR   $53
+923B-   54          ???
+923C-   48          PHA
+923D-   45 20       EOR   $20
+923F-   53          ???
+9240-   41 56       EOR   ($56,X)
+9242-   41 47       EOR   ($47,X)
+9244-   45 20       EOR   $20
+9246-   50 4C       BVC   $9294
+9248-   41 43       EOR   ($43,X)
+924A-   45 53       EOR   $53
+924C-   43          ???
+924D-   4F          ???
+924E-   52 50       EOR   ($50)
+9250-   49 41       EOR   #$41
+9252-   4E 20 48    LSR   $4820
+9255-   4F          ???
+9256-   4C 45 54    JMP   $5445
+9259-   48          PHA
+925A-   45 20       EOR   $20
+925C-   50 49       BVC   $92A7
+925E-   4C 4C 41    JMP   $414C
+9261-   52 53       EOR   ($53)
+9263-   20 4F 46    JSR   $464F
+9266-   20 54 48    JSR   $4854
+9269-   45 20       EOR   $20
+926B-   41 52       EOR   ($52,X)
+926D-   47          ???
+926E-   4F          ???
+926F-   4E 41 55    LSR   $5541
+9272-   54          ???
+9273-   53          ???
+9274-   54          ???
+9275-   48          PHA
+9276-   45 20       EOR   $20
+9278-   50 49       BVC   $92C3
+927A-   4C 4C 41    JMP   $414C
+927D-   52 20       EOR   ($20)
+927F-   4F          ???
+9280-   46 20       LSR   $20
+9282-   4F          ???
+9283-   5A          PHY
+9284-   59 4D 41    EOR   $414D,Y
+9287-   4E 44 49    LSR   $4944
+928A-   41 53       EOR   ($53,X)
+928C-   54          ???
+928D-   48          PHA
+928E-   45 20       EOR   $20
+9290-   43          ???
+9291-   41 53       EOR   ($53,X)
+9293-   54          ???
+9294-   4C 45 20    JMP   $2045
+9297-   52 4F       EOR   ($4F)
+9299-   4E 44 4F    LSR   $4F44
+929C-   52 4C       EOR   ($4C)
+929E-   49 4E       EOR   #$4E
+92A0-   54          ???
+92A1-   48          PHA
+92A2-   45 20       EOR   $20
+92A4-   43          ???
+92A5-   41 53       EOR   ($53,X)
+92A7-   54          ???
+92A8-   4C 45 20    JMP   $2045
+92AB-   42          ???
+92AC-   41 52       EOR   ($52,X)
+92AE-   41 54       EOR   ($54,X)
+92B0-   41 52       EOR   ($52,X)
+92B2-   49 41       EOR   #$41
+92B4-   47          ???
+92B5-   52 45       EOR   ($45)
+92B7-   59 54 55    EOR   $5554,Y
+92BA-   4E 45 59    LSR   $5945
+92BD-   45 57       EOR   $57
+92BF-   4D 4F 4E    EOR   $4E4F
+92C2-   54          ???
+92C3-   4F          ???
+92C4-   52 50       EOR   ($50)
+92C6-   41 57       EOR   ($57,X)
+92C8-   53          ???
+92C9-   46 41       LSR   $41
+92CB-   57          ???
+92CC-   4E 4D 4F    LSR   $4F4D
+92CF-   4F          ???
+92D0-   4E 42 52    LSR   $5242
+92D3-   49 54       EOR   #$54
+92D5-   41 49       EOR   ($49,X)
+92D7-   4E 44 45    LSR   $4544
+92DA-   41 54       EOR   ($54,X)
+92DC-   48          PHA
+92DD-   53          ???
+92DE-   20 41 57    JSR   $5741
+92E1-   41 4B       EOR   ($4B,X)
+92E3-   45 4E       EOR   $4E
+92E5-   49 4E       EOR   #$4E
+92E7-   47          ???
+92E8-   54          ???
+92E9-   48          PHA
+92EA-   45 20       EOR   $20
+92EC-   44          ???
+92ED-   55 4E       EOR   $4E,X
+92EF-   47          ???
+92F0-   45 4F       EOR   $4F
+92F2-   4E 20 4F    LSR   $4F20
+92F5-   46 20       LSR   $20
+92F7-   4D 4F 4E    EOR   $4E4F
+92FA-   54          ???
+92FB-   4F          ???
+92FC-   52 54       EOR   ($54)
+92FE-   48          PHA
+92FF-   45 20       EOR   $20
+9301-   44          ???
+9302-   55 4E       EOR   $4E,X
+9304-   47          ???
+9305-   45 4F       EOR   $4F
+9307-   4E 20 4F    LSR   $4F20
+930A-   46 20       LSR   $20
+930C-   44          ???
+930D-   4F          ???
+930E-   55 42       EOR   $42,X
+9310-   54          ???
+9311-   54          ???
+9312-   48          PHA
+9313-   45 20       EOR   $20
+9315-   55 4E       EOR   $4E,X
+9317-   48          PHA
+9318-   4F          ???
+9319-   4C 59 20    JMP   $2059
+931C-   48          PHA
+931D-   4F          ???
+931E-   4C 45 4D    JMP   $4D45
+9321-   4F          ???
+9322-   4E 44 41    LSR   $4144
+9325-   49 4E       EOR   #$4E
+9327-   53          ???
+9328-   20 47 41    JSR   $4147
+932B-   54          ???
+932C-   45 20       EOR   $20
+932E-   54          ???
+932F-   4F          ???
+9330-   20 48 45    JSR   $4548
+9333-   4C 4C 54    JMP   $544C
+9336-   48          PHA
+9337-   45 20       EOR   $20
+9339-   4D 49 4E    EOR   $4E49
+933C-   45 53       EOR   $53
+933E-   20 4F 46    JSR   $464F
+9341-   20 4D 54    JSR   $544D
+9344-   2E 20 44    ROL   $4420
+9347-   52 41       EOR   ($41)
+9349-   53          ???
+934A-   48          PHA
+934B-   54          ???
+934C-   48          PHA
+934D-   45 20       EOR   $20
+934F-   4C 4F 53    JMP   $534F
+9352-   54          ???
+9353-   20 43 41    JSR   $4143
+9356-   56 45       LSR   $45,X
+9358-   52 4E       EOR   ($4E)
+935A-   53          ???
+935B-   54          ???
+935C-   48          PHA
+935D-   45 20       EOR   $20
+935F-   44          ???
+9360-   55 4E       EOR   $4E,X
+9362-   47          ???
+9363-   45 4F       EOR   $4F
+9365-   4E 20 4F    LSR   $4F20
+9368-   46 20       LSR   $20
+936A-   50 45       BVC   $93B1
+936C-   52 49       EOR   ($49)
+936E-   4E 49 41    LSR   $4149
+9371-   54          ???
+9372-   48          PHA
+9373-   45 20       EOR   $20
+9375-   50 49       BVC   $93C0
+9377-   4C 4C 41    JMP   $414C
+937A-   52 53       EOR   ($53)
+937C-   20 4F 46    JSR   $464F
+937F-   20 50 52    JSR   $5250
+9382-   4F          ???
+9383-   54          ???
+9384-   45 43       EOR   $43
+9386-   54          ???
+9387-   49 4F       EOR   #$4F
+9389-   4E 54 48    LSR   $4854
+938C-   45 20       EOR   $20
+938E-   54          ???
+938F-   4F          ???
+9390-   57          ???
+9391-   45 52       EOR   $52
+9393-   20 4F 46    JSR   $464F
+9396-   20 4B 4E    JSR   $4E4B
+9399-   4F          ???
+939A-   57          ???
+939B-   4C 45 44    JMP   $4445
+939E-   47          ???
+939F-   45 54       EOR   $54
+93A1-   48          PHA
+93A2-   45 20       EOR   $20
+93A4-   43          ???
+93A5-   41 53       EOR   ($53,X)
+93A7-   54          ???
+93A8-   4C 45 20    JMP   $2045
+93AB-   4F          ???
+93AC-   46 20       LSR   $20
+93AE-   54          ???
+93AF-   48          PHA
+93B0-   45 20       EOR   $20
+93B2-   4C 4F 53    JMP   $534F
+93B5-   54          ???
+93B6-   20 4B 49    JSR   $494B
+93B9-   4E 47 54    LSR   $5447
+93BC-   48          PHA
+93BD-   45 20       EOR   $20
+93BF-   43          ???
+93C0-   41 53       EOR   ($53,X)
+93C2-   54          ???
+93C3-   4C 45 20    JMP   $2045
+93C6-   4F          ???
+93C7-   46 20       LSR   $20
+93C9-   4C 4F 52    JMP   $524F
+93CC-   44          ???
+93CD-   20 42 52    JSR   $5242
+93D0-   49 54       EOR   #$54
+93D2-   49 53       EOR   #$53
+93D4-   48          PHA
+93D5-   54          ???
+93D6-   48          PHA
+93D7-   49 45       EOR   #$45
+93D9-   46 57       LSR   $57
+93DB-   49 5A       EOR   #$5A
+93DD-   41 52       EOR   ($52,X)
+93DF-   44          ???
+93E0-   43          ???
+93E1-   4C 45 52    JMP   $5245
+93E4-   49 43       EOR   #$43
+93E6-   46 49       LSR   $49
+93E8-   47          ???
+93E9-   48          PHA
+93EA-   54          ???
+93EB-   45 52       EOR   $52
+93ED-   50 45       BVC   $9434
+93EF-   41 53       EOR   ($53,X)
+93F1-   41 4E       EOR   ($4E,X)
+93F3-   54          ???
+93F4-   48          PHA
+93F5-   4F          ???
+93F6-   42          ???
+93F7-   42          ???
+93F8-   49 54       EOR   #$54
+93FA-   44          ???
+93FB-   57          ???
+93FC-   41 52       EOR   ($52,X)
+93FE-   46 45       LSR   $45
+9400-   4C 46 48    JMP   $4846
+9403-   55 4D       EOR   $4D,X
+9405-   41 4E       EOR   ($4E,X)
+9407-   4C 49 5A    JMP   $5A49
+940A-   41 52       EOR   ($52,X)
+940C-   44          ???
+940D-   47          ???
+940E-   4F          ???
+940F-   4C 44 2E    JMP   $2E44
+9412-   2E 2E 2E    ROL   $2E2E
+9415-   2E 2E 2E    ROL   $2E2E
+9418-   2E 2E 2E    ROL   $2E2E
+941B-   2E 49 4E    ROL   $4E49
+941E-   54          ???
+941F-   45 4C       EOR   $4C
+9421-   4C 49 47    JMP   $4749
+9424-   45 4E       EOR   $4E
+9426-   43          ???
+9427-   45 2E       EOR   $2E
+9429-   2E 2E 57    ROL   $572E
+942C-   49 53       EOR   #$53
+942E-   44          ???
+942F-   4F          ???
+9430-   4D 2E 2E    EOR   $2E2E
+9433-   2E 2E 2E    ROL   $2E2E
+9436-   2E 2E 2E    ROL   $2E2E
+9439-   2E 43 48    ROL   $4843
+943C-   41 52       EOR   ($52,X)
+943E-   49 53       EOR   #$53
+9440-   4D 41 2E    EOR   $2E41
+9443-   2E 2E 2E    ROL   $2E2E
+9446-   2E 2E 2E    ROL   $2E2E
+9449-   53          ???
+944A-   54          ???
+944B-   41 4D       EOR   ($4D,X)
+944D-   49 4E       EOR   #$4E
+944F-   41 2E       EOR   ($2E,X)
+9451-   2E 2E 2E    ROL   $2E2E
+9454-   2E 2E 2E    ROL   $2E2E
+9457-   2E 41 47    ROL   $4741
+945A-   49 4C       EOR   #$4C
+945C-   49 54       EOR   #$54
+945E-   59 2E 2E    EOR   $2E2E,Y
+9461-   2E 2E 2E    ROL   $2E2E
+9464-   2E 2E 2E    ROL   $2E2E
+9467-   53          ???
+9468-   54          ???
+9469-   52 45       EOR   ($45)
+946B-   4E 47 54    LSR   $5447
+946E-   48          PHA
+946F-   2E 2E 2E    ROL   $2E2E
+9472-   2E 2E 2E    ROL   $2E2E
+9475-   2E 48 49    ROL   $4948
+9478-   54          ???
+9479-   20 50 4F    JSR   $4F50
+947C-   49 4E       EOR   #$4E
+947E-   54          ???
+947F-   53          ???
+9480-   2E 2E 2E    ROL   $2E2E
+9483-   2E 2E 42    ROL   $422E
+9486-   41 4C       EOR   ($4C,X)
+9488-   52 4F       EOR   ($4F)
+948A-   4E 44 41    LSR   $4144
+948D-   45 4D       EOR   $4D
+948F-   4F          ???
+9490-   4E 5A 4F    LSR   $4F5A
+9493-   52 4E       EOR   ($4E)
+9495-   4D 49 4E    EOR   $4E49
+9498-   44          ???
+9499-   20 57 48    JSR   $4857
+949C-   49 50       EOR   #$50
+949E-   50 45       BVC   $94E5
+94A0-   52 57       EOR   ($57)
+94A2-   52 41       EOR   ($41)
+94A4-   49 54       EOR   #$54
+94A6-   48          PHA
+94A7-   4C 49 43    JMP   $4349
+94AA-   48          PHA
+94AB-   45 49       EOR   $49
+94AD-   4E 56 49    LSR   $4956
+94B0-   53          ???
+94B1-   49 42       EOR   #$42
+94B3-   4C 45 20    JMP   $2045
+94B6-   53          ???
+94B7-   45 45       EOR   $45
+94B9-   4B          ???
+94BA-   45 52       EOR   $52
+94BC-   57          ???
+94BD-   41 4E       EOR   ($4E,X)
+94BF-   44          ???
+94C0-   45 52       EOR   $52
+94C2-   49 4E       EOR   #$4E
+94C4-   47          ???
+94C5-   20 45 59    JSR   $5945
+94C8-   45 53       EOR   $53
+94CA-   47          ???
+94CB-   52 45       EOR   ($45)
+94CD-   4D 4C 49    EOR   $494C
+94D0-   4E 54 41    LSR   $4154
+94D3-   4E 47 4C    LSR   $4C47
+94D6-   45 52       EOR   $52
+94D8-   43          ???
+94D9-   41 52       EOR   ($52,X)
+94DB-   52 49       EOR   ($49)
+94DD-   4F          ???
+94DE-   4E 20 43    LSR   $4320
+94E1-   52 45       EOR   ($45)
+94E3-   45 50       EOR   $50
+94E5-   45 52       EOR   $52
+94E7-   4D 49 4E    EOR   $4E49
+94EA-   4F          ???
+94EB-   54          ???
+94EC-   41 55       EOR   ($55,X)
+94EE-   52 47       EOR   ($47)
+94F0-   45 4C       EOR   $4C
+94F2-   41 54       EOR   ($54,X)
+94F4-   49 4E       EOR   #$4E
+94F6-   4F          ???
+94F7-   55 53       EOR   $53,X
+94F9-   20 43 55    JSR   $5543
+94FC-   42          ???
+94FD-   45 4D       EOR   $4D
+94FF-   49 4D       EOR   #$4D
+9501-   4D 49 43    EOR   $4349
+9504-   45 54       EOR   $54
+9506-   54          ???
+9507-   49 4E       EOR   #$4E
+9509-   4C 49 5A    JMP   $5A49
+950C-   41 52       EOR   ($52,X)
+950E-   44          ???
+950F-   20 4D 41    JSR   $414D
+9512-   4E 43 59    LSR   $5943
+9515-   43          ???
+9516-   4C 4F 50    JMP   $504F
+9519-   53          ???
+951A-   4F          ???
+951B-   52 43       EOR   ($43)
+951D-   56 49       LSR   $49,X
+951F-   50 45       BVC   $9566
+9521-   52 47       EOR   ($47)
+9523-   49 41       EOR   #$41
+9525-   4E 54 20    LSR   $2054
+9528-   53          ???
+9529-   50 49       BVC   $9574
+952B-   44          ???
+952C-   45 52       EOR   $52
+952E-   42          ???
+952F-   41 54       EOR   ($54,X)
+9531-   47          ???
+9532-   49 41       EOR   #$41
+9534-   4E 54 20    LSR   $2054
+9537-   52 41       EOR   ($41)
+9539-   54          ???
+953A-   54          ???
+953B-   48          PHA
+953C-   49 45       EOR   #$45
+953E-   46 53       LSR   $53
+9540-   4B          ???
+9541-   45 4C       EOR   $4C
+9543-   45 54       EOR   $54
+9545-   4F          ???
+9546-   4E 52 41    LSR   $4152
+9549-   4E 47 45    LSR   $4547
+954C-   52 44       EOR   ($44)
+954E-   52 41       EOR   ($41)
+9550-   47          ???
+9551-   4F          ???
+9552-   4E 52 4F    LSR   $4F52
+9555-   43          ???
+9556-   4E 45 43    LSR   $4345
+9559-   52 4F       EOR   ($4F)
+955B-   4D 41 4E    EOR   $4E41
+955E-   43          ???
+955F-   45 52       EOR   $52
+9561-   4B          ???
+9562-   4E 49 47    LSR   $4749
+9565-   48          PHA
+9566-   54          ???
+9567-   4F          ???
+9568-   52 43       EOR   ($43)
+956A-   54          ???
+956B-   48          PHA
+956C-   49 45       EOR   #$45
+956E-   46 45       LSR   $45
+9570-   56 49       LSR   $49,X
+9572-   4C 20 54    JMP   $5420
+9575-   52 45       EOR   ($45)
+9577-   4E 54 44    LSR   $4454
+957A-   41 52       EOR   ($52,X)
+957C-   4B          ???
+957D-   20 4B 4E    JSR   $4E4B
+9580-   49 47       EOR   #$47
+9582-   48          PHA
+9583-   54          ???
+9584-   48          PHA
+9585-   49 44       EOR   #$44
+9587-   44          ???
+9588-   45 4E       EOR   $4E
+958A-   20 41 52    JSR   $5241
+958D-   43          ???
+958E-   48          PHA
+958F-   45 52       EOR   $52
+9591-   53          ???
+9592-   42          ???
+9593-   45 41       EOR   $41
+9595-   52 50       EOR   ($50)
+9597-   59 54 48    EOR   $4854,Y
+959A-   4F          ???
+959B-   4E 47 49    LSR   $4947
+959E-   41 4E       EOR   ($4E,X)
+95A0-   54          ???
+95A1-   20 4F 43    JSR   $434F
+95A4-   54          ???
+95A5-   4F          ???
+95A6-   50 55       BVC   $95FD
+95A8-   53          ???
+95A9-   44          ???
+95AA-   52 41       EOR   ($41)
+95AC-   47          ???
+95AD-   4F          ???
+95AE-   4E 20 54    LSR   $5420
+95B1-   55 52       EOR   $52,X
+95B3-   54          ???
+95B4-   4C 45 4B    JMP   $4B45
+95B7-   49 4C       EOR   #$4C
+95B9-   4C 45 52    JMP   $5245
+95BC-   20 57 48    JSR   $4857
+95BF-   41 4C       EOR   ($4C,X)
+95C1-   45 47       EOR   $47
+95C3-   52 45       EOR   ($45)
+95C5-   41 54       EOR   ($54,X)
+95C7-   20 57 48    JSR   $4857
+95CA-   49 54       EOR   #$54
+95CC-   45 20       EOR   $20
+95CE-   53          ???
+95CF-   48          PHA
+95D0-   41 52       EOR   ($52,X)
+95D2-   4B          ???
+95D3-   57          ???
+95D4-   45 4E       EOR   $4E
+95D6-   43          ???
+95D7-   48          PHA
+95D8-   4D 45 52    EOR   $5245
+95DB-   43          ???
+95DC-   48          PHA
+95DD-   41 4E       EOR   ($4E,X)
+95DF-   54          ???
+95E0-   54          ???
+95E1-   48          PHA
+95E2-   49 45       EOR   #$45
+95E4-   46 42       LSR   $42
+95E6-   41 52       EOR   ($52,X)
+95E8-   44          ???
+95E9-   47          ???
+95EA-   55 41       EOR   $41,X
+95EC-   52 44       EOR   ($44)
+95EE-   4B          ???
+95EF-   49 4E       EOR   #$4E
+95F1-   47          ???
+95F2-   48          PHA
+95F3-   4F          ???
+95F4-   52 53       EOR   ($53)
+95F6-   45 54       EOR   $54
+95F8-   59 50 45    EOR   $4550,Y
+95FB-   52 41       EOR   ($41)
+95FD-   43          ???
+95FE-   45 04       EOR   $04
+9600-   41 00       EOR   ($00,X)

@@ -1,0 +1,1480 @@
+6C58-   00          BRK
+6C59-   15 6D       ORA   $6D,X
+6C5B-   10 27       BPL   $6C84
+6C5D-   93          ???
+6C5E-   43          ???
+6C5F-   C9 2E       CMP   #$2E
+6C61-   32 35       AND   ($35)
+6C63-   CA          DEX
+6C64-   4C 2C 42    JMP   $422C
+6C67-   C9 2E       CMP   #$2E
+6C69-   30 33       BMI   $6C9E
+6C6B-   CA          DEX
+6C6C-   48          PHA
+6C6D-   C1 43       CMP   ($43,X)
+6C6F-   C8          INY
+6C70-   2E 32 35    ROL   $3532
+6C73-   CA          DEX
+6C74-   52 2C       EOR   ($2C)
+6C76-   42          ???
+6C77-   C9 2E       CMP   #$2E
+6C79-   30 33       BMI   $6CAE
+6C7B-   CA          DEX
+6C7C-   48          PHA
+6C7D-   C1 43       CMP   ($43,X)
+6C7F-   C8          INY
+6C80-   2E 31 CA    ROL   $CA31
+6C83-   52 2C       EOR   ($2C)
+6C85-   42          ???
+6C86-   C9 2E       CMP   #$2E
+6C88-   32 36       AND   ($36)
+6C8A-   CA          DEX
+6C8B-   48          PHA
+6C8C-   C1 43       CMP   ($43,X)
+6C8E-   C8          INY
+6C8F-   2E 31 CA    ROL   $CA31
+6C92-   52 2C       EOR   ($2C)
+6C94-   42          ???
+6C95-   C9 2E       CMP   #$2E
+6C97-   33          ???
+6C98-   CA          DEX
+6C99-   48          PHA
+6C9A-   C1 43       CMP   ($43,X)
+6C9C-   C8          INY
+6C9D-   2E 31 35    ROL   $3531
+6CA0-   CA          DEX
+6CA1-   52 2C       EOR   ($2C)
+6CA3-   42          ???
+6CA4-   C9 2E       CMP   #$2E
+6CA6-   33          ???
+6CA7-   36 CA       ROL   $CA,X
+6CA9-   48          PHA
+6CAA-   C1 43       CMP   ($43,X)
+6CAC-   C8          INY
+6CAD-   2E 33 35    ROL   $3533
+6CB0-   CA          DEX
+6CB1-   52 2C       EOR   ($2C)
+6CB3-   42          ???
+6CB4-   C9 2E       CMP   #$2E
+6CB6-   33          ???
+6CB7-   CA          DEX
+6CB8-   48          PHA
+6CB9-   C1 43       CMP   ($43,X)
+6CBB-   C8          INY
+6CBC-   2E 33 35    ROL   $3533
+6CBF-   CA          DEX
+6CC0-   52 2C       EOR   ($2C)
+6CC2-   42          ???
+6CC3-   C9 2E       CMP   #$2E
+6CC5-   34 CA       BIT   $CA,X
+6CC7-   48          PHA
+6CC8-   C1 43       CMP   ($43,X)
+6CCA-   C8          INY
+6CCB-   2E 31 35    ROL   $3531
+6CCE-   CA          DEX
+6CCF-   52 2C       EOR   ($2C)
+6CD1-   42          ???
+6CD2-   C9 2E       CMP   #$2E
+6CD4-   34 33       BIT   $33,X
+6CD6-   CA          DEX
+6CD7-   48          PHA
+6CD8-   C1 43       CMP   ($43,X)
+6CDA-   C8          INY
+6CDB-   2E 30 35    ROL   $3530
+6CDE-   CA          DEX
+6CDF-   52 2C       EOR   ($2C)
+6CE1-   42          ???
+6CE2-   C9 2E       CMP   #$2E
+6CE4-   35 CA       AND   $CA,X
+6CE6-   48          PHA
+6CE7-   C1 43       CMP   ($43,X)
+6CE9-   C8          INY
+6CEA-   2E 31 CA    ROL   $CA31
+6CED-   52 2C       EOR   ($2C)
+6CEF-   42          ???
+6CF0-   C9 2E       CMP   #$2E
+6CF2-   35 36       AND   $36,X
+6CF4-   CA          DEX
+6CF5-   48          PHA
+6CF6-   C1 43       CMP   ($43,X)
+6CF8-   C8          INY
+6CF9-   2E 31 CA    ROL   $CA31
+6CFC-   52 2C       EOR   ($2C)
+6CFE-   42          ???
+6CFF-   C9 2E       CMP   #$2E
+6D01-   36 CA       ROL   $CA,X
+6D03-   48          PHA
+6D04-   C1 43       CMP   ($43,X)
+6D06-   C8          INY
+6D07-   2E 30 35    ROL   $3530
+6D0A-   CA          DEX
+6D0B-   52 2C       EOR   ($2C)
+6D0D-   42          ???
+6D0E-   C9 2E       CMP   #$2E
+6D10-   36 33       ROL   $33,X
+6D12-   CA          DEX
+6D13-   48          PHA
+6D14-   00          BRK
+6D15-   C2          ???
+6D16-   6D 1A 27    ADC   $271A
+6D19-   93          ???
+6D1A-   C1 43       CMP   ($43,X)
+6D1C-   C9 2E       CMP   #$2E
+6D1E-   30 35       BMI   $6D55
+6D20-   CA          DEX
+6D21-   4C 2C 42    JMP   $422C
+6D24-   C9 2E       CMP   #$2E
+6D26-   36 33       ROL   $33,X
+6D28-   CA          DEX
+6D29-   48          PHA
+6D2A-   C1 43       CMP   ($43,X)
+6D2C-   C9 2E       CMP   #$2E
+6D2E-   31 CA       AND   ($CA),Y
+6D30-   4C 2C 42    JMP   $422C
+6D33-   C9 2E       CMP   #$2E
+6D35-   36 CA       ROL   $CA,X
+6D37-   48          PHA
+6D38-   C1 43       CMP   ($43,X)
+6D3A-   C9 2E       CMP   #$2E
+6D3C-   31 CA       AND   ($CA),Y
+6D3E-   4C 2C 42    JMP   $422C
+6D41-   C9 2E       CMP   #$2E
+6D43-   35 36       AND   $36,X
+6D45-   CA          DEX
+6D46-   48          PHA
+6D47-   C1 43       CMP   ($43,X)
+6D49-   C9 2E       CMP   #$2E
+6D4B-   30 35       BMI   $6D82
+6D4D-   CA          DEX
+6D4E-   4C 2C 42    JMP   $422C
+6D51-   C9 2E       CMP   #$2E
+6D53-   35 CA       AND   $CA,X
+6D55-   48          PHA
+6D56-   C1 43       CMP   ($43,X)
+6D58-   C9 2E       CMP   #$2E
+6D5A-   31 35       AND   ($35),Y
+6D5C-   CA          DEX
+6D5D-   4C 2C 42    JMP   $422C
+6D60-   C9 2E       CMP   #$2E
+6D62-   34 33       BIT   $33,X
+6D64-   CA          DEX
+6D65-   48          PHA
+6D66-   C1 43       CMP   ($43,X)
+6D68-   C9 2E       CMP   #$2E
+6D6A-   33          ???
+6D6B-   35 CA       AND   $CA,X
+6D6D-   4C 2C 42    JMP   $422C
+6D70-   C9 2E       CMP   #$2E
+6D72-   34 CA       BIT   $CA,X
+6D74-   48          PHA
+6D75-   C1 43       CMP   ($43,X)
+6D77-   C9 2E       CMP   #$2E
+6D79-   33          ???
+6D7A-   35 CA       AND   $CA,X
+6D7C-   4C 2C 42    JMP   $422C
+6D7F-   C9 2E       CMP   #$2E
+6D81-   33          ???
+6D82-   CA          DEX
+6D83-   48          PHA
+6D84-   C1 43       CMP   ($43,X)
+6D86-   C9 2E       CMP   #$2E
+6D88-   31 35       AND   ($35),Y
+6D8A-   CA          DEX
+6D8B-   4C 2C 42    JMP   $422C
+6D8E-   C9 2E       CMP   #$2E
+6D90-   33          ???
+6D91-   36 CA       ROL   $CA,X
+6D93-   48          PHA
+6D94-   C1 43       CMP   ($43,X)
+6D96-   C9 2E       CMP   #$2E
+6D98-   31 CA       AND   ($CA),Y
+6D9A-   4C 2C 42    JMP   $422C
+6D9D-   C9 2E       CMP   #$2E
+6D9F-   33          ???
+6DA0-   CA          DEX
+6DA1-   48          PHA
+6DA2-   C1 43       CMP   ($43,X)
+6DA4-   C9 2E       CMP   #$2E
+6DA6-   31 CA       AND   ($CA),Y
+6DA8-   4C 2C 42    JMP   $422C
+6DAB-   C9 2E       CMP   #$2E
+6DAD-   32 36       AND   ($36)
+6DAF-   CA          DEX
+6DB0-   48          PHA
+6DB1-   C1 43       CMP   ($43,X)
+6DB3-   C9 2E       CMP   #$2E
+6DB5-   32 35       AND   ($35)
+6DB7-   CA          DEX
+6DB8-   4C 2C 42    JMP   $422C
+6DBB-   C9 2E       CMP   #$2E
+6DBD-   30 33       BMI   $6DF2
+6DBF-   CA          DEX
+6DC0-   48          PHA
+6DC1-   00          BRK
+6DC2-   66 6E       ROR   $6E
+6DC4-   24 27       BIT   $27
+6DC6-   93          ???
+6DC7-   43          ???
+6DC8-   C9 2E       CMP   #$2E
+6DCA-   31 35       AND   ($35),Y
+6DCC-   CA          DEX
+6DCD-   4C 2C 42    JMP   $422C
+6DD0-   C9 2E       CMP   #$2E
+6DD2-   30 33       BMI   $6E07
+6DD4-   CA          DEX
+6DD5-   48          PHA
+6DD6-   C1 43       CMP   ($43,X)
+6DD8-   C9 2E       CMP   #$2E
+6DDA-   32 CA       AND   ($CA)
+6DDC-   4C 2C 42    JMP   $422C
+6DDF-   C1 43       CMP   ($43,X)
+6DE1-   C9 2E       CMP   #$2E
+6DE3-   31 CA       AND   ($CA),Y
+6DE5-   4C 2C 42    JMP   $422C
+6DE8-   C1 43       CMP   ($43,X)
+6DEA-   C9 2E       CMP   #$2E
+6DEC-   31 CA       AND   ($CA),Y
+6DEE-   4C 2C 42    JMP   $422C
+6DF1-   C9 2E       CMP   #$2E
+6DF3-   30 33       BMI   $6E28
+6DF5-   CA          DEX
+6DF6-   48          PHA
+6DF7-   3A          DEC
+6DF8-   93          ???
+6DF9-   43          ???
+6DFA-   C8          INY
+6DFB-   2E 31 35    ROL   $3531
+6DFE-   CA          DEX
+6DFF-   52 2C       EOR   ($2C)
+6E01-   42          ???
+6E02-   C9 2E       CMP   #$2E
+6E04-   30 33       BMI   $6E39
+6E06-   CA          DEX
+6E07-   48          PHA
+6E08-   C1 43       CMP   ($43,X)
+6E0A-   C8          INY
+6E0B-   2E 32 CA    ROL   $CA32
+6E0E-   52 2C       EOR   ($2C)
+6E10-   42          ???
+6E11-   C1 43       CMP   ($43,X)
+6E13-   C8          INY
+6E14-   2E 31 CA    ROL   $CA31
+6E17-   52 2C       EOR   ($2C)
+6E19-   42          ???
+6E1A-   C1 43       CMP   ($43,X)
+6E1C-   C8          INY
+6E1D-   2E 31 CA    ROL   $CA31
+6E20-   52 2C       EOR   ($2C)
+6E22-   42          ???
+6E23-   C9 2E       CMP   #$2E
+6E25-   30 33       BMI   $6E5A
+6E27-   CA          DEX
+6E28-   48          PHA
+6E29-   3A          DEC
+6E2A-   93          ???
+6E2B-   43          ???
+6E2C-   C9 2E       CMP   #$2E
+6E2E-   31 CA       AND   ($CA),Y
+6E30-   4C 2C 42    JMP   $422C
+6E33-   C9 2E       CMP   #$2E
+6E35-   33          ???
+6E36-   CA          DEX
+6E37-   48          PHA
+6E38-   C1 43       CMP   ($43,X)
+6E3A-   C8          INY
+6E3B-   2E 31 CA    ROL   $CA31
+6E3E-   52 2C       EOR   ($2C)
+6E40-   42          ???
+6E41-   C9 2E       CMP   #$2E
+6E43-   33          ???
+6E44-   CA          DEX
+6E45-   48          PHA
+6E46-   3A          DEC
+6E47-   93          ???
+6E48-   43          ???
+6E49-   C9 2E       CMP   #$2E
+6E4B-   31 CA       AND   ($CA),Y
+6E4D-   4C 2C 42    JMP   $422C
+6E50-   C9 2E       CMP   #$2E
+6E52-   32 36       AND   ($36)
+6E54-   CA          DEX
+6E55-   48          PHA
+6E56-   C1 43       CMP   ($43,X)
+6E58-   C8          INY
+6E59-   2E 31 CA    ROL   $CA31
+6E5C-   52 2C       EOR   ($2C)
+6E5E-   42          ???
+6E5F-   C9 2E       CMP   #$2E
+6E61-   32 36       AND   ($36)
+6E63-   CA          DEX
+6E64-   48          PHA
+6E65-   00          BRK
+6E66-   34 6F       BIT   $6F,X
+6E68-   4C 27 93    JMP   $9327
+6E6B-   43          ???
+6E6C-   C9 2E       CMP   #$2E
+6E6E-   31 CA       AND   ($CA),Y
+6E70-   4C 2C 42    JMP   $422C
+6E73-   C9 2E       CMP   #$2E
+6E75-   34 36       BIT   $36,X
+6E77-   CA          DEX
+6E78-   48          PHA
+6E79-   C1 43       CMP   ($43,X)
+6E7B-   C9 2E       CMP   #$2E
+6E7D-   30 35       BMI   $6EB4
+6E7F-   CA          DEX
+6E80-   4C 2C 42    JMP   $422C
+6E83-   C9 2E       CMP   #$2E
+6E85-   34 33       BIT   $33,X
+6E87-   CA          DEX
+6E88-   48          PHA
+6E89-   C1 43       CMP   ($43,X)
+6E8B-   C8          INY
+6E8C-   2E 30 35    ROL   $3530
+6E8F-   CA          DEX
+6E90-   52 2C       EOR   ($2C)
+6E92-   42          ???
+6E93-   C9 2E       CMP   #$2E
+6E95-   34 33       BIT   $33,X
+6E97-   CA          DEX
+6E98-   48          PHA
+6E99-   C1 43       CMP   ($43,X)
+6E9B-   C8          INY
+6E9C-   2E 31 CA    ROL   $CA31
+6E9F-   52 2C       EOR   ($2C)
+6EA1-   42          ???
+6EA2-   C9 2E       CMP   #$2E
+6EA4-   34 36       BIT   $36,X
+6EA6-   CA          DEX
+6EA7-   48          PHA
+6EA8-   3A          DEC
+6EA9-   93          ???
+6EAA-   43          ???
+6EAB-   2C 42 C9    BIT   $C942
+6EAE-   2E 33 36    ROL   $3633
+6EB1-   CA          DEX
+6EB2-   48          PHA
+6EB3-   C1 43       CMP   ($43,X)
+6EB5-   2C 42 C9    BIT   $C942
+6EB8-   2E 34 33    ROL   $3334
+6EBB-   CA          DEX
+6EBC-   48          PHA
+6EBD-   3A          DEC
+6EBE-   93          ???
+6EBF-   43          ???
+6EC0-   C9 2E       CMP   #$2E
+6EC2-   30 34       BMI   $6EF8
+6EC4-   CA          DEX
+6EC5-   4C 2C 42    JMP   $422C
+6EC8-   C9 2E       CMP   #$2E
+6ECA-   35 33       AND   $33,X
+6ECC-   CA          DEX
+6ECD-   48          PHA
+6ECE-   C1 43       CMP   ($43,X)
+6ED0-   C8          INY
+6ED1-   2E 30 34    ROL   $3430
+6ED4-   CA          DEX
+6ED5-   52 2C       EOR   ($2C)
+6ED7-   42          ???
+6ED8-   C9 2E       CMP   #$2E
+6EDA-   35 33       AND   $33,X
+6EDC-   CA          DEX
+6EDD-   48          PHA
+6EDE-   3A          DEC
+6EDF-   93          ???
+6EE0-   43          ???
+6EE1-   2C 42 C9    BIT   $C942
+6EE4-   2E 35 36    ROL   $3635
+6EE7-   CA          DEX
+6EE8-   48          PHA
+6EE9-   C1 43       CMP   ($43,X)
+6EEB-   C8          INY
+6EEC-   2E 30 35    ROL   $3530
+6EEF-   CA          DEX
+6EF0-   52 2C       EOR   ($2C)
+6EF2-   42          ???
+6EF3-   C9 2E       CMP   #$2E
+6EF5-   36 CA       ROL   $CA,X
+6EF7-   48          PHA
+6EF8-   C1 43       CMP   ($43,X)
+6EFA-   C8          INY
+6EFB-   2E 30 35    ROL   $3530
+6EFE-   CA          DEX
+6EFF-   52 2C       EOR   ($2C)
+6F01-   42          ???
+6F02-   C9 2E       CMP   #$2E
+6F04-   35 36       AND   $36,X
+6F06-   CA          DEX
+6F07-   48          PHA
+6F08-   C1 43       CMP   ($43,X)
+6F0A-   C9 2E       CMP   #$2E
+6F0C-   30 35       BMI   $6F43
+6F0E-   CA          DEX
+6F0F-   4C 2C 42    JMP   $422C
+6F12-   C9 2E       CMP   #$2E
+6F14-   35 36       AND   $36,X
+6F16-   CA          DEX
+6F17-   48          PHA
+6F18-   C1 43       CMP   ($43,X)
+6F1A-   C9 2E       CMP   #$2E
+6F1C-   30 35       BMI   $6F53
+6F1E-   CA          DEX
+6F1F-   4C 2C 42    JMP   $422C
+6F22-   C9 2E       CMP   #$2E
+6F24-   36 CA       ROL   $CA,X
+6F26-   48          PHA
+6F27-   C1 43       CMP   ($43,X)
+6F29-   2C 42 C9    BIT   $C942
+6F2C-   2E 35 36    ROL   $3635
+6F2F-   CA          DEX
+6F30-   48          PHA
+6F31-   3A          DEC
+6F32-   B1 00       LDA   ($00),Y
+6F34-   EC 6F F8    CPX   $F86F
+6F37-   2A          ROL
+6F38-   93          ???
+6F39-   43          ???
+6F3A-   C9 2E       CMP   #$2E
+6F3C-   33          ???
+6F3D-   CA          DEX
+6F3E-   4C 2C 42    JMP   $422C
+6F41-   C1 43       CMP   ($43,X)
+6F43-   C9 2E       CMP   #$2E
+6F45-   32 CA       AND   ($CA)
+6F47-   4C 2C 42    JMP   $422C
+6F4A-   C1 43       CMP   ($43,X)
+6F4C-   C9 2E       CMP   #$2E
+6F4E-   32 CA       AND   ($CA)
+6F50-   4C 2C 42    JMP   $422C
+6F53-   C9 2E       CMP   #$2E
+6F55-   31 36       AND   ($36),Y
+6F57-   CA          DEX
+6F58-   48          PHA
+6F59-   C1 43       CMP   ($43,X)
+6F5B-   C9 2E       CMP   #$2E
+6F5D-   31 CA       AND   ($CA),Y
+6F5F-   4C 2C 42    JMP   $422C
+6F62-   C9 2E       CMP   #$2E
+6F64-   32 34       AND   ($34)
+6F66-   CA          DEX
+6F67-   48          PHA
+6F68-   C1 43       CMP   ($43,X)
+6F6A-   C8          INY
+6F6B-   2E 31 CA    ROL   $CA31
+6F6E-   52 2C       EOR   ($2C)
+6F70-   42          ???
+6F71-   C9 2E       CMP   #$2E
+6F73-   32 34       AND   ($34)
+6F75-   CA          DEX
+6F76-   48          PHA
+6F77-   C1 43       CMP   ($43,X)
+6F79-   C8          INY
+6F7A-   2E 32 CA    ROL   $CA32
+6F7D-   52 2C       EOR   ($2C)
+6F7F-   42          ???
+6F80-   C9 2E       CMP   #$2E
+6F82-   31 36       AND   ($36),Y
+6F84-   CA          DEX
+6F85-   48          PHA
+6F86-   C1 43       CMP   ($43,X)
+6F88-   C8          INY
+6F89-   2E 32 CA    ROL   $CA32
+6F8C-   52 2C       EOR   ($2C)
+6F8E-   42          ???
+6F8F-   C1 43       CMP   ($43,X)
+6F91-   C8          INY
+6F92-   2E 33 CA    ROL   $CA33
+6F95-   52 2C       EOR   ($2C)
+6F97-   42          ???
+6F98-   3A          DEC
+6F99-   93          ???
+6F9A-   43          ???
+6F9B-   2C 42 C9    BIT   $C942
+6F9E-   2E 32 CA    ROL   $CA32
+6FA1-   48          PHA
+6FA2-   C1 43       CMP   ($43,X)
+6FA4-   2C 42 C9    BIT   $C942
+6FA7-   2E 36 CA    ROL   $CA36
+6FAA-   48          PHA
+6FAB-   3A          DEC
+6FAC-   93          ???
+6FAD-   43          ???
+6FAE-   C9 2E       CMP   #$2E
+6FB0-   30 33       BMI   $6FE5
+6FB2-   CA          DEX
+6FB3-   4C 2C 42    JMP   $422C
+6FB6-   C9 2E       CMP   #$2E
+6FB8-   33          ???
+6FB9-   32 CA       AND   ($CA)
+6FBB-   48          PHA
+6FBC-   C1 43       CMP   ($43,X)
+6FBE-   C8          INY
+6FBF-   2E 30 33    ROL   $3330
+6FC2-   CA          DEX
+6FC3-   52 2C       EOR   ($2C)
+6FC5-   42          ???
+6FC6-   C9 2E       CMP   #$2E
+6FC8-   33          ???
+6FC9-   32 CA       AND   ($CA)
+6FCB-   48          PHA
+6FCC-   3A          DEC
+6FCD-   93          ???
+6FCE-   43          ???
+6FCF-   C9 2E       CMP   #$2E
+6FD1-   30 36       BMI   $7009
+6FD3-   CA          DEX
+6FD4-   4C 2C 42    JMP   $422C
+6FD7-   C9 2E       CMP   #$2E
+6FD9-   34 CA       BIT   $CA,X
+6FDB-   48          PHA
+6FDC-   C1 43       CMP   ($43,X)
+6FDE-   C8          INY
+6FDF-   2E 30 36    ROL   $3630
+6FE2-   CA          DEX
+6FE3-   52 2C       EOR   ($2C)
+6FE5-   42          ???
+6FE6-   C9 2E       CMP   #$2E
+6FE8-   34 CA       BIT   $CA,X
+6FEA-   48          PHA
+6FEB-   00          BRK
+6FEC-   97          ???
+6FED-   70 0C       BVS   $6FFB
+6FEF-   2B          ???
+6FF0-   93          ???
+6FF1-   43          ???
+6FF2-   C9 2E       CMP   #$2E
+6FF4-   30 39       BMI   $702F
+6FF6-   CA          DEX
+6FF7-   4C 2C 42    JMP   $422C
+6FFA-   C9 2E       CMP   #$2E
+6FFC-   34 38       BIT   $38,X
+6FFE-   CA          DEX
+6FFF-   48          PHA
+7000-   C1 43       CMP   ($43,X)
+7002-   C8          INY
+7003-   2E 30 39    ROL   $3930
+7006-   CA          DEX
+7007-   52 2C       EOR   ($2C)
+7009-   42          ???
+700A-   C9 2E       CMP   #$2E
+700C-   34 38       BIT   $38,X
+700E-   CA          DEX
+700F-   48          PHA
+7010-   3A          DEC
+7011-   93          ???
+7012-   43          ???
+7013-   C9 2E       CMP   #$2E
+7015-   32 CA       AND   ($CA)
+7017-   4C 2C 42    JMP   $422C
+701A-   C9 2E       CMP   #$2E
+701C-   34 CA       BIT   $CA,X
+701E-   48          PHA
+701F-   C1 43       CMP   ($43,X)
+7021-   C9 2E       CMP   #$2E
+7023-   31 CA       AND   ($CA),Y
+7025-   4C 2C 42    JMP   $422C
+7028-   C9 2E       CMP   #$2E
+702A-   35 36       AND   $36,X
+702C-   CA          DEX
+702D-   48          PHA
+702E-   C1 43       CMP   ($43,X)
+7030-   C8          INY
+7031-   2E 31 CA    ROL   $CA31
+7034-   52 2C       EOR   ($2C)
+7036-   42          ???
+7037-   C9 2E       CMP   #$2E
+7039-   35 36       AND   $36,X
+703B-   CA          DEX
+703C-   48          PHA
+703D-   C1 43       CMP   ($43,X)
+703F-   C8          INY
+7040-   2E 32 CA    ROL   $CA32
+7043-   52 2C       EOR   ($2C)
+7045-   42          ???
+7046-   C9 2E       CMP   #$2E
+7048-   34 CA       BIT   $CA,X
+704A-   48          PHA
+704B-   3A          DEC
+704C-   93          ???
+704D-   43          ???
+704E-   C9 2E       CMP   #$2E
+7050-   33          ???
+7051-   CA          DEX
+7052-   4C 2C 42    JMP   $422C
+7055-   C9 2E       CMP   #$2E
+7057-   34 38       BIT   $38,X
+7059-   CA          DEX
+705A-   48          PHA
+705B-   C1 43       CMP   ($43,X)
+705D-   C9 2E       CMP   #$2E
+705F-   33          ???
+7060-   CA          DEX
+7061-   4C 2C 42    JMP   $422C
+7064-   C9 2E       CMP   #$2E
+7066-   34 CA       BIT   $CA,X
+7068-   48          PHA
+7069-   C1 43       CMP   ($43,X)
+706B-   C9 2E       CMP   #$2E
+706D-   34 CA       BIT   $CA,X
+706F-   4C 2C 42    JMP   $422C
+7072-   C9 2E       CMP   #$2E
+7074-   34 38       BIT   $38,X
+7076-   CA          DEX
+7077-   48          PHA
+7078-   C1 43       CMP   ($43,X)
+707A-   C9 2E       CMP   #$2E
+707C-   33          ???
+707D-   CA          DEX
+707E-   4C 2C 42    JMP   $422C
+7081-   C9 2E       CMP   #$2E
+7083-   34 38       BIT   $38,X
+7085-   CA          DEX
+7086-   48          PHA
+7087-   C1 43       CMP   ($43,X)
+7089-   C9 2E       CMP   #$2E
+708B-   31 CA       AND   ($CA),Y
+708D-   4C 2C 42    JMP   $422C
+7090-   C9 2E       CMP   #$2E
+7092-   33          ???
+7093-   32 CA       AND   ($CA)
+7095-   48          PHA
+7096-   00          BRK
+7097-   63          ???
+7098-   71 16       ADC   ($16),Y
+709A-   2B          ???
+709B-   93          ???
+709C-   43          ???
+709D-   C8          INY
+709E-   2E 32 CA    ROL   $CA32
+70A1-   52 2C       EOR   ($2C)
+70A3-   42          ???
+70A4-   C9 2E       CMP   #$2E
+70A6-   33          ???
+70A7-   36 CA       ROL   $CA,X
+70A9-   48          PHA
+70AA-   C1 43       CMP   ($43,X)
+70AC-   C8          INY
+70AD-   2E 32 CA    ROL   $CA32
+70B0-   52 2C       EOR   ($2C)
+70B2-   42          ???
+70B3-   C9 2E       CMP   #$2E
+70B5-   35 32       AND   $32,X
+70B7-   CA          DEX
+70B8-   48          PHA
+70B9-   3A          DEC
+70BA-   93          ???
+70BB-   43          ???
+70BC-   C8          INY
+70BD-   2E 31 35    ROL   $3531
+70C0-   CA          DEX
+70C1-   52 2C       EOR   ($2C)
+70C3-   42          ???
+70C4-   C9 2E       CMP   #$2E
+70C6-   34 CA       BIT   $CA,X
+70C8-   48          PHA
+70C9-   C1 43       CMP   ($43,X)
+70CB-   C8          INY
+70CC-   2E 32 35    ROL   $3532
+70CF-   CA          DEX
+70D0-   52 2C       EOR   ($2C)
+70D2-   42          ???
+70D3-   C9 2E       CMP   #$2E
+70D5-   34 CA       BIT   $CA,X
+70D7-   48          PHA
+70D8-   3A          DEC
+70D9-   93          ???
+70DA-   43          ???
+70DB-   C9 2E       CMP   #$2E
+70DD-   30 35       BMI   $7114
+70DF-   CA          DEX
+70E0-   4C 2C 42    JMP   $422C
+70E3-   C9 2E       CMP   #$2E
+70E5-   36 CA       ROL   $CA,X
+70E7-   48          PHA
+70E8-   C1 43       CMP   ($43,X)
+70EA-   C8          INY
+70EB-   2E 30 35    ROL   $3530
+70EE-   CA          DEX
+70EF-   52 2C       EOR   ($2C)
+70F1-   42          ???
+70F2-   C9 2E       CMP   #$2E
+70F4-   36 CA       ROL   $CA,X
+70F6-   48          PHA
+70F7-   C1 43       CMP   ($43,X)
+70F9-   C8          INY
+70FA-   2E 31 CA    ROL   $CA31
+70FD-   52 2C       EOR   ($2C)
+70FF-   42          ???
+7100-   C9 2E       CMP   #$2E
+7102-   36 38       ROL   $38,X
+7104-   CA          DEX
+7105-   48          PHA
+7106-   C1 43       CMP   ($43,X)
+7108-   C8          INY
+7109-   2E 31 CA    ROL   $CA31
+710C-   52 2C       EOR   ($2C)
+710E-   42          ???
+710F-   C9 2E       CMP   #$2E
+7111-   37          ???
+7112-   32 CA       AND   ($CA)
+7114-   48          PHA
+7115-   C1 43       CMP   ($43,X)
+7117-   C8          INY
+7118-   2E 30 35    ROL   $3530
+711B-   CA          DEX
+711C-   52 2C       EOR   ($2C)
+711E-   42          ???
+711F-   C9 2E       CMP   #$2E
+7121-   37          ???
+7122-   36 CA       ROL   $CA,X
+7124-   48          PHA
+7125-   C1 43       CMP   ($43,X)
+7127-   C9 2E       CMP   #$2E
+7129-   30 35       BMI   $7160
+712B-   CA          DEX
+712C-   4C 2C 42    JMP   $422C
+712F-   C9 2E       CMP   #$2E
+7131-   37          ???
+7132-   36 CA       ROL   $CA,X
+7134-   48          PHA
+7135-   C1 43       CMP   ($43,X)
+7137-   C9 2E       CMP   #$2E
+7139-   31 CA       AND   ($CA),Y
+713B-   4C 2C 42    JMP   $422C
+713E-   C9 2E       CMP   #$2E
+7140-   37          ???
+7141-   32 CA       AND   ($CA)
+7143-   48          PHA
+7144-   C1 43       CMP   ($43,X)
+7146-   C9 2E       CMP   #$2E
+7148-   31 CA       AND   ($CA),Y
+714A-   4C 2C 42    JMP   $422C
+714D-   C9 2E       CMP   #$2E
+714F-   36 38       ROL   $38,X
+7151-   CA          DEX
+7152-   48          PHA
+7153-   C1 43       CMP   ($43,X)
+7155-   C9 2E       CMP   #$2E
+7157-   30 35       BMI   $718E
+7159-   CA          DEX
+715A-   4C 2C 42    JMP   $422C
+715D-   C9 2E       CMP   #$2E
+715F-   36 CA       ROL   $CA,X
+7161-   48          PHA
+7162-   00          BRK
+7163-   C7          ???
+7164-   71 20       ADC   ($20),Y
+7166-   2B          ???
+7167-   93          ???
+7168-   43          ???
+7169-   C9 2E       CMP   #$2E
+716B-   30 35       BMI   $71A2
+716D-   CA          DEX
+716E-   4C 2C 42    JMP   $422C
+7171-   C9 2E       CMP   #$2E
+7173-   37          ???
+7174-   36 CA       ROL   $CA,X
+7176-   48          PHA
+7177-   C1 43       CMP   ($43,X)
+7179-   2C 42 C9    BIT   $C942
+717C-   2E 37 32    ROL   $3237
+717F-   CA          DEX
+7180-   48          PHA
+7181-   3A          DEC
+7182-   93          ???
+7183-   43          ???
+7184-   C9 2E       CMP   #$2E
+7186-   30 35       BMI   $71BD
+7188-   CA          DEX
+7189-   4C 2C 42    JMP   $422C
+718C-   C9 2E       CMP   #$2E
+718E-   36 38       ROL   $38,X
+7190-   CA          DEX
+7191-   48          PHA
+7192-   3A          DEC
+7193-   93          ???
+7194-   43          ???
+7195-   C8          INY
+7196-   2E 30 35    ROL   $3530
+7199-   CA          DEX
+719A-   52 2C       EOR   ($2C)
+719C-   42          ???
+719D-   C9 2E       CMP   #$2E
+719F-   36 38       ROL   $38,X
+71A1-   CA          DEX
+71A2-   48          PHA
+71A3-   3A          DEC
+71A4-   93          ???
+71A5-   43          ???
+71A6-   C9 2E       CMP   #$2E
+71A8-   30 35       BMI   $71DF
+71AA-   CA          DEX
+71AB-   4C 2C 42    JMP   $422C
+71AE-   C9 2E       CMP   #$2E
+71B0-   36 34       ROL   $34,X
+71B2-   CA          DEX
+71B3-   48          PHA
+71B4-   C1 43       CMP   ($43,X)
+71B6-   C8          INY
+71B7-   2E 30 35    ROL   $3530
+71BA-   CA          DEX
+71BB-   52 2C       EOR   ($2C)
+71BD-   42          ???
+71BE-   C9 2E       CMP   #$2E
+71C0-   36 34       ROL   $34,X
+71C2-   CA          DEX
+71C3-   48          PHA
+71C4-   3A          DEC
+71C5-   B1 00       LDA   ($00),Y
+71C7-   AA          TAX
+71C8-   72 E0       ADC   ($E0)
+71CA-   2E 93 43    ROL   $4393
+71CD-   2C 42 C9    BIT   $C942
+71D0-   2E 35 35    ROL   $3535
+71D3-   CA          DEX
+71D4-   48          PHA
+71D5-   C1 43       CMP   ($43,X)
+71D7-   2C 42 C9    BIT   $C942
+71DA-   2E 30 37    ROL   $3730
+71DD-   CA          DEX
+71DE-   48          PHA
+71DF-   C1 43       CMP   ($43,X)
+71E1-   C8          INY
+71E2-   2E 31 CA    ROL   $CA31
+71E5-   52 2C       EOR   ($2C)
+71E7-   42          ???
+71E8-   C1 43       CMP   ($43,X)
+71EA-   C8          INY
+71EB-   2E 33 CA    ROL   $CA33
+71EE-   52 2C       EOR   ($2C)
+71F0-   42          ???
+71F1-   C1 43       CMP   ($43,X)
+71F3-   C8          INY
+71F4-   2E 33 CA    ROL   $CA33
+71F7-   52 2C       EOR   ($2C)
+71F9-   42          ???
+71FA-   C9 2E       CMP   #$2E
+71FC-   35 32       AND   $32,X
+71FE-   CA          DEX
+71FF-   48          PHA
+7200-   C1 43       CMP   ($43,X)
+7202-   C8          INY
+7203-   2E 31 CA    ROL   $CA31
+7206-   52 2C       EOR   ($2C)
+7208-   42          ???
+7209-   C9 2E       CMP   #$2E
+720B-   36 33       ROL   $33,X
+720D-   CA          DEX
+720E-   48          PHA
+720F-   C1 43       CMP   ($43,X)
+7211-   2C 42 C9    BIT   $C942
+7214-   2E 35 35    ROL   $3535
+7217-   CA          DEX
+7218-   48          PHA
+7219-   C1 43       CMP   ($43,X)
+721B-   C9 2E       CMP   #$2E
+721D-   31 CA       AND   ($CA),Y
+721F-   4C 2C 42    JMP   $422C
+7222-   C9 2E       CMP   #$2E
+7224-   36 33       ROL   $33,X
+7226-   CA          DEX
+7227-   48          PHA
+7228-   C1 43       CMP   ($43,X)
+722A-   C9 2E       CMP   #$2E
+722C-   33          ???
+722D-   CA          DEX
+722E-   4C 2C 42    JMP   $422C
+7231-   C9 2E       CMP   #$2E
+7233-   35 32       AND   $32,X
+7235-   CA          DEX
+7236-   48          PHA
+7237-   C1 43       CMP   ($43,X)
+7239-   C9 2E       CMP   #$2E
+723B-   33          ???
+723C-   CA          DEX
+723D-   4C 2C 42    JMP   $422C
+7240-   C1 43       CMP   ($43,X)
+7242-   C9 2E       CMP   #$2E
+7244-   31 CA       AND   ($CA),Y
+7246-   4C 2C 42    JMP   $422C
+7249-   C1 43       CMP   ($43,X)
+724B-   2C 42 C9    BIT   $C942
+724E-   2E 30 37    ROL   $3730
+7251-   CA          DEX
+7252-   48          PHA
+7253-   3A          DEC
+7254-   93          ???
+7255-   43          ???
+7256-   C8          INY
+7257-   2E 31 CA    ROL   $CA31
+725A-   52 2C       EOR   ($2C)
+725C-   42          ???
+725D-   C9 2E       CMP   #$2E
+725F-   36 33       ROL   $33,X
+7261-   CA          DEX
+7262-   48          PHA
+7263-   C1 43       CMP   ($43,X)
+7265-   C8          INY
+7266-   2E 31 CA    ROL   $CA31
+7269-   52 2C       EOR   ($2C)
+726B-   42          ???
+726C-   C9 2E       CMP   #$2E
+726E-   37          ???
+726F-   35 CA       AND   $CA,X
+7271-   48          PHA
+7272-   C1 43       CMP   ($43,X)
+7274-   2C 42 C9    BIT   $C942
+7277-   2E 38 32    ROL   $3238
+727A-   CA          DEX
+727B-   48          PHA
+727C-   C1 43       CMP   ($43,X)
+727E-   C9 2E       CMP   #$2E
+7280-   31 CA       AND   ($CA),Y
+7282-   4C 2C 42    JMP   $422C
+7285-   C9 2E       CMP   #$2E
+7287-   37          ???
+7288-   35 CA       AND   $CA,X
+728A-   48          PHA
+728B-   C1 43       CMP   ($43,X)
+728D-   C9 2E       CMP   #$2E
+728F-   31 CA       AND   ($CA),Y
+7291-   4C 2C 42    JMP   $422C
+7294-   C9 2E       CMP   #$2E
+7296-   36 33       ROL   $33,X
+7298-   CA          DEX
+7299-   48          PHA
+729A-   C1 43       CMP   ($43,X)
+729C-   C9 2E       CMP   #$2E
+729E-   31 CA       AND   ($CA),Y
+72A0-   4C 2C 42    JMP   $422C
+72A3-   C9 2E       CMP   #$2E
+72A5-   36 33       ROL   $33,X
+72A7-   CA          DEX
+72A8-   48          PHA
+72A9-   00          BRK
+72AA-   F1 72       SBC   ($72),Y
+72AC-   F4          ???
+72AD-   2E 93 43    ROL   $4393
+72B0-   C9 2E       CMP   #$2E
+72B2-   31 CA       AND   ($CA),Y
+72B4-   4C 2C 42    JMP   $422C
+72B7-   C9 2E       CMP   #$2E
+72B9-   37          ???
+72BA-   35 CA       AND   $CA,X
+72BC-   48          PHA
+72BD-   C1 43       CMP   ($43,X)
+72BF-   2C 42 C9    BIT   $C942
+72C2-   2E 36 CA    ROL   $CA36
+72C5-   48          PHA
+72C6-   C1 43       CMP   ($43,X)
+72C8-   C8          INY
+72C9-   2E 31 CA    ROL   $CA31
+72CC-   52 2C       EOR   ($2C)
+72CE-   42          ???
+72CF-   C9 2E       CMP   #$2E
+72D1-   37          ???
+72D2-   35 CA       AND   $CA,X
+72D4-   48          PHA
+72D5-   C1 43       CMP   ($43,X)
+72D7-   2C 42 C9    BIT   $C942
+72DA-   2E 37 38    ROL   $3837
+72DD-   CA          DEX
+72DE-   48          PHA
+72DF-   C1 43       CMP   ($43,X)
+72E1-   C9 2E       CMP   #$2E
+72E3-   31 CA       AND   ($CA),Y
+72E5-   4C 2C 42    JMP   $422C
+72E8-   C9 2E       CMP   #$2E
+72EA-   37          ???
+72EB-   35 CA       AND   $CA,X
+72ED-   48          PHA
+72EE-   3A          DEC
+72EF-   B1 00       LDA   ($00),Y
+72F1-   7B          ???
+72F2-   73          ???
+72F3-   C8          INY
+72F4-   32 93       AND   ($93)
+72F6-   43          ???
+72F7-   C9 2E       CMP   #$2E
+72F9-   30 35       BMI   $7330
+72FB-   CA          DEX
+72FC-   4C 2C 42    JMP   $422C
+72FF-   C9 2E       CMP   #$2E
+7301-   34 CA       BIT   $CA,X
+7303-   48          PHA
+7304-   C1 43       CMP   ($43,X)
+7306-   C9 2E       CMP   #$2E
+7308-   32 CA       AND   ($CA)
+730A-   4C 2C 42    JMP   $422C
+730D-   C9 2E       CMP   #$2E
+730F-   31 CA       AND   ($CA),Y
+7311-   48          PHA
+7312-   C1 43       CMP   ($43,X)
+7314-   C9 2E       CMP   #$2E
+7316-   31 CA       AND   ($CA),Y
+7318-   4C 2C 42    JMP   $422C
+731B-   C1 43       CMP   ($43,X)
+731D-   C8          INY
+731E-   2E 31 CA    ROL   $CA31
+7321-   52 2C       EOR   ($2C)
+7323-   42          ???
+7324-   C1 43       CMP   ($43,X)
+7326-   C8          INY
+7327-   2E 32 CA    ROL   $CA32
+732A-   52 2C       EOR   ($2C)
+732C-   42          ???
+732D-   C9 2E       CMP   #$2E
+732F-   31 CA       AND   ($CA),Y
+7331-   48          PHA
+7332-   C1 43       CMP   ($43,X)
+7334-   C8          INY
+7335-   2E 30 35    ROL   $3530
+7338-   CA          DEX
+7339-   52 2C       EOR   ($2C)
+733B-   42          ???
+733C-   C9 2E       CMP   #$2E
+733E-   34 CA       BIT   $CA,X
+7340-   48          PHA
+7341-   3A          DEC
+7342-   93          ???
+7343-   43          ???
+7344-   2C 42 C9    BIT   $C942
+7347-   2E 33 CA    ROL   $CA33
+734A-   48          PHA
+734B-   C1 43       CMP   ($43,X)
+734D-   C9 2E       CMP   #$2E
+734F-   31 CA       AND   ($CA),Y
+7351-   4C 2C 42    JMP   $422C
+7354-   C9 2E       CMP   #$2E
+7356-   35 CA       AND   $CA,X
+7358-   48          PHA
+7359-   C1 43       CMP   ($43,X)
+735B-   2C 42 C9    BIT   $C942
+735E-   2E 34 35    ROL   $3534
+7361-   CA          DEX
+7362-   48          PHA
+7363-   C1 43       CMP   ($43,X)
+7365-   C8          INY
+7366-   2E 31 CA    ROL   $CA31
+7369-   52 2C       EOR   ($2C)
+736B-   42          ???
+736C-   C9 2E       CMP   #$2E
+736E-   35 CA       AND   $CA,X
+7370-   48          PHA
+7371-   C1 43       CMP   ($43,X)
+7373-   2C 42 C9    BIT   $C942
+7376-   2E 33 CA    ROL   $CA33
+7379-   48          PHA
+737A-   00          BRK
+737B-   41 74       EOR   ($74,X)
+737D-   DC          ???
+737E-   32 93       AND   ($93)
+7380-   43          ???
+7381-   C8          INY
+7382-   2E 30 35    ROL   $3530
+7385-   CA          DEX
+7386-   52 2C       EOR   ($2C)
+7388-   42          ???
+7389-   C9 2E       CMP   #$2E
+738B-   34 35       BIT   $35,X
+738D-   CA          DEX
+738E-   48          PHA
+738F-   C1 43       CMP   ($43,X)
+7391-   C8          INY
+7392-   2E 30 32    ROL   $3230
+7395-   CA          DEX
+7396-   52 2C       EOR   ($2C)
+7398-   42          ???
+7399-   C9 2E       CMP   #$2E
+739B-   34 CA       BIT   $CA,X
+739D-   48          PHA
+739E-   3A          DEC
+739F-   93          ???
+73A0-   43          ???
+73A1-   C9 2E       CMP   #$2E
+73A3-   30 35       BMI   $73DA
+73A5-   CA          DEX
+73A6-   4C 2C 42    JMP   $422C
+73A9-   C9 2E       CMP   #$2E
+73AB-   34 35       BIT   $35,X
+73AD-   CA          DEX
+73AE-   48          PHA
+73AF-   C1 43       CMP   ($43,X)
+73B1-   C9 2E       CMP   #$2E
+73B3-   30 32       BMI   $73E7
+73B5-   CA          DEX
+73B6-   4C 2C 42    JMP   $422C
+73B9-   C9 2E       CMP   #$2E
+73BB-   34 CA       BIT   $CA,X
+73BD-   48          PHA
+73BE-   3A          DEC
+73BF-   93          ???
+73C0-   43          ???
+73C1-   C9 2E       CMP   #$2E
+73C3-   30 34       BMI   $73F9
+73C5-   CA          DEX
+73C6-   4C 2C 42    JMP   $422C
+73C9-   C9 2E       CMP   #$2E
+73CB-   32 CA       AND   ($CA)
+73CD-   48          PHA
+73CE-   C1 43       CMP   ($43,X)
+73D0-   C9 2E       CMP   #$2E
+73D2-   30 34       BMI   $7408
+73D4-   CA          DEX
+73D5-   4C 2C 42    JMP   $422C
+73D8-   C9 2E       CMP   #$2E
+73DA-   32 35       AND   ($35)
+73DC-   CA          DEX
+73DD-   48          PHA
+73DE-   3A          DEC
+73DF-   93          ???
+73E0-   43          ???
+73E1-   C9 2E       CMP   #$2E
+73E3-   30 38       BMI   $741D
+73E5-   CA          DEX
+73E6-   4C 2C 42    JMP   $422C
+73E9-   C9 2E       CMP   #$2E
+73EB-   32 CA       AND   ($CA)
+73ED-   48          PHA
+73EE-   C1 43       CMP   ($43,X)
+73F0-   C9 2E       CMP   #$2E
+73F2-   30 38       BMI   $742C
+73F4-   CA          DEX
+73F5-   4C 2C 42    JMP   $422C
+73F8-   C9 2E       CMP   #$2E
+73FA-   32 35       AND   ($35)
+73FC-   CA          DEX
+73FD-   48          PHA
+73FE-   3A          DEC
+73FF-   93          ???
+7400-   43          ???
+7401-   C8          INY
+7402-   2E 30 38    ROL   $3830
+7405-   CA          DEX
+7406-   52 2C       EOR   ($2C)
+7408-   42          ???
+7409-   C9 2E       CMP   #$2E
+740B-   32 CA       AND   ($CA)
+740D-   48          PHA
+740E-   C1 43       CMP   ($43,X)
+7410-   C8          INY
+7411-   2E 30 38    ROL   $3830
+7414-   CA          DEX
+7415-   52 2C       EOR   ($2C)
+7417-   42          ???
+7418-   C9 2E       CMP   #$2E
+741A-   32 35       AND   ($35)
+741C-   CA          DEX
+741D-   48          PHA
+741E-   3A          DEC
+741F-   93          ???
+7420-   43          ???
+7421-   C8          INY
+7422-   2E 30 34    ROL   $3430
+7425-   CA          DEX
+7426-   52 2C       EOR   ($2C)
+7428-   42          ???
+7429-   C9 2E       CMP   #$2E
+742B-   32 CA       AND   ($CA)
+742D-   48          PHA
+742E-   C1 43       CMP   ($43,X)
+7430-   C8          INY
+7431-   2E 30 34    ROL   $3430
+7434-   CA          DEX
+7435-   52 2C       EOR   ($2C)
+7437-   42          ???
+7438-   C9 2E       CMP   #$2E
+743A-   32 35       AND   ($35)
+743C-   CA          DEX
+743D-   48          PHA
+743E-   3A          DEC
+743F-   B1 00       LDA   ($00),Y
+7441-   F5 74       SBC   $74,X
+7443-   B0 36       BCS   $747B
+7445-   93          ???
+7446-   43          ???
+7447-   C8          INY
+7448-   2E 30 33    ROL   $3330
+744B-   CA          DEX
+744C-   52 2C       EOR   ($2C)
+744E-   42          ???
+744F-   C9 2E       CMP   #$2E
+7451-   34 36       BIT   $36,X
+7453-   CA          DEX
+7454-   48          PHA
+7455-   C1 43       CMP   ($43,X)
+7457-   C8          INY
+7458-   2E 31 38    ROL   $3831
+745B-   CA          DEX
+745C-   52 2C       EOR   ($2C)
+745E-   42          ???
+745F-   C9 2E       CMP   #$2E
+7461-   35 34       AND   $34,X
+7463-   CA          DEX
+7464-   48          PHA
+7465-   C1 43       CMP   ($43,X)
+7467-   C8          INY
+7468-   2E 33 36    ROL   $3633
+746B-   CA          DEX
+746C-   52 2C       EOR   ($2C)
+746E-   42          ???
+746F-   C9 2E       CMP   #$2E
+7471-   35 34       AND   $34,X
+7473-   CA          DEX
+7474-   48          PHA
+7475-   C1 43       CMP   ($43,X)
+7477-   C8          INY
+7478-   2E 34 35    ROL   $3534
+747B-   CA          DEX
+747C-   52 2C       EOR   ($2C)
+747E-   42          ???
+747F-   C9 2E       CMP   #$2E
+7481-   35 CA       AND   $CA,X
+7483-   48          PHA
+7484-   C1 43       CMP   ($43,X)
+7486-   C8          INY
+7487-   2E 33 36    ROL   $3633
+748A-   CA          DEX
+748B-   52 2C       EOR   ($2C)
+748D-   42          ???
+748E-   C9 2E       CMP   #$2E
+7490-   36 32       ROL   $32,X
+7492-   CA          DEX
+7493-   48          PHA
+7494-   3A          DEC
+7495-   93          ???
+7496-   C1 43       CMP   ($43,X)
+7498-   C8          INY
+7499-   2E 31 38    ROL   $3831
+749C-   CA          DEX
+749D-   52 2C       EOR   ($2C)
+749F-   42          ???
+74A0-   C9 2E       CMP   #$2E
+74A2-   36 36       ROL   $36,X
+74A4-   CA          DEX
+74A5-   48          PHA
+74A6-   C1 43       CMP   ($43,X)
+74A8-   C8          INY
+74A9-   2E 30 33    ROL   $3330
+74AC-   CA          DEX
+74AD-   52 2C       EOR   ($2C)
+74AF-   42          ???
+74B0-   C9 2E       CMP   #$2E
+74B2-   36 CA       ROL   $CA,X
+74B4-   48          PHA
+74B5-   C1 43       CMP   ($43,X)
+74B7-   C8          INY
+74B8-   2E 30 36    ROL   $3630
+74BB-   CA          DEX
+74BC-   52 2C       EOR   ($2C)
+74BE-   42          ???
+74BF-   C9 2E       CMP   #$2E
+74C1-   36 34       ROL   $34,X
+74C3-   CA          DEX
+74C4-   48          PHA
+74C5-   C1 43       CMP   ($43,X)
+74C7-   C8          INY
+74C8-   2E 30 36    ROL   $3630
+74CB-   CA          DEX
+74CC-   52 2C       EOR   ($2C)
+74CE-   42          ???
+74CF-   C9 2E       CMP   #$2E
+74D1-   37          ???
+74D2-   CA          DEX
+74D3-   48          PHA
+74D4-   C1 43       CMP   ($43,X)
+74D6-   C8          INY
+74D7-   2E 30 33    ROL   $3330
+74DA-   CA          DEX
+74DB-   52 2C       EOR   ($2C)
+74DD-   42          ???
+74DE-   C9 2E       CMP   #$2E
+74E0-   36 38       ROL   $38,X
+74E2-   CA          DEX
+74E3-   48          PHA
+74E4-   C1 43       CMP   ($43,X)
+74E6-   C9 2E       CMP   #$2E
+74E8-   30 32       BMI   $751C
+74EA-   CA          DEX
+74EB-   4C 2C 42    JMP   $422C
+74EE-   C9 2E       CMP   #$2E
+74F0-   36 38       ROL   $38,X
+74F2-   CA          DEX
+74F3-   48          PHA
+74F4-   00          BRK
+74F5-   BE 75 C4    LDX   $C475,Y
+74F8-   36 93       ROL   $93,X
+74FA-   C1 43       CMP   ($43,X)
+74FC-   C9 2E       CMP   #$2E
+74FE-   30 36       BMI   $7536
+7500-   CA          DEX
+7501-   4C 2C 42    JMP   $422C
+7504-   C9 2E       CMP   #$2E
+7506-   37          ???
+7507-   CA          DEX
+7508-   48          PHA
+7509-   C1 43       CMP   ($43,X)
+750B-   C9 2E       CMP   #$2E
+750D-   30 36       BMI   $7545
+750F-   CA          DEX
+7510-   4C 2C 42    JMP   $422C
+7513-   C9 2E       CMP   #$2E
+7515-   36 34       ROL   $34,X
+7517-   CA          DEX
+7518-   48          PHA
+7519-   C1 43       CMP   ($43,X)
+751B-   C9 2E       CMP   #$2E
+751D-   30 33       BMI   $7552
+751F-   CA          DEX
+7520-   4C 2C 42    JMP   $422C
+7523-   C9 2E       CMP   #$2E
+7525-   36 CA       ROL   $CA,X
+7527-   48          PHA
+7528-   C1 43       CMP   ($43,X)
+752A-   C9 2E       CMP   #$2E
+752C-   31 38       AND   ($38),Y
+752E-   CA          DEX
+752F-   4C 2C 42    JMP   $422C
+7532-   C9 2E       CMP   #$2E
+7534-   36 36       ROL   $36,X
+7536-   CA          DEX
+7537-   48          PHA
+7538-   C1 43       CMP   ($43,X)
+753A-   C9 2E       CMP   #$2E
+753C-   33          ???
+753D-   36 CA       ROL   $CA,X
+753F-   4C 2C 42    JMP   $422C
+7542-   C9 2E       CMP   #$2E
+7544-   36 32       ROL   $32,X
+7546-   CA          DEX
+7547-   48          PHA
+7548-   C1 43       CMP   ($43,X)
+754A-   C9 2E       CMP   #$2E
+754C-   34 35       BIT   $35,X
+754E-   CA          DEX
+754F-   4C 2C 42    JMP   $422C
+7552-   C9 2E       CMP   #$2E
+7554-   35 CA       AND   $CA,X
+7556-   48          PHA
+7557-   3A          DEC
+7558-   93          ???
+7559-   C1 43       CMP   ($43,X)
+755B-   C9 2E       CMP   #$2E
+755D-   33          ???
+755E-   36 CA       ROL   $CA,X
+7560-   4C 2C 42    JMP   $422C
+7563-   C9 2E       CMP   #$2E
+7565-   35 34       AND   $34,X
+7567-   CA          DEX
+7568-   48          PHA
+7569-   C1 43       CMP   ($43,X)
+756B-   C9 2E       CMP   #$2E
+756D-   31 38       AND   ($38),Y
+756F-   CA          DEX
+7570-   4C 2C 42    JMP   $422C
+7573-   C9 2E       CMP   #$2E
+7575-   35 34       AND   $34,X
+7577-   CA          DEX
+7578-   48          PHA
+7579-   C1 43       CMP   ($43,X)
+757B-   C9 2E       CMP   #$2E
+757D-   30 33       BMI   $75B2
+757F-   CA          DEX
+7580-   4C 2C 42    JMP   $422C
+7583-   C9 2E       CMP   #$2E
+7585-   34 36       BIT   $36,X
+7587-   CA          DEX
+7588-   48          PHA
+7589-   C1 43       CMP   ($43,X)
+758B-   C8          INY
+758C-   2E 30 33    ROL   $3330
+758F-   CA          DEX
+7590-   52 2C       EOR   ($2C)
+7592-   42          ???
+7593-   C9 2E       CMP   #$2E
+7595-   34 36       BIT   $36,X
+7597-   CA          DEX
+7598-   48          PHA
+7599-   3A          DEC
+759A-   93          ???
+759B-   43          ???
+759C-   C9 2E       CMP   #$2E
+759E-   30 32       BMI   $75D2
+75A0-   CA          DEX
+75A1-   4C 2C 42    JMP   $422C
+75A4-   C9 2E       CMP   #$2E
+75A6-   36 35       ROL   $35,X
+75A8-   CA          DEX
+75A9-   48          PHA
+75AA-   3A          DEC
+75AB-   93          ???
+75AC-   43          ???
+75AD-   C8          INY
+75AE-   2E 30 32    ROL   $3230
+75B1-   CA          DEX
+75B2-   52 2C       EOR   ($2C)
+75B4-   42          ???
+75B5-   C9 2E       CMP   #$2E
+75B7-   36 35       ROL   $35,X
+75B9-   CA          DEX
+75BA-   48          PHA
+75BB-   3A          DEC
+75BC-   B1 00       LDA   ($00),Y
+75BE-   0A          ASL
+75BF-   76 98       ROR   $98,X
+75C1-   3A          DEC
+75C2-   81 51       STA   ($51,X)
+75C4-   D0 31       BNE   $75F7
+75C6-   C1 31       CMP   ($31,X)
+75C8-   35 3A       AND   $3A,X
+75CA-   AD 50 57    LDA   $5750
+75CD-   28          PLP
+75CE-   51 29       EOR   ($29),Y
+75D0-   CF          ???
+75D1-   30 CD       BMI   $75A0
+75D3-   51 D1       EOR   ($D1),Y
+75D5-   CF          ???
+75D6-   52 45       EOR   ($45)
+75D8-   44          ???
+75D9-   28          PLP
+75DA-   31 29       AND   ($29),Y
+75DC-   C4 BA       CPY   $BA
+75DE-   22          ???
+75DF-   54          ???
+75E0-   48          PHA
+75E1-   49 45       EOR   #$45
+75E3-   46 20       LSR   $20
+75E5-   53          ???
+75E6-   54          ???
+75E7-   4F          ???
+75E8-   4C 45 20    JMP   $2045
+75EB-   41 20       EOR   ($20,X)
+75ED-   22          ???
+75EE-   3B          ???
+75EF-   50 57       BVC   $7648
+75F1-   24 28       BIT   $28
+75F3-   51 29       EOR   ($29),Y
+75F5-   3A          DEC
+75F6-   50 57       BVC   $764F
+75F8-   28          PLP
+75F9-   51 29       EOR   ($29),Y
+75FB-   D0 50       BNE   $764D
+75FD-   57          ???
+75FE-   28          PLP
+75FF-   51 29       EOR   ($29),Y
+7601-   C9 31       CMP   #$31
+7603-   3A          DEC
+7604-   AB          ???
+7605-   38          SEC
+7606-   30 39       BMI   $7641
+7608-   39 00 16    AND   $1600,Y
+760B-   76 A2       ROR   $A2,X
+760D-   3A          DEC
+760E-   82          ???
+760F-   3A          DEC
+7610-   AB          ???
+7611-   38          SEC
+7612-   35 31       AND   $31,X
+7614-   30 00       BMI   $7616
+7616-   00          BRK
+7617-   00          BRK

@@ -1,0 +1,495 @@
+0800-   80 80       BRA   $0782
+0802-   A0 8A       LDY   #$8A
+0804-   80 80       BRA   $0786
+0806-   82          ???
+0807-   A8          TAY
+0808-   80 80       BRA   $078A
+080A-   A8          TAY
+080B-   82          ???
+080C-   80 80       BRA   $078E
+080E-   82          ???
+080F-   A8          TAY
+0810-   00          BRK
+0811-   00          BRK
+0812-   04 00       TSB   $00
+0814-   00          BRK
+0815-   00          BRK
+0816-   10 00       BPL   $0818
+0818-   00          BRK
+0819-   00          BRK
+081A-   10 01       BPL   $081D
+081C-   00          BRK
+081D-   00          BRK
+081E-   40          RTI
+081F-   00          BRK
+0820-   00          BRK
+0821-   01 01       ORA   ($01,X)
+0823-   01 00       ORA   ($00,X)
+0825-   14 55       TRB   $55
+0827-   55 55       EOR   $55,X
+0829-   14 00       TRB   $00
+082B-   01 01       ORA   ($01,X)
+082D-   01 00       ORA   ($00,X)
+082F-   00          BRK
+0830-   04 0A       TSB   $0A
+0832-   51 20       EOR   ($20),Y
+0834-   40          RTI
+0835-   00          BRK
+0836-   41 22       EOR   ($22,X)
+0838-   14 08       TRB   $08
+083A-   50 20       BVC   $085C
+083C-   10 08       BPL   $0846
+083E-   45 22       EOR   $22
+0840-   00          BRK
+0841-   60          RTS
+0842-   7F          ???
+0843-   3F          ???
+0844-   30 30       BMI   $0876
+0846-   30 30       BMI   $0878
+0848-   30 30       BMI   $087A
+084A-   30 30       BMI   $087C
+084C-   3E 7E 60    ROL   $607E,X
+084F-   00          BRK
+0850-   00          BRK
+0851-   00          BRK
+0852-   01 01       ORA   ($01,X)
+0854-   07          ???
+0855-   07          ???
+0856-   07          ???
+0857-   07          ???
+0858-   01 01       ORA   ($01,X)
+085A-   01 01       ORA   ($01,X)
+085C-   01 0F       ORA   ($0F,X)
+085E-   3F          ???
+085F-   00          BRK
+0860-   00          BRK
+0861-   00          BRK
+0862-   3E 22 22    ROL   $2222,X
+0865-   22          ???
+0866-   3F          ???
+0867-   02          ???
+0868-   02          ???
+0869-   3F          ???
+086A-   22          ???
+086B-   22          ???
+086C-   22          ???
+086D-   3E 00 00    ROL   $0000,X
+0870-   04 0A       TSB   $0A
+0872-   51 20       EOR   ($20),Y
+0874-   40          RTI
+0875-   00          BRK
+0876-   41 22       EOR   ($22,X)
+0878-   10 03       BPL   $087D
+087A-   46 24       LSR   $24
+087C-   14 04       TRB   $04
+087E-   44          ???
+087F-   24 00       BIT   $00
+0881-   00          BRK
+0882-   03          ???
+0883-   03          ???
+0884-   03          ???
+0885-   01 0F       ORA   ($0F,X)
+0887-   17          ???
+0888-   23          ???
+0889-   11 0B       ORA   ($0B),Y
+088B-   03          ???
+088C-   06 04       ASL   $04
+088E-   04 0C       TSB   $0C
+0890-   00          BRK
+0891-   00          BRK
+0892-   00          BRK
+0893-   00          BRK
+0894-   00          BRK
+0895-   00          BRK
+0896-   00          BRK
+0897-   3F          ???
+0898-   7F          ???
+0899-   7F          ???
+089A-   3F          ???
+089B-   6C 48 48    JMP   ($4848)
+089E-   24 00       BIT   $00
+08A0-   00          BRK
+08A1-   00          BRK
+08A2-   00          BRK
+08A3-   00          BRK
+08A4-   00          BRK
+08A5-   00          BRK
+08A6-   00          BRK
+08A7-   00          BRK
+08A8-   7F          ???
+08A9-   7F          ???
+08AA-   71 60       ADC   ($60),Y
+08AC-   24 20       BIT   $20
+08AE-   11 0E       ORA   ($0E),Y
+08B0-   00          BRK
+08B1-   00          BRK
+08B2-   00          BRK
+08B3-   01 02       ORA   ($02,X)
+08B5-   04 04       TSB   $04
+08B7-   04 04       TSB   $04
+08B9-   04 02       TSB   $02
+08BB-   01 17       ORA   ($17,X)
+08BD-   2F          ???
+08BE-   00          BRK
+08BF-   00          BRK
+08C0-   00          BRK
+08C1-   00          BRK
+08C2-   00          BRK
+08C3-   01 04       ORA   ($04,X)
+08C5-   07          ???
+08C6-   1F          ???
+08C7-   11 11       ORA   ($11),Y
+08C9-   1F          ???
+08CA-   04 7F       TSB   $7F
+08CC-   36 1F       ROL   $1F,X
+08CE-   0F          ???
+08CF-   00          BRK
+08D0-   00          BRK
+08D1-   00          BRK
+08D2-   00          BRK
+08D3-   00          BRK
+08D4-   00          BRK
+08D5-   00          BRK
+08D6-   00          BRK
+08D7-   00          BRK
+08D8-   0C 3F 3F    TSB   $3F3F
+08DB-   00          BRK
+08DC-   00          BRK
+08DD-   00          BRK
+08DE-   00          BRK
+08DF-   00          BRK
+08E0-   00          BRK
+08E1-   00          BRK
+08E2-   01 01       ORA   ($01,X)
+08E4-   01 02       ORA   ($02,X)
+08E6-   02          ???
+08E7-   02          ???
+08E8-   02          ???
+08E9-   02          ???
+08EA-   02          ???
+08EB-   02          ???
+08EC-   04 09       TSB   $09
+08EE-   12 1E       ORA   ($1E)
+08F0-   01 01       ORA   ($01,X)
+08F2-   07          ???
+08F3-   0C 14 24    TSB   $2414
+08F6-   24 44       BIT   $44
+08F8-   47          ???
+08F9-   74 37       STZ   $37,X
+08FB-   37          ???
+08FC-   17          ???
+08FD-   0C 07 00    TSB   $0007
+0900-   80 80       BRA   $0882
+0902-   D0 85       BNE   $0889
+0904-   80 80       BRA   $0886
+0906-   85 D0       STA   $D0
+0908-   80 80       BRA   $088A
+090A-   90 C5       BCC   $08D1
+090C-   80 80       BRA   $088E
+090E-   C1 94       CMP   ($94,X)
+0910-   00          BRK
+0911-   20 00 02    JSR   $0200
+0914-   00          BRK
+0915-   08          PHP
+0916-   00          BRK
+0917-   00          BRK
+0918-   00          BRK
+0919-   20 00 00    JSR   $0000
+091C-   00          BRK
+091D-   00          BRK
+091E-   00          BRK
+091F-   08          PHP
+0920-   28          PLP
+0921-   2A          ROL
+0922-   2A          ROL
+0923-   2A          ROL
+0924-   28          PLP
+0925-   00          BRK
+0926-   00          BRK
+0927-   00          BRK
+0928-   00          BRK
+0929-   00          BRK
+092A-   28          PLP
+092B-   2A          ROL
+092C-   2A          ROL
+092D-   2A          ROL
+092E-   28          PLP
+092F-   00          BRK
+0930-   08          PHP
+0931-   15 22       ORA   $22,X
+0933-   41 20       EOR   ($20,X)
+0935-   10 08       BPL   $093F
+0937-   45 22       EOR   $22
+0939-   14 08       TRB   $08
+093B-   05 02       ORA   $02
+093D-   44          ???
+093E-   28          PLP
+093F-   11 00       ORA   ($00),Y
+0941-   03          ???
+0942-   7F          ???
+0943-   7E 06 06    ROR   $0606,X
+0946-   06 06       ASL   $06
+0948-   06 06       ASL   $06
+094A-   06 06       ASL   $06
+094C-   3E 3F 03    ROL   $033F,X
+094F-   00          BRK
+0950-   00          BRK
+0951-   00          BRK
+0952-   40          RTI
+0953-   40          RTI
+0954-   70 70       BVS   $09C6
+0956-   70 70       BVS   $09C8
+0958-   40          RTI
+0959-   40          RTI
+095A-   40          RTI
+095B-   40          RTI
+095C-   40          RTI
+095D-   78          SEI
+095E-   7E 00 00    ROR   $0000,X
+0961-   00          BRK
+0962-   3E 22 22    ROL   $2222,X
+0965-   22          ???
+0966-   7E 20 20    ROR   $2020,X
+0969-   7E 22 22    ROR   $2222,X
+096C-   22          ???
+096D-   3E 00 00    ROL   $0000,X
+0970-   08          PHP
+0971-   15 22       ORA   $22,X
+0973-   41 20       EOR   ($20,X)
+0975-   10 08       BPL   $097F
+0977-   45 02       EOR   $02
+0979-   64 30       STZ   $30
+097B-   11 12       ORA   ($12),Y
+097D-   14 10       TRB   $10
+097F-   11 00       ORA   ($00),Y
+0981-   00          BRK
+0982-   40          RTI
+0983-   40          RTI
+0984-   40          RTI
+0985-   00          BRK
+0986-   70 68       BVS   $09F0
+0988-   44          ???
+0989-   08          PHP
+098A-   50 40       BVC   $09CC
+098C-   60          RTS
+098D-   20 20 30    JSR   $3020
+0990-   00          BRK
+0991-   00          BRK
+0992-   00          BRK
+0993-   00          BRK
+0994-   0C 1E 3F    TSB   $3F1E
+0997-   7A          PLY
+0998-   70 78       BVS   $0A12
+099A-   78          SEI
+099B-   14 12       TRB   $12
+099D-   12 08       ORA   ($08)
+099F-   00          BRK
+09A0-   00          BRK
+09A1-   00          BRK
+09A2-   00          BRK
+09A3-   00          BRK
+09A4-   00          BRK
+09A5-   00          BRK
+09A6-   03          ???
+09A7-   0E 78 78    ASL   $7878
+09AA-   78          SEI
+09AB-   70 40       BVS   $09ED
+09AD-   40          RTI
+09AE-   00          BRK
+09AF-   00          BRK
+09B0-   00          BRK
+09B1-   00          BRK
+09B2-   40          RTI
+09B3-   40          RTI
+09B4-   40          RTI
+09B5-   40          RTI
+09B6-   40          RTI
+09B7-   40          RTI
+09B8-   40          RTI
+09B9-   40          RTI
+09BA-   40          RTI
+09BB-   40          RTI
+09BC-   7A          PLY
+09BD-   74 00       STZ   $00,X
+09BF-   00          BRK
+09C0-   00          BRK
+09C1-   00          BRK
+09C2-   40          RTI
+09C3-   40          RTI
+09C4-   48          PHA
+09C5-   78          SEI
+09C6-   1E 12 12    ASL   $1212,X
+09C9-   7E 48 7F    ROR   $7F48,X
+09CC-   6F          ???
+09CD-   7E 7C 00    ROR   $007C,X
+09D0-   00          BRK
+09D1-   00          BRK
+09D2-   00          BRK
+09D3-   00          BRK
+09D4-   00          BRK
+09D5-   00          BRK
+09D6-   3F          ???
+09D7-   18          CLC
+09D8-   7C 7E 7E    JMP   ($7E7E,X)
+09DB-   00          BRK
+09DC-   00          BRK
+09DD-   00          BRK
+09DE-   00          BRK
+09DF-   00          BRK
+09E0-   00          BRK
+09E1-   40          RTI
+09E2-   20 20 20    JSR   $2020
+09E5-   10 10       BPL   $09F7
+09E7-   10 10       BPL   $09F9
+09E9-   10 10       BPL   $09FB
+09EB-   10 48       BPL   $0A35
+09ED-   64 52       STZ   $52
+09EF-   5E 00 00    LSR   $0000,X
+09F2-   60          RTS
+09F3-   30 28       BMI   $0A1D
+09F5-   24 24       BIT   $24
+09F7-   22          ???
+09F8-   62          ???
+09F9-   2E 6C 6C    ROL   $6C6C
+09FC-   68          PLA
+09FD-   30 60       BMI   $0A5F
+09FF-   00          BRK
+0A00-   38          SEC
+0A01-   A5 07       LDA   $07
+0A03-   E9 05       SBC   #$05
+0A05-   85 D7       STA   $D7
+0A07-   A9 00       LDA   #$00
+0A09-   85 FE       STA   $FE
+0A0B-   A9 20       LDA   #$20
+0A0D-   85 FF       STA   $FF
+0A0F-   A0 00       LDY   #$00
+0A11-   38          SEC
+0A12-   A5 06       LDA   $06
+0A14-   E9 09       SBC   #$09
+0A16-   85 D6       STA   $D6
+0A18-   A9 09       LDA   #$09
+0A1A-   8D 68 0A    STA   $0A68
+0A1D-   A9 00       LDA   #$00
+0A1F-   48          PHA
+0A20-   A5 D6       LDA   $D6
+0A22-   C9 40       CMP   #$40
+0A24-   B0 28       BCS   $0A4E
+0A26-   A5 D7       LDA   $D7
+0A28-   C9 40       CMP   #$40
+0A2A-   B0 22       BCS   $0A4E
+0A2C-   68          PLA
+0A2D-   85 FD       STA   $FD
+0A2F-   A5 D7       LDA   $D7
+0A31-   0A          ASL
+0A32-   0A          ASL
+0A33-   0A          ASL
+0A34-   26 FD       ROL   $FD
+0A36-   0A          ASL
+0A37-   26 FD       ROL   $FD
+0A39-   0A          ASL
+0A3A-   26 FD       ROL   $FD
+0A3C-   0A          ASL
+0A3D-   26 FD       ROL   $FD
+0A3F-   65 D6       ADC   $D6
+0A41-   85 FC       STA   $FC
+0A43-   A5 FD       LDA   $FD
+0A45-   69 10       ADC   #$10
+0A47-   85 FD       STA   $FD
+0A49-   A2 00       LDX   #$00
+0A4B-   A1 FC       LDA   ($FC,X)
+0A4D-   48          PHA
+0A4E-   68          PLA
+0A4F-   09 0F       ORA   #$0F
+0A51-   AA          TAX
+0A52-   86 09       STX   $09
+0A54-   A9 80       LDA   #$80
+0A56-   A6 09       LDX   $09
+0A58-   48          PHA
+0A59-   18          CLC
+0A5A-   65 FE       ADC   $FE
+0A5C-   85 FA       STA   $FA
+0A5E-   A9 1C       LDA   #$1C
+0A60-   48          PHA
+0A61-   18          CLC
+0A62-   65 FF       ADC   $FF
+0A64-   85 FB       STA   $FB
+0A66-   BD 00 07    LDA   $0700,X
+0A69-   CA          DEX
+0A6A-   91 FA       STA   ($FA),Y
+0A6C-   38          SEC
+0A6D-   68          PLA
+0A6E-   E9 04       SBC   #$04
+0A70-   10 EE       BPL   $0A60
+0A72-   38          SEC
+0A73-   68          PLA
+0A74-   E9 80       SBC   #$80
+0A76-   10 E0       BPL   $0A58
+0A78-   C8          INY
+0A79-   CE 68 0A    DEC   $0A68
+0A7C-   AD 68 0A    LDA   $0A68
+0A7F-   C9 08       CMP   #$08
+0A81-   10 D1       BPL   $0A54
+0A83-   E6 D6       INC   $D6
+0A85-   C0 28       CPY   #$28
+0A87-   D0 8F       BNE   $0A18
+0A89-   E6 D7       INC   $D7
+0A8B-   E6 FF       INC   $FF
+0A8D-   A5 FF       LDA   $FF
+0A8F-   C9 24       CMP   #$24
+0A91-   F0 03       BEQ   $0A96
+0A93-   4C 0F 0A    JMP   $0A0F
+0A96-   18          CLC
+0A97-   A5 FE       LDA   $FE
+0A99-   69 28       ADC   #$28
+0A9B-   85 FE       STA   $FE
+0A9D-   C9 78       CMP   #$78
+0A9F-   F0 03       BEQ   $0AA4
+0AA1-   4C 0B 0A    JMP   $0A0B
+0AA4-   A9 28       LDA   #$28
+0AA6-   85 FE       STA   $FE
+0AA8-   A9 21       LDA   #$21
+0AAA-   85 FF       STA   $FF
+0AAC-   A0 12       LDY   #$12
+0AAE-   A5 08       LDA   $08
+0AB0-   09 0F       ORA   #$0F
+0AB2-   85 09       STA   $09
+0AB4-   A9 09       LDA   #$09
+0AB6-   8D CD 0A    STA   $0ACD
+0AB9-   A9 80       LDA   #$80
+0ABB-   A6 09       LDX   $09
+0ABD-   48          PHA
+0ABE-   18          CLC
+0ABF-   65 FE       ADC   $FE
+0AC1-   85 FA       STA   $FA
+0AC3-   A9 1C       LDA   #$1C
+0AC5-   48          PHA
+0AC6-   18          CLC
+0AC7-   65 FF       ADC   $FF
+0AC9-   85 FB       STA   $FB
+0ACB-   BD 00 07    LDA   $0700,X
+0ACE-   CA          DEX
+0ACF-   91 FA       STA   ($FA),Y
+0AD1-   38          SEC
+0AD2-   68          PLA
+0AD3-   E9 04       SBC   #$04
+0AD5-   10 EE       BPL   $0AC5
+0AD7-   38          SEC
+0AD8-   68          PLA
+0AD9-   E9 80       SBC   #$80
+0ADB-   10 E0       BPL   $0ABD
+0ADD-   C8          INY
+0ADE-   CE CD 0A    DEC   $0ACD
+0AE1-   AD CD 0A    LDA   $0ACD
+0AE4-   C9 08       CMP   #$08
+0AE6-   10 D1       BPL   $0AB9
+0AE8-   60          RTS
+0AE9-   D4          ???
+0AEA-   C9 CF       CMP   #$CF
+0AEC-   CE C1 CC    DEC   $CCC1
+0AEF-   A0 A0       LDY   #$A0
+0AF1-   A0 A0       LDY   #$A0
+0AF3-   A0 A0       LDY   #$A0
+0AF5-   A0 A0       LDY   #$A0
+0AF7-   A0 FF       LDY   #$FF
+0AF9-   FF          ???
+0AFA-   FF          ???

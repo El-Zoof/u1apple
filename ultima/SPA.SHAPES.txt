@@ -1,0 +1,522 @@
+0800-   18          CLC
+0801-   00          BRK
+0802-   3E 00 40    ROL   $4000,X
+0805-   00          BRK
+0806-   43          ???
+0807-   00          BRK
+0808-   49 00       EOR   #$00
+080A-   56 00       LSR   $00,X
+080C-   6D 00 8F    ADC   $8F00
+080F-   00          BRK
+0810-   B8          CLV
+0811-   00          BRK
+0812-   F3          ???
+0813-   00          BRK
+0814-   32 01       AND   ($01)
+0816-   38          SEC
+0817-   01 63       ORA   ($63,X)
+0819-   01 6B       ORA   ($6B,X)
+081B-   01 71       ORA   ($71,X)
+081D-   01 76       ORA   ($76,X)
+081F-   01 7D       ORA   ($7D,X)
+0821-   01 A2       ORA   ($A2,X)
+0823-   01 CF       ORA   ($CF,X)
+0825-   01 04       ORA   ($04,X)
+0827-   02          ???
+0828-   5A          PHY
+0829-   02          ???
+082A-   99 02 E4    STA   $E402,Y
+082D-   02          ???
+082E-   2C 03 3B    BIT   $3B03
+0831-   03          ???
+0832-   5C          ???
+0833-   03          ???
+0834-   00          BRK
+0835-   00          BRK
+0836-   00          BRK
+0837-   00          BRK
+0838-   00          BRK
+0839-   00          BRK
+083A-   00          BRK
+083B-   00          BRK
+083C-   00          BRK
+083D-   00          BRK
+083E-   04 00       TSB   $00
+0840-   35 27       AND   $27,X
+0842-   00          BRK
+0843-   1C 36 0D    TRB   $0D36
+0846-   24 04       BIT   $04
+0848-   00          BRK
+0849-   22          ???
+084A-   E0 33       CPX   #$33
+084C-   36 26       ROL   $26,X
+084E-   08          PHP
+084F-   2D 0C 58    AND   $580C
+0852-   36 36       ROL   $36,X
+0854-   04 00       TSB   $00
+0856-   08          PHP
+0857-   18          CLC
+0858-   D8          CLD
+0859-   33          ???
+085A-   36 36       ROL   $36,X
+085C-   2E 08 18    ROL   $1808
+085F-   28          PLP
+0860-   28          PLP
+0861-   B5 3F       LDA   $3F,X
+0863-   2C 2D 25    BIT   $252D
+0866-   08          PHP
+0867-   18          CLC
+0868-   36 16       ROL   $16,X
+086A-   36 04       ROL   $04,X
+086C-   00          BRK
+086D-   08          PHP
+086E-   18          CLC
+086F-   08          PHP
+0870-   D8          CLD
+0871-   DB          ???
+0872-   36 36       ROL   $36,X
+0874-   36 36       ROL   $36,X
+0876-   0D 18 08    ORA   $0818
+0879-   18          CLC
+087A-   28          PLP
+087B-   0D 18 2C    ORA   $2C18
+087E-   35 16       AND   $16,X
+0880-   3E 27 0C    ROL   $0C27,X
+0883-   0D 2D 08    ORA   $082D
+0886-   18          CLC
+0887-   08          PHP
+0888-   18          CLC
+0889-   36 36       ROL   $36,X
+088B-   36 36       ROL   $36,X
+088D-   04 00       TSB   $00
+088F-   0C 18 08    TSB   $0818
+0892-   18          CLC
+0893-   D8          CLD
+0894-   DB          ???
+0895-   36 36       ROL   $36,X
+0897-   36 36       ROL   $36,X
+0899-   36 0D       ROL   $0D,X
+089B-   18          CLC
+089C-   08          PHP
+089D-   18          CLC
+089E-   08          PHP
+089F-   18          CLC
+08A0-   2D 2C 2C    AND   $2C2C
+08A3-   35 35       AND   $35,X
+08A5-   3E 3E 27    ROL   $273E,X
+08A8-   6F          ???
+08A9-   49 28       EOR   #$28
+08AB-   0D 18 08    ORA   $0818
+08AE-   18          CLC
+08AF-   08          PHP
+08B0-   18          CLC
+08B1-   36 36       ROL   $36,X
+08B3-   36 36       ROL   $36,X
+08B5-   36 04       ROL   $04,X
+08B7-   00          BRK
+08B8-   08          PHP
+08B9-   18          CLC
+08BA-   08          PHP
+08BB-   18          CLC
+08BC-   08          PHP
+08BD-   D8          CLD
+08BE-   DB          ???
+08BF-   1B          ???
+08C0-   36 36       ROL   $36,X
+08C2-   36 36       ROL   $36,X
+08C4-   36 36       ROL   $36,X
+08C6-   0D 18 08    ORA   $0818
+08C9-   18          CLC
+08CA-   08          PHP
+08CB-   18          CLC
+08CC-   28          PLP
+08CD-   25 0D       AND   $0D
+08CF-   18          CLC
+08D0-   0D 18 2D    ORA   $2D18
+08D3-   0E 0E 36    ASL   $360E
+08D6-   17          ???
+08D7-   17          ???
+08D8-   3F          ???
+08D9-   0F          ???
+08DA-   18          CLC
+08DB-   0F          ???
+08DC-   18          CLC
+08DD-   0D 24 8C    ORA   $8C24
+08E0-   35 3E       AND   $3E,X
+08E2-   4C 09 2D    JMP   $2D09
+08E5-   08          PHP
+08E6-   18          CLC
+08E7-   08          PHP
+08E8-   18          CLC
+08E9-   08          PHP
+08EA-   18          CLC
+08EB-   36 36       ROL   $36,X
+08ED-   36 36       ROL   $36,X
+08EF-   36 36       ROL   $36,X
+08F1-   04 00       TSB   $00
+08F3-   08          PHP
+08F4-   18          CLC
+08F5-   08          PHP
+08F6-   18          CLC
+08F7-   08          PHP
+08F8-   18          CLC
+08F9-   D8          CLD
+08FA-   DB          ???
+08FB-   1B          ???
+08FC-   36 36       ROL   $36,X
+08FE-   36 36       ROL   $36,X
+0900-   36 36       ROL   $36,X
+0902-   36 0D       ROL   $0D,X
+0904-   18          CLC
+0905-   08          PHP
+0906-   18          CLC
+0907-   08          PHP
+0908-   18          CLC
+0909-   08          PHP
+090A-   18          CLC
+090B-   2D 2C 28    AND   $282C
+090E-   2C 28 75    BIT   $7528
+0911-   2E 0E 36    ROL   $360E
+0914-   17          ???
+0915-   37          ???
+0916-   17          ???
+0917-   3F          ???
+0918-   CC 23 3F    CPY   $3F23
+091B-   68          PLA
+091C-   21 2C       AND   ($2C,X)
+091E-   35 3E       AND   $3E,X
+0920-   4C 49 25    JMP   $2549
+0923-   08          PHP
+0924-   18          CLC
+0925-   08          PHP
+0926-   18          CLC
+0927-   08          PHP
+0928-   58          CLI
+0929-   36 36       ROL   $36,X
+092B-   36 36       ROL   $36,X
+092D-   36 36       ROL   $36,X
+092F-   36 04       ROL   $04,X
+0931-   00          BRK
+0932-   18          CLC
+0933-   2D 36 3F    AND   $3F36
+0936-   24 00       BIT   $00
+0938-   49 31       EOR   #$31
+093A-   36 36       ROL   $36,X
+093C-   36 36       ROL   $36,X
+093E-   36 36       ROL   $36,X
+0940-   FE 1B 08    INC   $081B,X
+0943-   18          CLC
+0944-   08          PHP
+0945-   18          CLC
+0946-   2D 2D 2D    AND   $2D2D
+0949-   2D 2D 2D    AND   $2D2D
+094C-   2D 96 DA    AND   $DA96
+094F-   1B          ???
+0950-   24 24       BIT   $24
+0952-   24 24       BIT   $24
+0954-   24 24       BIT   $24
+0956-   24 4D       BIT   $4D
+0958-   91 12       STA   ($12),Y
+095A-   3F          ???
+095B-   3F          ???
+095C-   3F          ???
+095D-   3F          ???
+095E-   3F          ???
+095F-   3F          ???
+0960-   3F          ???
+0961-   04 00       TSB   $00
+0963-   36 0D       ROL   $0D,X
+0965-   18          CLC
+0966-   0D 18 36    ORA   $3618
+0969-   04 00       TSB   $00
+096B-   2D 3E 37    AND   $373E
+096E-   2D 04 00    AND   $0004
+0971-   31 3E       AND   ($3E),Y
+0973-   68          PLA
+0974-   04 00       TSB   $00
+0976-   0E 0E 0C    ASL   $0C0E
+0979-   18          CLC
+097A-   9F          ???
+097B-   22          ???
+097C-   00          BRK
+097D-   08          PHP
+097E-   18          CLC
+097F-   08          PHP
+0980-   18          CLC
+0981-   08          PHP
+0982-   18          CLC
+0983-   30 0E       BMI   $0993
+0985-   36 15       ROL   $15,X
+0987-   36 36       ROL   $36,X
+0989-   76 0E       ROR   $0E,X
+098B-   0E 3E 3F    ASL   $3F3E
+098E-   3C 38 30    BIT   $3038,X
+0991-   36 0F       ROL   $0F,X
+0993-   18          CLC
+0994-   B8          CLV
+0995-   3E 3F 2C    ROL   $2C3F,X
+0998-   28          PLP
+0999-   28          PLP
+099A-   20 24 24    JSR   $2424
+099D-   0D 18 24    ORA   $2418
+09A0-   04 00       TSB   $00
+09A2-   08          PHP
+09A3-   18          CLC
+09A4-   08          PHP
+09A5-   18          CLC
+09A6-   08          PHP
+09A7-   18          CLC
+09A8-   30 36       BMI   $09E0
+09AA-   35 36       AND   $36,X
+09AC-   2E 36 35    ROL   $3536
+09AF-   2D 2D 08    AND   $082D
+09B2-   18          CLC
+09B3-   30 36       BMI   $09EB
+09B5-   36 3E       ROL   $3E,X
+09B7-   08          PHP
+09B8-   18          CLC
+09B9-   3F          ???
+09BA-   37          ???
+09BB-   37          ???
+09BC-   37          ???
+09BD-   3F          ???
+09BE-   3C 3C 3C    BIT   $3C3C,X
+09C1-   3F          ???
+09C2-   97          ???
+09C3-   24 24       BIT   $24
+09C5-   24 95       BIT   $95
+09C7-   2A          ROL
+09C8-   2D 2C 24    AND   $242C
+09CB-   25 24       AND   $24
+09CD-   24 00       BIT   $00
+09CF-   08          PHP
+09D0-   18          CLC
+09D1-   08          PHP
+09D2-   18          CLC
+09D3-   08          PHP
+09D4-   18          CLC
+09D5-   30 2E       BMI   $0A05
+09D7-   36 35       ROL   $35,X
+09D9-   2E 36 2E    ROL   $2E36
+09DC-   2E 0D 18    ROL   $180D
+09DF-   08          PHP
+09E0-   18          CLC
+09E1-   08          PHP
+09E2-   18          CLC
+09E3-   30 36       BMI   $0A1B
+09E5-   36 36       ROL   $36,X
+09E7-   36 0F       ROL   $0F,X
+09E9-   18          CLC
+09EA-   38          SEC
+09EB-   36 37       ROL   $37,X
+09ED-   3F          ???
+09EE-   3C F4 3E    BIT   $3EF4,X
+09F1-   27          ???
+09F2-   27          ???
+09F3-   3C D6 24    BIT   $24D6,X
+09F6-   24 24       BIT   $24
+09F8-   24 AC       BIT   $AC
+09FA-   92 12       STA   ($12)
+09FC-   25 25       AND   $25
+09FE-   24 25       BIT   $25
+0A00-   2C 24 04    BIT   $0424
+0A03-   00          BRK
+0A04-   08          PHP
+0A05-   18          CLC
+0A06-   08          PHP
+0A07-   18          CLC
+0A08-   08          PHP
+0A09-   18          CLC
+0A0A-   D8          CLD
+0A0B-   2D 2D 8D    AND   $8D2D
+0A0E-   3F          ???
+0A0F-   DF          ???
+0A10-   1B          ???
+0A11-   F7          ???
+0A12-   4D 49 4D    EOR   $4D49
+0A15-   AD 3F FF    LDA   $FF3F    F8ROM:RESTORE
+0A18-   DF          ???
+0A19-   DB          ???
+0A1A-   37          ???
+0A1B-   6D 09 0D    ADC   $0D09
+0A1E-   6D 29 0E    ADC   $0E29
+0A21-   1F          ???
+0A22-   DF          ???
+0A23-   3F          ???
+0A24-   FF          ???
+0A25-   1F          ???
+0A26-   3F          ???
+0A27-   2E 2D 4D    ROL   $4D2D
+0A2A-   2D 2D 6D    AND   $6D2D
+0A2D-   31 DF       AND   ($DF),Y
+0A2F-   3B          ???
+0A30-   3F          ???
+0A31-   3F          ???
+0A32-   1F          ???
+0A33-   3F          ???
+0A34-   37          ???
+0A35-   0D 4D 09    ORA   $094D
+0A38-   2D 2D 4D    AND   $4D2D
+0A3B-   FE 3B 3F    INC   $3F3B,X
+0A3E-   FF          ???
+0A3F-   DB          ???
+0A40-   3F          ???
+0A41-   0E 6D 49    ASL   $496D
+0A44-   2D 6D 31    AND   $316D
+0A47-   DF          ???
+0A48-   3B          ???
+0A49-   FF          ???
+0A4A-   1B          ???
+0A4B-   3F          ???
+0A4C-   0E 2D 0D    ASL   $0D2D
+0A4F-   2D 6D F1    AND   $F16D
+0A52-   3F          ???
+0A53-   3F          ???
+0A54-   DF          ???
+0A55-   0E 2D 2D    ASL   $2D2D
+0A58-   04 00       TSB   $00
+0A5A-   08          PHP
+0A5B-   18          CLC
+0A5C-   08          PHP
+0A5D-   18          CLC
+0A5E-   08          PHP
+0A5F-   18          CLC
+0A60-   30 2E       BMI   $0A90
+0A62-   35 36       AND   $36,X
+0A64-   36 36       ROL   $36,X
+0A66-   36 36       ROL   $36,X
+0A68-   3E 3F 27    ROL   $273F,X
+0A6B-   24 24       BIT   $24
+0A6D-   24 24       BIT   $24
+0A6F-   24 0D       BIT   $0D
+0A71-   18          CLC
+0A72-   F7          ???
+0A73-   F7          ???
+0A74-   17          ???
+0A75-   BE 36 0E    LDX   $0E36,Y
+0A78-   76 0E       ROR   $0E,X
+0A7A-   E5 24       SBC   $24
+0A7C-   E4 32       CPX   $32
+0A7E-   26 08       ROL   $08
+0A80-   58          CLI
+0A81-   49 2D       EOR   #$2D
+0A83-   16 3F       ASL   $3F,X
+0A85-   36 25       ROL   $25,X
+0A87-   35 8D       AND   $8D,X
+0A89-   25 24       AND   $24
+0A8B-   2C 36 2E    BIT   $2E36
+0A8E-   20 0D 18    JSR   $180D
+0A91-   24 0F       BIT   $0F
+0A93-   18          CLC
+0A94-   3C 38 38    BIT   $3838,X
+0A97-   04 00       TSB   $00
+0A99-   08          PHP
+0A9A-   18          CLC
+0A9B-   28          PLP
+0A9C-   2E 2E 36    ROL   $362E
+0A9F-   37          ???
+0AA0-   37          ???
+0AA1-   3F          ???
+0AA2-   3C 3C 24    BIT   $243C,X
+0AA5-   25 25       AND   $25
+0AA7-   24 2C       BIT   $2C
+0AA9-   56 24       LSR   $24,X
+0AAB-   2C 75 2E    BIT   $2E75
+0AAE-   0D 18 0D    ORA   $0D18
+0AB1-   18          CLC
+0AB2-   96 1B       STX   $1B,Y
+0AB4-   75 36       ADC   $36,X
+0AB6-   3F          ???
+0AB7-   B7          ???
+0AB8-   2D AC 36    AND   $36AC
+0ABB-   17          ???
+0ABC-   37          ???
+0ABD-   0E 0E DF    ASL   $DF0E
+0AC0-   08          PHP
+0AC1-   18          CLC
+0AC2-   BE 3F 24    LDX   $243F,Y
+0AC5-   FC          ???
+0AC6-   36 F5       ROL   $F5,X
+0AC8-   3F          ???
+0AC9-   1C 3C 17    TRB   $173C
+0ACC-   17          ???
+0ACD-   0C 18 48    TSB   $4818
+0AD0-   3F          ???
+0AD1-   20 2C 2D    JSR   $2D2C
+0AD4-   0C 18 3F    TSB   $3F18
+0AD7-   3E 20 2C    ROL   $2C20,X
+0ADA-   28          PLP
+0ADB-   E4 0F       CPX   $0F
+0ADD-   18          CLC
+0ADE-   56 09       LSR   $09,X
+0AE0-   2C 28 25    BIT   $2528
+0AE3-   00          BRK
+0AE4-   08          PHP
+0AE5-   18          CLC
+0AE6-   18          CLC
+0AE7-   2D 0E 3F    AND   $3F0E
+0AEA-   3F          ???
+0AEB-   1E 2D 2D    ASL   $2D2D,X
+0AEE-   2D 3E 3F    AND   $3F3E
+0AF1-   3F          ???
+0AF2-   37          ???
+0AF3-   2D 2D 2D    AND   $2D2D
+0AF6-   1E 3F 3F    ASL   $3F3F,X
+0AF9-   0E 2D 16    ASL   $162D
+0AFC-   AE 4D 09    LDX   $094D
+0AFF-   18          CLC
+0B00-   0F          ???
+0B01-   18          CLC
+0B02-   0F          ???
+0B03-   18          CLC
+0B04-   0C 18 08    TSB   $0818
+0B07-   75 0C       ADC   $0C,X
+0B09-   18          CLC
+0B0A-   08          PHP
+0B0B-   18          CLC
+0B0C-   1E E7 08    ASL   $08E7,X
+0B0F-   18          CLC
+0B10-   0C 0C DF    TSB   $DF0C
+0B13-   0B          ???
+0B14-   18          CLC
+0B15-   17          ???
+0B16-   FE E4 DF    INC   $DFE4,X
+0B19-   13          ???
+0B1A-   0E 0E 96    ASL   $960E
+0B1D-   3B          ???
+0B1E-   0F          ???
+0B1F-   18          CLC
+0B20-   96 2A       STX   $2A,Y
+0B22-   28          PLP
+0B23-   8E F2 1E    STX   $1EF2
+0B26-   4D 11 0D    EOR   $0D11
+0B29-   18          CLC
+0B2A-   24 00       BIT   $00
+0B2C-   71 0E       ADC   ($0E),Y
+0B2E-   36 1E       ROL   $1E,X
+0B30-   F6 F6       INC   $F6,X
+0B32-   26 18       ROL   $18
+0B34-   E4 E4       CPX   $E4
+0B36-   24 0C       BIT   $0C
+0B38-   0C 04 00    TSB   $0004
+0B3B-   08          PHP
+0B3C-   18          CLC
+0B3D-   08          PHP
+0B3E-   18          CLC
+0B3F-   08          PHP
+0B40-   18          CLC
+0B41-   18          CLC
+0B42-   2D 1E 36    AND   $361E
+0B45-   96 49       STX   $49,Y
+0B47-   49 31       EOR   #$31
+0B49-   3E 38 FF    ROL   $FF38,X
+0B4C-   93          ???
+0B4D-   92 12       STA   ($12)
+0B4F-   3F          ???
+0B50-   0C 24 0C    TSB   $0C24
+0B53-   18          CLC
+0B54-   D8          CLD
+0B55-   DB          ???
+0B56-   1B          ???
+0B57-   24 15       BIT   $15
+0B59-   2D 04 00    AND   $0004

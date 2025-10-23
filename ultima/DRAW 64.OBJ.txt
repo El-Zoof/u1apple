@@ -1,0 +1,294 @@
+0A00-   38          SEC
+0A01-   A5 07       LDA   $07
+0A03-   E9 05       SBC   #$05
+0A05-   85 D7       STA   $D7
+0A07-   A9 00       LDA   #$00
+0A09-   85 FE       STA   $FE
+0A0B-   A9 20       LDA   #$20
+0A0D-   85 FF       STA   $FF
+0A0F-   A0 00       LDY   #$00
+0A11-   38          SEC
+0A12-   A5 06       LDA   $06
+0A14-   E9 09       SBC   #$09
+0A16-   85 D6       STA   $D6
+0A18-   A9 09       LDA   #$09
+0A1A-   8D 68 0A    STA   $0A68
+0A1D-   A9 00       LDA   #$00
+0A1F-   48          PHA
+0A20-   A5 D6       LDA   $D6
+0A22-   C9 40       CMP   #$40
+0A24-   B0 28       BCS   $0A4E
+0A26-   A5 D7       LDA   $D7
+0A28-   C9 40       CMP   #$40
+0A2A-   B0 22       BCS   $0A4E
+0A2C-   68          PLA
+0A2D-   85 FD       STA   $FD
+0A2F-   A5 D7       LDA   $D7
+0A31-   0A          ASL
+0A32-   0A          ASL
+0A33-   0A          ASL
+0A34-   26 FD       ROL   $FD
+0A36-   0A          ASL
+0A37-   26 FD       ROL   $FD
+0A39-   0A          ASL
+0A3A-   26 FD       ROL   $FD
+0A3C-   0A          ASL
+0A3D-   26 FD       ROL   $FD
+0A3F-   65 D6       ADC   $D6
+0A41-   85 FC       STA   $FC
+0A43-   A5 FD       LDA   $FD
+0A45-   69 10       ADC   #$10
+0A47-   85 FD       STA   $FD
+0A49-   A2 00       LDX   #$00
+0A4B-   A1 FC       LDA   ($FC,X)
+0A4D-   48          PHA
+0A4E-   68          PLA
+0A4F-   09 0F       ORA   #$0F
+0A51-   AA          TAX
+0A52-   86 09       STX   $09
+0A54-   A9 80       LDA   #$80
+0A56-   A6 09       LDX   $09
+0A58-   48          PHA
+0A59-   18          CLC
+0A5A-   65 FE       ADC   $FE
+0A5C-   85 FA       STA   $FA
+0A5E-   A9 1C       LDA   #$1C
+0A60-   48          PHA
+0A61-   18          CLC
+0A62-   65 FF       ADC   $FF
+0A64-   85 FB       STA   $FB
+0A66-   BD 00 07    LDA   $0700,X
+0A69-   CA          DEX
+0A6A-   91 FA       STA   ($FA),Y
+0A6C-   38          SEC
+0A6D-   68          PLA
+0A6E-   E9 04       SBC   #$04
+0A70-   10 EE       BPL   $0A60
+0A72-   38          SEC
+0A73-   68          PLA
+0A74-   E9 80       SBC   #$80
+0A76-   10 E0       BPL   $0A58
+0A78-   C8          INY
+0A79-   CE 68 0A    DEC   $0A68
+0A7C-   AD 68 0A    LDA   $0A68
+0A7F-   C9 08       CMP   #$08
+0A81-   10 D1       BPL   $0A54
+0A83-   E6 D6       INC   $D6
+0A85-   C0 28       CPY   #$28
+0A87-   D0 8F       BNE   $0A18
+0A89-   E6 D7       INC   $D7
+0A8B-   E6 FF       INC   $FF
+0A8D-   A5 FF       LDA   $FF
+0A8F-   C9 24       CMP   #$24
+0A91-   F0 03       BEQ   $0A96
+0A93-   4C 0F 0A    JMP   $0A0F
+0A96-   18          CLC
+0A97-   A5 FE       LDA   $FE
+0A99-   69 28       ADC   #$28
+0A9B-   85 FE       STA   $FE
+0A9D-   C9 78       CMP   #$78
+0A9F-   F0 03       BEQ   $0AA4
+0AA1-   4C 0B 0A    JMP   $0A0B
+0AA4-   A9 28       LDA   #$28
+0AA6-   85 FE       STA   $FE
+0AA8-   A9 21       LDA   #$21
+0AAA-   85 FF       STA   $FF
+0AAC-   A0 12       LDY   #$12
+0AAE-   A5 08       LDA   $08
+0AB0-   09 0F       ORA   #$0F
+0AB2-   85 09       STA   $09
+0AB4-   A9 09       LDA   #$09
+0AB6-   8D CD 0A    STA   $0ACD
+0AB9-   A9 80       LDA   #$80
+0ABB-   A6 09       LDX   $09
+0ABD-   48          PHA
+0ABE-   18          CLC
+0ABF-   65 FE       ADC   $FE
+0AC1-   85 FA       STA   $FA
+0AC3-   A9 1C       LDA   #$1C
+0AC5-   48          PHA
+0AC6-   18          CLC
+0AC7-   65 FF       ADC   $FF
+0AC9-   85 FB       STA   $FB
+0ACB-   BD 00 07    LDA   $0700,X
+0ACE-   CA          DEX
+0ACF-   91 FA       STA   ($FA),Y
+0AD1-   38          SEC
+0AD2-   68          PLA
+0AD3-   E9 04       SBC   #$04
+0AD5-   10 EE       BPL   $0AC5
+0AD7-   38          SEC
+0AD8-   68          PLA
+0AD9-   E9 80       SBC   #$80
+0ADB-   10 E0       BPL   $0ABD
+0ADD-   C8          INY
+0ADE-   CE CD 0A    DEC   $0ACD
+0AE1-   AD CD 0A    LDA   $0ACD
+0AE4-   C9 08       CMP   #$08
+0AE6-   10 D1       BPL   $0AB9
+0AE8-   60          RTS
+0AE9-   D4          ???
+0AEA-   C9 CF       CMP   #$CF
+0AEC-   CE C1 CC    DEC   $CCC1
+0AEF-   A0 A0       LDY   #$A0
+0AF1-   A0 A0       LDY   #$A0
+0AF3-   A0 A0       LDY   #$A0
+0AF5-   A0 A0       LDY   #$A0
+0AF7-   A0 FF       LDY   #$FF
+0AF9-   FF          ???
+0AFA-   FF          ???
+0AFB-   FF          ???
+0AFC-   FF          ???
+0AFD-   FF          ???
+0AFE-   FF          ???
+0AFF-   FF          ???
+0B00-   06 00       ASL   $00
+0B02-   0E 00 35    ASL   $3500
+0B05-   00          BRK
+0B06-   6D 00 82    ADC   $8200
+0B09-   00          BRK
+0B0A-   CF          ???
+0B0B-   00          BRK
+0B0C-   2C 01 4A    BIT   $4A01
+0B0F-   49 49       EOR   #$49
+0B11-   2D 15 3F    AND   $3F15
+0B14-   3F          ???
+0B15-   37          ???
+0B16-   4D 2D 0E    EOR   $0E2D
+0B19-   3F          ???
+0B1A-   3F          ???
+0B1B-   4E 2D 3E    LSR   $3E2D
+0B1E-   77          ???
+0B1F-   2D 3E 37    AND   $373E
+0B22-   2D 15 3F    AND   $3F15
+0B25-   2E 35 3F    ROL   $3F35
+0B28-   DF          ???
+0B29-   3F          ???
+0B2A-   3F          ???
+0B2B-   3F          ???
+0B2C-   3F          ???
+0B2D-   2F          ???
+0B2E-   08          PHP
+0B2F-   2D 2D 3D    AND   $3D2D
+0B32-   18          CLC
+0B33-   27          ???
+0B34-   00          BRK
+0B35-   4A          LSR
+0B36-   49 29       EOR   #$29
+0B38-   35 3F       AND   $3F,X
+0B3A-   2E F5 4D    ROL   $4DF5
+0B3D-   49 09       EOR   #$09
+0B3F-   18          CLC
+0B40-   30 36       BMI   $0B78
+0B42-   36 36       ROL   $36,X
+0B44-   36 36       ROL   $36,X
+0B46-   26 08       ROL   $08
+0B48-   18          CLC
+0B49-   08          PHP
+0B4A-   18          CLC
+0B4B-   08          PHP
+0B4C-   18          CLC
+0B4D-   18          CLC
+0B4E-   17          ???
+0B4F-   0F          ???
+0B50-   18          CLC
+0B51-   0F          ???
+0B52-   18          CLC
+0B53-   3F          ???
+0B54-   3F          ???
+0B55-   3F          ???
+0B56-   1E 1E 1C    ASL   $1C1E,X
+0B59-   1C 4E 49    TRB   $494E
+0B5C-   2D 2D 1E    AND   $1E2D
+0B5F-   3F          ???
+0B60-   0E 1E 2D    ASL   $2D1E
+0B63-   2E 36 36    ROL   $3636
+0B66-   FD DB 2B    SBC   $2BDB,X
+0B69-   24 24       BIT   $24
+0B6B-   25 00       AND   $00
+0B6D-   92 49       STA   ($49)
+0B6F-   49 49       EOR   #$49
+0B71-   31 9F       AND   ($9F),Y
+0B73-   93          ???
+0B74-   64 2D       STZ   $2D
+0B76-   2D 0E 3E    AND   $3E0E
+0B79-   18          CLC
+0B7A-   3F          ???
+0B7B-   0E 0E 36    ASL   $360E
+0B7E-   1F          ???
+0B7F-   24 04       BIT   $04
+0B81-   00          BRK
+0B82-   49 49       EOR   #$49
+0B84-   2D 2D 75    AND   $752D
+0B87-   3F          ???
+0B88-   3F          ???
+0B89-   3F          ???
+0B8A-   37          ???
+0B8B-   2D 2D 2D    AND   $2D2D
+0B8E-   2D 0E 3F    AND   $3F0E
+0B91-   3F          ???
+0B92-   3F          ???
+0B93-   3F          ???
+0B94-   37          ???
+0B95-   2D 2D 2D    AND   $2D2D
+0B98-   2D 35 3F    AND   $3F35
+0B9B-   3F          ???
+0B9C-   3F          ???
+0B9D-   3F          ???
+0B9E-   0E 2D 2D    ASL   $2D2D
+0BA1-   2D 35 3F    AND   $3F35
+0BA4-   3F          ???
+0BA5-   3F          ???
+0BA6-   0E 2D 2D    ASL   $2D2D
+0BA9-   35 3F       AND   $3F,X
+0BAB-   3F          ???
+0BAC-   3F          ???
+0BAD-   DE DB DB    DEC   $DBDB,X
+0BB0-   2D 2D 2D    AND   $2D2D
+0BB3-   2D 2D 2D    AND   $2D2D
+0BB6-   2D 3E 3F    AND   $3F3E
+0BB9-   3F          ???
+0BBA-   3F          ???
+0BBB-   3F          ???
+0BBC-   3F          ???
+0BBD-   3F          ???
+0BBE-   37          ???
+0BBF-   2D 2D 2D    AND   $2D2D
+0BC2-   2D 2D 2D    AND   $2D2D
+0BC5-   2D 3E 3F    AND   $3F3E
+0BC8-   3F          ???
+0BC9-   3F          ???
+0BCA-   3F          ???
+0BCB-   3F          ???
+0BCC-   3F          ???
+0BCD-   27          ???
+0BCE-   00          BRK
+0BCF-   49 09       EOR   #$09
+0BD1-   2D 2D 6D    AND   $6D2D
+0BD4-   29 3E       AND   #$3E
+0BD6-   DF          ???
+0BD7-   3F          ???
+0BD8-   3F          ???
+0BD9-   37          ???
+0BDA-   2D 2D 2D    AND   $2D2D
+0BDD-   2D 35 3F    AND   $3F35
+0BE0-   3F          ???
+0BE1-   3F          ???
+0BE2-   3F          ???
+0BE3-   3F          ???
+0BE4-   3F          ???
+0BE5-   3F          ???
+0BE6-   2E 2D 2D    ROL   $2D2D
+0BE9-   2D 2D 2D    AND   $2D2D
+0BEC-   2D 35 3F    AND   $3F35
+0BEF-   3F          ???
+0BF0-   3F          ???
+0BF1-   3F          ???
+0BF2-   3F          ???
+0BF3-   3F          ???
+0BF4-   3F          ???
+0BF5-   2E 2D 2D    ROL   $2D2D
+0BF8-   2D 2D 2D    AND   $2D2D
+0BFB-   2D 35 3F    AND   $3F35
+0BFE-   3F          ???
+0BFF-   3F          ???

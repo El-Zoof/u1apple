@@ -1,0 +1,94 @@
+0300-   AD A7 03    LDA   $03A7
+0303-   0A          ASL
+0304-   AA          TAX
+0305-   38          SEC
+0306-   AD AB 03    LDA   $03AB
+0309-   DD AB 03    CMP   $03AB,X
+030C-   B0 09       BCS   $0317
+030E-   38          SEC
+030F-   BD AB 03    LDA   $03AB,X
+0312-   ED AB 03    SBC   $03AB
+0315-   D0 03       BNE   $031A
+0317-   FD AB 03    SBC   $03AB,X
+031A-   8D A1 03    STA   $03A1
+031D-   CA          DEX
+031E-   38          SEC
+031F-   AD AA 03    LDA   $03AA
+0322-   DD AB 03    CMP   $03AB,X
+0325-   B0 09       BCS   $0330
+0327-   38          SEC
+0328-   BD AB 03    LDA   $03AB,X
+032B-   ED AA 03    SBC   $03AA
+032E-   D0 03       BNE   $0333
+0330-   FD AB 03    SBC   $03AB,X
+0333-   8D A0 03    STA   $03A0
+0336-   A9 00       LDA   #$00
+0338-   8D A2 03    STA   $03A2
+033B-   8D A3 03    STA   $03A3
+033E-   AD A0 03    LDA   $03A0
+0341-   20 68 03    JSR   $0368
+0344-   AD A1 03    LDA   $03A1
+0347-   20 68 03    JSR   $0368
+034A-   AD A3 03    LDA   $03A3
+034D-   CD A9 03    CMP   $03A9
+0350-   90 0D       BCC   $035F
+0352-   D0 08       BNE   $035C
+0354-   AD A2 03    LDA   $03A2
+0357-   CD A8 03    CMP   $03A8
+035A-   90 03       BCC   $035F
+035C-   CA          DEX
+035D-   D0 A6       BNE   $0305
+035F-   8A          TXA
+0360-   18          CLC
+0361-   69 01       ADC   #$01
+0363-   4A          LSR
+0364-   8D A6 03    STA   $03A6
+0367-   60          RTS
+0368-   8D A4 03    STA   $03A4
+036B-   A0 00       LDY   #$00
+036D-   8C A5 03    STY   $03A5
+0370-   A0 08       LDY   #$08
+0372-   4A          LSR
+0373-   90 15       BCC   $038A
+0375-   48          PHA
+0376-   18          CLC
+0377-   AD A2 03    LDA   $03A2
+037A-   6D A4 03    ADC   $03A4
+037D-   8D A2 03    STA   $03A2
+0380-   AD A3 03    LDA   $03A3
+0383-   6D A5 03    ADC   $03A5
+0386-   8D A3 03    STA   $03A3
+0389-   68          PLA
+038A-   0E A4 03    ASL   $03A4
+038D-   2E A5 03    ROL   $03A5
+0390-   88          DEY
+0391-   D0 DF       BNE   $0372
+0393-   60          RTS
+0394-   19 1A 21    ORA   $211A,Y
+0397-   0C E1 00    TSB   $00E1
+039A-   CA          DEX
+039B-   BF          ???
+039C-   45 1A       EOR   $1A
+039E-   B0 1B       BCS   $03BB
+03A0-   0A          ASL
+03A1-   0B          ???
+03A2-   DD 00 00    CMP   $0000,X
+03A5-   0B          ???
+03A6-   0A          ASL
+03A7-   09 E1       ORA   #$E1
+03A9-   00          BRK
+03AA-   A7          ???
+03AB-   3F          ???
+03AC-   FE 99 7A    INC   $7A99,X
+03AF-   0E FF FF    ASL   $FFFF
+03B2-   57          ???
+03B3-   57          ???
+03B4-   FF          ???
+03B5-   7F          ???
+03B6-   FB          ???
+03B7-   53          ???
+03B8-   FF          ???
+03B9-   FD FF B7    SBC   $B7FF,X
+03BC-   F7          ???
+03BD-   10 07       BPL   $03C6
+03BF-   10 00       BPL   $03C1
